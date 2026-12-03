@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Physio Examen Sachsen</title>
+<meta name="theme-color" content="#0f766e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Physio Examen">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="backBtn" class="icon-btn" aria-label="Zurück" hidden>‹</button>
+  <a href="#/" class="brand">Physio&nbsp;Examen <span>Sachsen</span></a>
+  <button id="searchBtn" class="icon-btn" aria-label="Suche">⌕</button>
+</header>
+<main id="view" tabindex="-1"></main>
+<nav class="tabbar">
+  <a href="#/" data-tab="home"><span>⌂</span>Start</a>
+  <a href="#/wiederholen" data-tab="review"><span>↻</span>Wiederholen</a>
+  <a href="#/pruefung" data-tab="exam"><span>✎</span>Prüfung</a>
+  <a href="#/einstellungen" data-tab="settings"><span>⚙</span>Mehr</a>
+</nav>
+
+<!-- Inhalte: neue Fächer/Themen werden hier eingebunden (siehe CONTRIBUTING.md) -->
+<script src="js/registry.js"></script>
+<script src="content/faecher.js"></script>
+<script src="content/anatomie/lpe1-grundlagen.js"></script>
+<script src="content/anatomie/lpe2-obere-extremitaet.js"></script>
+<script src="content/anatomie/lpe2-untere-extremitaet.js"></script>
+<script src="content/anatomie/lpe2-rumpf.js"></script>
+<script src="content/anatomie/lpe2-kopf-hals.js"></script>
+<script src="content/anatomie/lpe3-innere-organe.js"></script>
+<script src="content/anatomie/lpe4-nervensystem.js"></script>
+<script src="content/anatomie/lpe5-sinnesorgane-haut.js"></script>
+
+<script src="js/md.js"></script>
+<script src="js/srs.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
