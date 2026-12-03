@@ -1,5 +1,5 @@
 /* Offline-Unterstützung: Netzwerk zuerst (damit neue Inhalte sofort ankommen), sonst Cache. */
-const CACHE = 'physio-examen-v1';
+const CACHE = 'physio-examen-v2';
 const CORE = ['./', 'index.html', 'css/style.css', 'js/registry.js', 'js/md.js', 'js/srs.js', 'js/app.js', 'content/faecher.js', 'manifest.webmanifest', 'icons/icon.svg'];
 
 self.addEventListener('install', e => {

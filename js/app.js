@@ -330,7 +330,7 @@
       const byTopic = {};
       qs.slice(0, answered).forEach(q => { const r = byTopic[q.topic.id] || (byTopic[q.topic.id] = [0, 0]); r[1]++; if (!wrong.includes(q)) r[0]++; });
       if (!topicOf(scope)) Object.entries(byTopic).forEach(([tid, [c, n]]) => { if (n >= 3) SRS.quizResult(tid, c, n); });
-      const note = pct >= 92 ? '1 (sehr gut)' : pct >= 81 ? '2 (gut)' : pct >= 67 ? '3 (befriedigend)' : pct >= 50 ? '4 (ausreichend)' : '5/6 (nicht bestanden)';
+      const note = pct >= 93.75 ? '1 (sehr gut)' : pct >= 82.5 ? '2 (gut)' : pct >= 70 ? '3 (befriedigend)' : pct >= 51.25 ? '4 (ausreichend)' : pct >= 31.25 ? '5 (mangelhaft)' : '6 (ungenügend)';
       view.innerHTML = `<h1>Ergebnis</h1>
         <div class="card-box result"><b class="big">${pct} %</b><p>${correct} von ${qs.length} richtig · Orientierungsnote ${note}</p></div>
         ${wrong.length ? `<h2 class="section-title">Nochmal anschauen</h2><ul class="card-list">${wrong.map(q => `<li><details><summary>${mdInline(q.q)}</summary><div class="prose"><p><b>Richtig:</b> ${mdInline(q.o[q.a])}</p>${q.e ? md(q.e) : ''}<p><a href="#/thema/${q.topic.id}">→ ${h(q.topic.title)}</a></p></div></details></li>`).join('')}</ul>` : ''}

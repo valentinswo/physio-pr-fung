@@ -15,7 +15,7 @@ und abgeglichen mit den eigenen Unterrichtsunterlagen.
 ## Stand der Inhalte
 | Fach | Stand |
 |---|---|
-| Anatomie (LPE 1–5) | 56 Themen · 813 Karten · 333 Quizfragen · 78 mündliche Fragen |
+| Anatomie (LPE 1–5) | 60 Themen · 996 Karten · 386 Quizfragen · 119 mündliche Fragen – inkl. Inhalte aus deinen Heften (Allgemeine Anatomie, Innere Organe/Respiration, Neuroanatomie) |
 | alle weiteren Prüfungsfächer | Platzhalter – folgen mit den nächsten Lernordnern |
 
 ## Nutzung
@@ -32,6 +32,7 @@ js/srs.js             Spaced Repetition + Fortschritt (localStorage)
 js/md.js              kleiner Markdown-Renderer für Lerntexte
 content/faecher.js    Fächer + Lehrplaneinheiten + Prüfungsform
 content/<fach>/*.js   Themen eines Fachs
+content/anatomie/unterricht-*.js  Ergänzungen aus den Unterrichtsheften (PHYSIO.extend, laden nach den Grundthemen)
 ```
 
 Neue Inhalte hinzufügen: siehe [CONTRIBUTING.md](CONTRIBUTING.md).
