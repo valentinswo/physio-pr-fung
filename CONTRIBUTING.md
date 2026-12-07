@@ -29,3 +29,14 @@ Text mit **fett**, Listen (- …), Tabellen (| a | b |) und Merkkästen (> **Mer
 });
 ```
 Antwortoptionen werden in der App gemischt; Karten-IDs entstehen aus dem Fragetext – Fragen also nicht nachträglich umformulieren, sonst geht der Lernstand dieser Karte verloren.
+
+## Anatomie: vier Fächer
+Anatomie ist (wie an der Schule) in vier Fächer geteilt: `ana-allgemein` (LPE 1), `ana-bewegung` (LPE 2), `ana-innere` (LPE 3), `ana-neuro` (LPE 4–5). Alle tragen `group: 'anatomie'`; die Prüfungssimulation „Anatomie gesamt“ nutzt den Bereich `gruppe:anatomie`.
+
+## Muskeltabellen neu erzeugen
+```
+pip install numbers-parser
+python3 tools/parse_numbers.py "Vollständig alles.numbers" muskeln.json
+python3 tools/gen_muskeltabellen.py muskeln.json content/anatomie/muskeltabellen.js
+```
+Korrekturen und ergänzte Funktionen stehen in `FUNC`, `FIXES` und `OVR` in `tools/gen_muskeltabellen.py`.

@@ -1,0 +1,234 @@
+import json, re, sys
+d = json.load(open(sys.argv[1]))
+NAME_SUFFIX = re.compile(r'^(longus|brevis|superficialis|profundus|abdominis|posterior major|posterior minor|longus .*|brevis .*)$')
+DROP = re.compile(r'^(ventrale Oberschenkel|kurze Muskeln|ventrale Unterarm|ventrale Oberarm|M\. sternocleidomastoideus - siehe|M\. omohyoideus - siehe|M\. rectus capitis lateralis nicht|M\. sphincter|M\. ischiocavernosus)')
+TYPO = [('tibialias', 'tibialis'), ('glutaeus', 'gluteus'), ('minimius', 'minimus'), ('inetermedius', 'intermedius'), ('massseter', 'masseter'), ('Menbrana', 'Membrana'), ('anteroir', 'anterior'), ('Pahalanx', 'Phalanx'), ('ilicostalis', 'iliocostalis'), ('1.-4-Lw.', '1.–4. Lw.'), ('3.-5- Rippe', '3.–5. Rippe'), ('Latalflexion', 'Lateralflexion'), ('Stabiliserung', 'Stabilisierung'), ('Anhaben', 'Anheben'), ('ZUngenbein', 'Zungenbein'), ('Bildet den Zungenbein', 'Bildet den Mundboden'), ('Palmarflächer', 'Palmarfläche'), ('anconaeus', 'anconeus'), ('brachieradialis', 'brachioradialis'), ('autochtone', 'autochthone'), ('Twarogscher', 'Twarog-'), ('HirnnervXI', 'Hirnnerv XI'), ('Gelenkschluss-Sicherung', 'Gelenkschlusssicherung'), ('mamillares', 'mammillares'), ('Ang. inf.', 'Angulus inferior'), ('Ang. sup.', 'Angulus superior'), ('Ang. superior', 'Angulus superior')]
+def fix(s):
+    for a, b in TYPO: s = s.replace(a, b)
+    s = re.sub(r'\s+', ' ', s).strip()
+    s = s.replace(' )', ')').replace('( ', '(')
+    return s
+# Ergänzungen/Korrekturen (Funktionen fehlten in der Tabelle oder waren fehlerhaft)
+FUNC = {
+ 'M. adductor minimus': 'Hg: Add, AR',
+ 'M. flexor digitorum longus (Fuß)': None,
+ 'M. opponens digiti minimi (Fuß)': 'zieht Os metatarsale V nach plantar/medial (unterstützt laterales Längsgewölbe)',
+ 'M. quadratus plantae': 'korrigiert die Zugrichtung des M. flexor digitorum longus; Flex Zehen 2–5',
+ 'Mm. interossei plantares (3) (Fuß)': 'MTP (3–5): Add (zur 2. Zehe), Flex; PIP/DIP: Ext',
+ 'Mm. interossei dorsales (4) (Fuß)': 'MTP (2–4): Abd (von der 2. Zehe weg), Flex; PIP/DIP: Ext',
+ 'M. flexor digitorum brevis': 'PIP (2–4): Flex; MTP: Flex; verspannt das Längsgewölbe',
+ 'M. adductor hallucis': 'MTP (1): Add, Flex d. Großzehe; Caput transversum verspannt das Quergewölbe',
+ 'M. flexor hallucis brevis': 'MTP (1): Flex',
+ # Hand (Tabelle ohne Funktionsspalte)
+ 'M. pronator teres': 'EG: Pronation, Flexion',
+ 'M. flexor digitorum superficialis': 'PIP + MCP (2–5): Flex; HG: Palmarflexion',
+ 'M. flexor carpi radialis': 'HG: Palmarflexion, Radialabduktion; EG: Pronation (schwach)',
+ 'M. palmaris longus': 'HG: Palmarflexion; spannt Palmaraponeurose',
+ 'M. flexor carpi ulnaris': 'HG: Palmarflexion, Ulnarabduktion',
+ 'M. pronator quadratus': 'Pronation (Hauptpronator)',
+ 'M. flexor digitorum profundus': 'DIP + PIP + MCP (2–5): Flex; HG: Palmarflexion',
+ 'M. flexor pollicis longus': 'IP + MCP (1): Flex; HG: Palmarflexion',
+ 'M. brachioradialis': 'EG: Flexion (v. a. in Mittelstellung), bringt Unterarm in Mittelstellung zwischen Pro- und Supination',
+ 'M. extensor carpi radialis longus': 'HG: Dorsalextension, Radialabduktion; EG: Flexion (schwach)',
+ 'M. extensor carpi radialis brevis': 'HG: Dorsalextension, Radialabduktion',
+ 'M. extensor digitorum': 'MCP/PIP/DIP (2–5): Ext; HG: Dorsalextension',
+ 'M. extensor digiti minimi': 'Ext 5. Finger; HG: Dorsalextension, Ulnarabduktion',
+ 'M. extensor carpi ulnaris': 'HG: Dorsalextension, Ulnarabduktion',
+ 'M. supinator': 'Supination',
+ 'M. abductor pollicis longus': 'CMC (1): Abd (Radialabduktion); HG: Radialabduktion',
+ 'M. extensor pollicis brevis': 'MCP (1): Ext; CMC (1): Abd/Ext',
+ 'M. extensor pollicis longus': 'IP + MCP (1): Ext; CMC (1): Reposition/Add; HG: Dorsalextension',
+ 'M. extensor indicis': 'Ext Zeigefinger (unabhängig)',
+ 'Mm. interossei palmares (3) (Hand)': 'MCP: Add (zum Mittelfinger), Flex; PIP/DIP: Ext',
+ 'Mm. interossei dorsales (4) (Hand)': 'MCP: Abd (vom Mittelfinger weg), Flex; PIP/DIP: Ext',
+ 'Mm. lumbricales (4) (Hand)': 'MCP (2–5): Flex; PIP/DIP: Ext',
+ 'M. abductor pollicis brevis': 'CMC (1): Palmarabduktion; Opposition (Teil)',
+ 'M. flexor pollicis brevis': 'MCP (1): Flex; Opposition (Teil)',
+ 'M. adductor pollicis': 'CMC (1): Add (Daumen an Zeigefinger), MCP (1): Flex; Schlüssel-/Spitzgriff',
+ 'M. opponens pollicis': 'CMC (1): Opposition',
+ 'M. abductor digiti minimi (Hand)': 'MCP (5): Abd',
+ 'M. flexor digiti minimi brevis': 'MCP (5): Flex',
+ 'M. opponens digiti minimi (Hand)': 'Opposition des Kleinfingers (zieht MC V nach palmar)',
+ 'M. sternothyroideus': 'zieht den Kehlkopf nach unten; bds. Flex obere HWS',
+ 'M. omohyoideus': 'senkt/fixiert das Zungenbein, spannt die Halsfaszie (offenes Lumen der V. jugularis interna)',
+ 'M. pubococcygeus': 'Teil des Levator ani: trägt Beckenorgane, Kontinenz',
+ 'M. iliococcygeus': 'Teil des Levator ani: trägt Beckenorgane',
+ 'M. coccygeus': 'trägt Beckenorgane, stabilisiert Os coccygis',
+ 'M. transversus perinei profundus': 'Verschluss des Hiatus urogenitalis, Kontinenz (M. sphincter urethrae)',
+ 'M. transversus perinei superficialis': 'stabilisiert das Perineum (Centrum tendineum perinei)',
+}
+FIXES = {  # (Name, Feld): neuer Wert  – Korrekturen offensichtlicher Fehler
+ ('M. flexor digitorum longus (Fuß)', 'f'): 'OSG: PF; USG: Inv; Lisf/Chop: Supi; MTP/PIP/DIP (2–5): Flex d. 2.–5. Zehe',
+ ('M. abductor digiti minimi (Fuß)', 'f'): 'MTP (5): Abd, Flex',
+ ('M. extensor digitorum brevis', 'f'): 'MTP/PIP (2–4): Ext d. 2.–4. Zehe',
+ ('M. sternohyoideus', 'inn'): 'Ansa cervicalis (Plexus cervicalis)',
+}
+
+GM_F = 'Hg: Abd (wichtigster Abduktor, hält das Becken im Einbeinstand); ventrale Fasern: Flex, IR; dorsale Fasern: Ext, AR'
+OVR = {
+ 'M.gracilis': {'name': 'M. gracilis'},
+ 'M. iliacus': {'u': 'Fossa iliaca, Spina iliaca anterior inferior', 'a': 'unter dem Lig. inguinale (Lacuna musculorum) zum Trochanter minor', 'f': 'Hg: Flex, Add, AR; neigt zur Verkürzung'},
+ 'M. psoas major': {'a': 'unter dem Lig. inguinale (Lacuna musculorum, Hypomochlion) zum Trochanter minor'},
+ 'M. gluteus maximus – distaler (caudaler) Anteil': {'a': 'Tuberositas glutea'},
+ 'M. gluteus medius': {'inn': 'N. gluteus superior (Plexus sacralis)', 'u': 'Außenfläche Os ilium zwischen Crista iliaca, Linea glutea anterior und posterior', 'f': GM_F},
+ 'M. gluteus minimus': {'inn': 'N. gluteus superior (Plexus sacralis)', 'u': 'Außenfläche Os ilium zwischen Linea glutea anterior und inferior (unter dem Ursprung des M. gluteus medius)', 'f': 'wie M. gluteus medius: ' + GM_F},
+ 'M. obturatorius externus': {'note': '', 'f': 'Hg: AR, Ext, Add'},
+ 'M. gastrocnemius': {'u': 'Caput mediale: proximal des Condylus medialis femoris (Epicondylus); Caput laterale: proximal des Condylus lateralis femoris', 'a': 'über die Achillessehne zum Tuber calcanei', 'f': 'OSG: PF; USG: Inv; Kg: Flex'},
+ 'M. soleus': {'a': 'über die Achillessehne zum Tuber calcanei'},
+ 'M. plantaris': {'a': 'über die Achillessehne zum Tuber calcanei'},
+ 'M. flexor hallucis brevis': {'inn': 'N. plantaris medialis (Caput mediale) und lateralis (Caput laterale)'},
+ 'Mm. rhomboidei': {'inn': 'N. dorsalis scapulae (Plexus brachialis)', 'u': 'DF HW 6/7 (minor) und BW 1–4 (major)', 'a': 'Margo medialis scapulae von der Spina scapulae bis zum Angulus inferior'},
+ 'M. trapezius – Pars descendens': {'inn': 'N. accessorius (Hirnnerv XI) und Rr. ventrales aus dem Plexus cervicalis'},
+ 'M. trapezius – Pars transversa': {'inn': 'N. accessorius (Hirnnerv XI) und Rr. ventrales aus dem Plexus cervicalis'},
+ 'M. trapezius – Pars ascendens': {'inn': 'N. accessorius (Hirnnerv XI) und Rr. ventrales aus dem Plexus cervicalis'},
+ 'M. pronator teres – Caput humerale': {'name': 'M. pronator teres', 'u': 'Caput humerale: Epicondylus medialis humeri; Caput ulnare: Processus coronoideus ulnae', 'a': 'Mitte des Corpus radii (radiale Seite)', 'f': 'EG: Pronation, Flexion'},
+ 'Caput humerale': {}, 
+ 'M. flexor carpi ulnaris – Caput humerale': {'name': 'M. flexor carpi ulnaris', 'u': 'Caput humerale: Epicondylus medialis humeri; Caput ulnare: Olecranon, oberes Drittel der Margo posterior ulnae', 'a': 'Os pisiforme (→ Os hamatum), Basis des Os metacarpale V', 'f': 'HG: Palmarflexion, Ulnarabduktion'},
+ 'M. flexor pollicis brevis – Caput superficiale': {'a': 'radiales Sesambein, Basis der Grundphalanx I, Dorsalaponeurose', 'f': 'MCP (1): Flex; Opposition (Teil)'},
+ 'M. flexor pollicis brevis – Caput profundum': {'a': 'radiales Sesambein, Basis der Grundphalanx I, Dorsalaponeurose', 'f': 'MCP (1): Flex; Opposition (Teil)'},
+ 'M. adductor pollicis – Caput transversum': {'a': 'ulnares Sesambein des Daumengrundgelenks, Basis der Grundphalanx I, Dorsalaponeurose'},
+ 'M. adductor pollicis – Caput obliquum': {'a': 'ulnares Sesambein des Daumengrundgelenks, Basis der Grundphalanx I, Dorsalaponeurose'},
+ 'M. iliocostalis cervicis': {'inn': 'Rr. dorsales der Spinalnerven'},
+ 'M. rectus capitis lateralis': {'note': 'gehört nicht zur autochthonen Rückenmuskulatur'},
+ 'M. scalenus posterior': {'note': ''},
+ 'M. transversus abdominis': {'note': ''},
+ 'M. transversus thoracis': {'f': 'Exspiration (Senken der Rippen)'},
+ 'Zwerchfell (Diaphragma) – Pars lumbalis': {'inn': 'N. phrenicus', 'note': 'linke Zwerchfellkuppel steht tiefer, rechts liegt die Leber darunter', 'a': 'Centrum tendineum', 'f': 'Inspiration (Hauptatemmuskel), Bauchpresse; Sogwirkung unterstützt venösen Rückstrom und Verdauung'},
+ 'M. sternocleidomastoideus': {'note': ''},
+ 'M. levator ani': {'u': 'Os pubis, Sehnenbogen (Arcus tendineus) der Obturatoriusfaszie, Spina ischiadica', 'f': 'Kontrolle der Schließ- und Öffnungsmuskulatur, trägt Becken- und Bauchorgane, Exspiration, Stabilisierung der LWS'},
+ 'M. puborectalis': {'u': 'Os pubis', 'a': 'Schlinge hinter dem Rectum', 'f': 'Kontinenz (Rektumschlinge), trägt Beckenorgane'},
+ 'M. puboperinealis': {'u': 'Os pubis', 'f': 'stabilisiert den Damm (trennt Urogenital- und Analtrakt)'},
+ 'M. pubococcygeus': {'u': 'Os pubis', 'f': 'Teil des Levator ani: trägt Beckenorgane, Kontinenz'},
+ 'M. iliococcygeus': {'u': 'Sehnenbogen der Obturatoriusfaszie (M. obturatorius internus)', 'f': 'Teil des Levator ani: trägt Beckenorgane'},
+}
+DROPN = {'M. gluteus medius – Ventrale Fasern', 'M. gluteus medius – Dorsale Fasern', 'M. gluteus minimus – Ventrale Fasern', 'M. gluteus minimus – Dorsale Fasern', 'M. triceps surae – Caput mediale', 'M. triceps surae – Caput laterale', 'M. rhomboideus minor/major', 'M. pronator teres – Caput ulnare', 'M. flexor carpi ulnaris – Caput ulnare', 'M. multifidus', 'M. semispinalis', 'M. flexor digitorum superficialis – Caput humerale', 'M. flexor digitorum superficialis – Caput ulnare', 'M. flexor digitorum superficialis – Caput radiale'}
+SHEETS = [
+ ('ana-mt-hueft-knie', 'Muskeltabelle Hüfte und Knie', ['Untere Extremität_Hg_Kg'], 'Kennzeichne für dich die Funktionsgruppen: Flexoren, Extensoren, Abduktoren, Adduktoren, Außenrotatoren (pelvitrochantere Gruppe) – topographisch: ventrale/dorsale (ischiocrurale) Oberschenkelmuskulatur.', 'Fuß'),
+ ('ana-mt-fuss', 'Muskeltabelle Unterschenkel und Fuß', ['Untere Extremität_Fuß_Zehen'], 'Gruppen: Streckergruppe, Fibularisgruppe (Peronaeusgruppe), Flexorengruppe (oberflächlich/tief), kurze Muskeln des Fußrückens und der Fußsohle (Großzehenballen, Fußmitte, Kleinzehenballen).', 'Fuß'),
+ ('ana-mt-schulter', 'Muskeltabelle Schulter und Oberarm', ['Obere Extremität_Schulter', 'Obere Extremität_Oberarm'], 'Antagonistische Muskelschlingen: Elevation – Depression, VR – DR, Protraktion – Retraktion; Rotatorenmanschette; ventrale/dorsale Oberarmmuskeln.', 'Hand'),
+ ('ana-mt-hand', 'Muskeltabelle Unterarm und Hand', ['Obere Extremität_Hand_Finger'], 'Gruppen: ventrale Unterarmmuskeln (oberflächlich/tief), radiale und dorsale Unterarmmuskeln (oberflächlich/tief), kurze Handmuskeln (Thenar, Handmitte, Hypothenar). Funktionen ergänzt (in deiner Tabelle leer).', 'Hand'),
+ ('ana-mt-ruecken', 'Muskeltabelle Rücken (autochthone Rückenmuskulatur)', ['Truncus:ruecken'], 'Lateraler Trakt (sakrospinales Gerad- und spinotransversales Schrägsystem) und medialer Trakt (intertransversales/spinales Gerad- und transversospinales Schrägsystem), suboccipitale und spinokostale Muskeln. Innervation der autochthonen Rückenmuskeln: Rr. dorsales der Spinalnerven.', 'Rumpf'),
+ ('ana-mt-rumpf', 'Muskeltabelle Bauch, Thorax, Beckenboden, Hals', ['Truncus:rest'], 'Vordere und hintere Bauchmuskeln, Thoraxmuskeln (Diaphragma, Intercostales, Scaleni), Beckenboden (Diaphragma pelvis/urogenitale), Halsmuskeln (SCM, prävertebrale Muskeln).', 'Rumpf'),
+ ('ana-mt-kopf', 'Muskeltabelle Zungenbein- und Kaumuskeln', ['Hals und Schädel'], 'Obere und untere Zungenbeinmuskeln, Kaumuskulatur (alle N. mandibularis V3).', 'Kopf'),
+]
+def entries_for(key):
+    if key.startswith('Truncus'):
+        all_ = d['Truncus']
+        idx = next(i for i, e in enumerate(all_) if e['name'].startswith('M. rectus abdominis'))
+        return all_[:idx] if key.endswith('ruecken') else all_[idx:]
+    return d[key]
+def clean(list_, tag):
+    out = []; parents = {}
+    for e in list_:
+        e = dict(e)
+        e['name'] = fix(e['name']); e['extra'] = fix(e['extra'])
+        if DROP.match(e['name']): continue
+        ex = e['extra']
+        m = re.match(r'^(longus|brevis|superficialis|profundus|abdominis|posterior major|posterior minor|internus|externus)\b(.*)$', ex)
+        e['orig'] = e['name']
+        if m:
+            e['name'] += ' ' + m.group(1); ex = m.group(2).strip()
+        e['note'] = ex.replace('->', '→').strip(' ,')
+        for k in ('inn', 'u', 'a', 'f'): e[k] = fix(e[k]).replace('->', '→').strip(' ,')
+        if e['name'] in ('M. rectus capitis',): continue
+        out.append(e)
+    # parents
+    byname = {}
+    res = []
+    for e in out:
+        if e.get('parent'):
+            p = byname.get(fix(e['parent']))
+            if p:
+                p['hasChild'] = True
+                for k in ('inn', 'u', 'a'):
+                    if not e[k] and p[k]: e[k] = p[k]
+                if e['inn'].startswith('(') and p['inn'] and not p['inn'].startswith('('): e['inn'] = p['inn'] + ' ' + e['inn']
+                if not e['f'] and p['f']: e['f'] = p['f']
+                if not e['f']:
+                    for cand in (p['name'] + ' (' + tag + ')', p['name']):
+                        if FUNC.get(cand): e['f'] = FUNC[cand]; break
+                child = e['name']
+                if re.match(r'^(Pars|Caput|Ventrale|Dorsale|kurze|lange|proximaler|distaler)', child, re.I):
+                    e['name'] = p['name'] + ' – ' + child
+        else:
+            byname[e['name']] = e
+            byname[e.get('orig', e['name'])] = e
+        res.append(e)
+    final = []; seenN = set()
+    for e in res:
+        if e['name'] == 'M. flexor digitorum superficialis':
+            e.update({'inn': 'N. medianus (Plexus brachialis)', 'u': 'Caput humeroulnare: Epicondylus medialis humeri, Processus coronoideus; Caput radiale: distal der Tuberositas radii', 'f': FUNC['M. flexor digitorum superficialis']})
+            e['hasChild'] = False
+        if e.get('hasChild') and not e['u']: continue
+        # dedupe names across hand/foot
+        key = e['name']
+        for cand in (key + ' (' + tag + ')', key):
+            if cand in FUNC and FUNC[cand] and not e['f']: e['f'] = FUNC[cand]
+            for fld in ('f', 'inn'):
+                if (cand, fld) in FIXES: e[fld] = FIXES[(cand, fld)]
+        if key in DROPN or key.startswith('M. psoas minor'): continue
+        if key in OVR: e.update(OVR[key])
+        if not (e['inn'] or e['u'] or e['a'] or e['f']): continue
+        if e['name'] in seenN: continue
+        seenN.add(e['name'])
+        if e['name'] in ('Caput humerale', 'Caput ulnare', 'Caput radiale'): continue
+        final.append(e)
+    return final
+def js(s): return "'" + s.replace('\\', '\\\\').replace("'", "\\'") + "'"
+def mdcell(s): return s.replace('|', '/').strip() or '–'
+out = ['/* Muskeltabellen aus deiner Numbers-Datei "Vollständig alles" (Bewegungssystem).',
+       ' * Automatisch erzeugt mit tools/gen_muskeltabellen.py; fehlende Funktionen ergänzt, offensichtliche Fehler korrigiert. */', '']
+total = 0
+for tid, title, keys, intro, tag in SHEETS:
+    rows = []
+    for k in keys: rows += clean(entries_for(k), tag)
+    total += len(rows)
+    body = ['', '## So lernst du mit der Tabelle', intro, '', 'Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz).', '']
+    sec = None
+    for e in rows:
+        if e['section'] != sec and e['section']:
+            sec = e['section']; body += ['', '### ' + sec, '']
+            body += ['| Muskel | Innervation | Ursprung | Ansatz | Funktion |', '|---|---|---|---|---|']
+        elif sec is None:
+            sec = ''; body += ['| Muskel | Innervation | Ursprung | Ansatz | Funktion |', '|---|---|---|---|---|']
+        nm = '**' + e['name'] + '**' + (' · *' + e['note'] + '*' if e['note'] else '')
+        body.append('| ' + ' | '.join([mdcell(nm), mdcell(e['inn']), mdcell(e['u']), mdcell(e['a']), mdcell(e['f'])]) + ' |')
+    cards = []
+    for e in rows:
+        n = e['name']
+        if e['u'] or e['a']: cards.append([n + ': Ursprung und Ansatz?', 'U: ' + (e['u'] or '–') + ' · A: ' + (e['a'] or '–')])
+        if e['inn'] or e['f']: cards.append([n + ': Innervation und Funktion?', 'I: ' + (e['inn'] or '–') + ' · F: ' + (e['f'] or '–')])
+    seen = set(); cards = [c for c in cards if not (c[0] in seen or seen.add(c[0]))]
+    import random
+    rnd = random.Random(tid)
+    def short(inn):
+        m = re.search(r'(Nn?\. [a-zäöü]+(?: (?!und\b)[a-zäöü]+)?|Rr?\. (?:dorsales?|ventrales?)[^,;(]*|Ramus (?:dorsalis|ventralis) C\d|Ansa cervicalis|Plexus cervicalis(?: und brachialis)?|Ast des N\. mandibularis|kaudale Intercostalnerven|Zweige des N\. pudendus|Ast aus Plexus sacralis|direkte Fasern aus dem Plexus sacralis|direkte Fasern aus Plexus lumbalis)', inn)
+        return m.group(1).strip() if m else ''
+    pool = sorted({short(e['inn']) for e in rows if short(e['inn'])})
+    quiz = []
+    cand = [e for e in rows if short(e['inn'])]
+    rnd.shuffle(cand)
+    for e in cand:
+        corr = short(e['inn'])
+        others = [x for x in pool if x != corr and x.split()[-1] != corr.split()[-1]]
+        if len(others) < 3: continue
+        opts = rnd.sample(others, 3) + [corr]
+        rnd.shuffle(opts)
+        quiz.append({'q': 'Welcher Nerv innerviert ' + e['name'] + '?', 'o': opts, 'a': opts.index(corr)})
+        if len(quiz) >= 15: break
+    out.append('PHYSIO.topic({')
+    out.append("  id: '%s'," % tid)
+    out.append("  subject: 'ana-bewegung', lpe: 2, section: 'Muskeltabellen (U · A · I · F)',")
+    out.append('  title: %s,' % js(title))
+    out.append("  focus: 'Ursprung, Ansatz, Innervation und Funktion jedes Muskels – in der mündlichen Prüfung am Muskelmann zeigen und benennen.',")
+    out.append('  body: `' + '\n'.join(body).replace('`', "'").replace('${', '$ {') + '\n`,')
+    out.append('  cards: [')
+    out.append(',\n'.join('    [%s, %s]' % (js(q), js(a)) for q, a in cards))
+    out.append('  ],')
+    out.append('  quiz: [')
+    out.append(',\n'.join('    { q: %s, o: [%s], a: %d }' % (js(x['q']), ', '.join(js(o) for o in x['o']), x['a']) for x in quiz))
+    out.append('  ],')
+    out.append("  sources: 'Numbers-Datei „Vollständig alles“ (Muskeltabellen).'")
+    out.append('});\n')
+open(sys.argv[2], 'w').write('\n'.join(out))
+print('muscles', total)

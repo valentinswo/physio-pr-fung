@@ -7,7 +7,7 @@
 
 PHYSIO.topic({
   id: 'ana-orientierung',
-  subject: 'anatomie', lpe: 1, section: 'Bauplan & Nomenklatur',
+  subject: 'ana-allgemein', lpe: 1, section: 'Bauplan & Nomenklatur',
   title: 'Körpergliederung, Ebenen, Achsen, Richtungs- und Bewegungsbezeichnungen',
   focus: 'Nomenklatur sicher übersetzen (deutsch ↔ anatomisch), Ebenen/Achsen in anatomischer Sprache **und** FBL-Sprache (Klein-Vogelbach) – kam in jeder Kurzkontrolle dran.',
   body: `
@@ -132,7 +132,7 @@ Gelenkbeweglichkeit wird aus der Nullstellung gemessen und als **drei Zahlen** n
 
 PHYSIO.topic({
   id: 'ana-zytologie',
-  subject: 'anatomie', lpe: 1, section: 'Zytologie & Histologie',
+  subject: 'ana-allgemein', lpe: 1, section: 'Zytologie & Histologie',
   title: 'Zelle: Aufbau, Organellen, Zellteilung, Genetik',
   focus: 'Zellbestandteile mit Funktion zuordnen (Arbeitsblatt „Allgemeiner Bauplan einer Zelle“), Mitose vs. Meiose, Zellzyklus.',
   body: `
@@ -226,7 +226,7 @@ Nur in Keimzellen: **zwei Teilungen** → **4 haploide Zellen** (n = 23), geneti
 
 PHYSIO.topic({
   id: 'ana-histo-epithel-binde',
-  subject: 'anatomie', lpe: 1, section: 'Zytologie & Histologie',
+  subject: 'ana-allgemein', lpe: 1, section: 'Zytologie & Histologie',
   title: 'Gewebe I: Epithel-, Binde- und Stützgewebe (Knorpel, Knochen)',
   focus: '„Definieren Sie den Begriff Gewebe und nennen Sie die vier Hauptarten“ (Komplexe Leistungskontrolle Histologie). Knorpelarten mit Vorkommen; Osteon-Aufbau.',
   body: `
@@ -320,7 +320,7 @@ Bestehen aus **Zellen** (ortsständig: Fibroblasten, Chondrozyten, Osteozyten; m
 
 PHYSIO.topic({
   id: 'ana-histo-muskel-nerv',
-  subject: 'anatomie', lpe: 1, section: 'Zytologie & Histologie',
+  subject: 'ana-allgemein', lpe: 1, section: 'Zytologie & Histologie',
   title: 'Gewebe II: Muskel- und Nervengewebe',
   focus: 'Drei Muskelgewebsarten vergleichen (Tabelle „Histologie Muskelgewebe Überblick“), Sarkomer und Gleitfilamenttheorie, Aufbau Neuron + Gliazellen.',
   body: `
@@ -408,7 +408,7 @@ Bündel von Axonen mit Hüllen: **Endoneurium** (um jedes Axon) → **Perineuriu
 
 PHYSIO.topic({
   id: 'ana-knochenlehre',
-  subject: 'anatomie', lpe: 1, section: 'Bauprinzipien des Bewegungsapparates',
+  subject: 'ana-allgemein', lpe: 1, section: 'Bauprinzipien des Bewegungsapparates',
   title: 'Allgemeine Knochenlehre (Osteologie)',
   focus: 'Funktionen des Knochens (7), Knochenformen mit Beispielen (lat./dt.), Gliederung des Röhrenknochens, Periost, Ossifikation, funktionelle Anpassung.',
   body: `
@@ -496,7 +496,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-gelenklehre',
-  subject: 'anatomie', lpe: 1, section: 'Bauprinzipien des Bewegungsapparates',
+  subject: 'ana-allgemein', lpe: 1, section: 'Bauprinzipien des Bewegungsapparates',
   title: 'Allgemeine Gelenklehre (Arthrologie)',
   focus: 'Synarthrosen (Syndesmose, Synchondrose, Symphyse, Synostose) vs. Diarthrosen mit Beispielen; Aufbau des echten Gelenks inkl. Hilfseinrichtungen; 5 Gelenktypen + Amphiarthrose mit Freiheitsgraden.',
   body: `
@@ -604,7 +604,7 @@ Sonderform: **Drehscharniergelenk** (Trochoginglymus) – Kniegelenk (Flexion/Ex
 
 PHYSIO.topic({
   id: 'ana-muskellehre',
-  subject: 'anatomie', lpe: 1, section: 'Bauprinzipien des Bewegungsapparates',
+  subject: 'ana-allgemein', lpe: 1, section: 'Bauprinzipien des Bewegungsapparates',
   title: 'Allgemeine Muskellehre (Myologie)',
   focus: 'Muskelformen, Hilfseinrichtungen, Ursprung/Ansatz, Agonist/Antagonist/Synergist, aktive/passive Insuffizienz, Kontraktionsformen, Hebel – Grundlage für jede Muskelfrage.',
   body: `

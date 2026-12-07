@@ -7,7 +7,7 @@
 
 PHYSIO.topic({
   id: 'ana-rumpf-wirbel',
-  subject: 'anatomie', lpe: 2, section: 'Rumpf & Wirbelsäule',
+  subject: 'ana-bewegung', lpe: 2, section: 'Rumpf & Wirbelsäule',
   title: 'Wirbelsäule: Aufbau, Wirbel und regionale Besonderheiten',
   focus: 'Grundbauplan des Wirbels, Unterschiede HWS/BWS/LWS/Sacrum am Einzelwirbel demonstrieren; Krümmungen und Bewegungssegment.',
   body: `
@@ -94,7 +94,7 @@ Kleinste funktionelle Einheit der Wirbelsäule: **zwei benachbarte Wirbel** + **
 
 PHYSIO.topic({
   id: 'ana-rumpf-ws-gelenke',
-  subject: 'anatomie', lpe: 2, section: 'Rumpf & Wirbelsäule',
+  subject: 'ana-bewegung', lpe: 2, section: 'Rumpf & Wirbelsäule',
   title: 'Verbindungen der Wirbelsäule: Bandscheibe, Bänder, Wirbelbogengelenke, Statik',
   focus: 'Symphysis intervertebralis, Artt. zygapophysiales, Unkovertebralgelenke, Bandapparat mit Funktion; Bewegungsausmaße je Abschnitt; Statik und Dynamik.',
   body: `
@@ -181,7 +181,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-rumpf-obere-hws',
-  subject: 'anatomie', lpe: 2, section: 'Rumpf & Wirbelsäule',
+  subject: 'ana-bewegung', lpe: 2, section: 'Rumpf & Wirbelsäule',
   title: 'Obere HWS (Kopfgelenke) und kurze Nackenmuskeln',
   focus: 'Orientierungsfrage 1: funktioneller Aufbau der oberen HWS, segmentale Muskulatur (Mm. suboccipitales) mit U/A/I/F, Überblick globale Muskulatur.',
   body: `
@@ -269,7 +269,7 @@ Autochthone Rückenmuskulatur, Innervation: **N. suboccipitalis** (R. posterior 
 
 PHYSIO.topic({
   id: 'ana-rumpf-untere-hws',
-  subject: 'anatomie', lpe: 2, section: 'Rumpf & Wirbelsäule',
+  subject: 'ana-bewegung', lpe: 2, section: 'Rumpf & Wirbelsäule',
   title: 'Untere HWS: funktioneller Aufbau und Muskulatur für Extension, Flexion, Lateralflexion',
   focus: 'Orientierungsfrage 2: funktioneller Aufbau der unteren HWS + bewegende Muskulatur (Extension ODER Flexion ODER Lateralflexion) mit U/A oder Verlauf, Innervation, weiteren Funktionen.',
   body: `
@@ -349,7 +349,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-rumpf-rueckenmuskeln',
-  subject: 'anatomie', lpe: 2, section: 'Rumpf & Wirbelsäule',
+  subject: 'ana-bewegung', lpe: 2, section: 'Rumpf & Wirbelsäule',
   title: 'Autochthone Rückenmuskulatur (M. erector spinae) und nicht-autochthone Rückenmuskeln',
   focus: 'Gliederung in lateralen/medialen Trakt und Systeme (Gerad- vs. Schrägsystem) mit Funktion einseitig/beidseitig – Grundlage für alle WS-Bewegungsfragen.',
   body: `
@@ -415,7 +415,7 @@ Eingewanderte Muskeln, innerviert durch **Rr. anteriores** bzw. Plexus/Hirnnerve
 
 PHYSIO.topic({
   id: 'ana-rumpf-bauchwand',
-  subject: 'anatomie', lpe: 2, section: 'Rumpf & Wirbelsäule',
+  subject: 'ana-bewegung', lpe: 2, section: 'Rumpf & Wirbelsäule',
   title: 'Bauchmuskulatur, Rektusscheide und Leistenkanal',
   focus: 'Vordere, seitliche und hintere Bauchmuskeln mit U/A/I/F; Rektusscheide; Leistenkanal (Lehrplan explizit) mit Wänden, Öffnungen, Inhalt und Hernien.',
   body: `
@@ -499,7 +499,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-rumpf-bws-lws-muskeln',
-  subject: 'anatomie', lpe: 2, section: 'Rumpf & Wirbelsäule',
+  subject: 'ana-bewegung', lpe: 2, section: 'Rumpf & Wirbelsäule',
   title: 'BWS und LWS: Muskulatur nach Bewegungsrichtung, Lastübertragung und Stabilisation',
   focus: 'Orientierungsfragen 3 + 4: bewegende Muskulatur BWS/LWS für Extension/Flexion, Lateralflexion, ipsi-/kontralaterale Rotation; Lastübertragung am lumbosakralen Übergang; Stabilisierung der LWS in der Sagittalebene.',
   body: `
@@ -586,7 +586,7 @@ Haltung der LWS hängt von der **Beckenstellung** ab (Becken als Basis):
 
 PHYSIO.topic({
   id: 'ana-rumpf-thorax-atmung',
-  subject: 'anatomie', lpe: 2, section: 'Rumpf & Wirbelsäule',
+  subject: 'ana-bewegung', lpe: 2, section: 'Rumpf & Wirbelsäule',
   title: 'Thorax, Wirbel-Rippen-Gelenke und Atemmuskulatur',
   focus: 'Orientierungsfrage 5: funktioneller Aufbau der Wirbel-Rippen-Gelenke + bewegende Muskulatur für Inspiration ODER Exspiration mit U/A und Innervation.',
   body: `
@@ -683,7 +683,7 @@ In Ruhe erfolgt die Exspiration **passiv** (elastische Rückstellkräfte von Lun
 
 PHYSIO.topic({
   id: 'ana-rumpf-becken',
-  subject: 'anatomie', lpe: 2, section: 'Rumpf & Wirbelsäule',
+  subject: 'ana-bewegung', lpe: 2, section: 'Rumpf & Wirbelsäule',
   title: 'Becken: Verbindungen (ISG, Symphyse) und Beckenboden',
   focus: 'Orientierungsfrage 7: funktioneller Aufbau der Verbindungen des Beckens + Aufbau des Beckenbodens mit U/A oder Verlauf, Innervation und Funktionen.',
   body: `

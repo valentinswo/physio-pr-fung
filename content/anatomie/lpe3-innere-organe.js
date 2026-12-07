@@ -8,7 +8,7 @@
 
 PHYSIO.topic({
   id: 'ana-io-herz',
-  subject: 'anatomie', lpe: 3, section: 'Herz-Kreislauf',
+  subject: 'ana-innere', lpe: 3, section: 'Herz-Kreislauf',
   title: 'Herz: Lage, Aufbau, Klappen, Erregungsleitung, Versorgung',
   focus: 'Lage im Mediastinum, Wandschichten, Herzhöhlen und Klappen mit Blutfluss, Erregungsleitungssystem, Koronararterien.',
   body: `
@@ -81,7 +81,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-io-kreislauf',
-  subject: 'anatomie', lpe: 3, section: 'Herz-Kreislauf',
+  subject: 'ana-innere', lpe: 3, section: 'Herz-Kreislauf',
   title: 'Gefäßsystem: Kreisläufe, Arterien- und Venenstämme, Pfortaderkreislauf',
   focus: 'Körper-/Lungenkreislauf, Wandbau der Gefäße, Aorta mit Ästen und Versorgungsgebieten, große Venen, Pfortaderkreislauf (Lehrplan explizit).',
   body: `
@@ -157,7 +157,7 @@ Plazenta → V. umbilicalis → **Ductus venosus** (Leberumgehung) → V. cava i
 
 PHYSIO.topic({
   id: 'ana-io-lymphsystem',
-  subject: 'anatomie', lpe: 3, section: 'Lymph-, Blut- & Abwehrsystem',
+  subject: 'ana-innere', lpe: 3, section: 'Lymph-, Blut- & Abwehrsystem',
   title: 'Lymphsystem: Lymphgefäße und lymphatische Organe',
   focus: 'Bedeutung des Lymphsystems, Aufbau der Lymphbahnen bis zum Venenwinkel, Lymphknoten, Milz, Thymus, Tonsillen – Grundlage der manuellen Lymphdrainage.',
   body: `
@@ -226,7 +226,7 @@ Tonsilla pharyngea (Rachenmandel, „Polypen“), Tonsillae palatinae (Gaumenman
 
 PHYSIO.topic({
   id: 'ana-io-blut-abwehr',
-  subject: 'anatomie', lpe: 3, section: 'Lymph-, Blut- & Abwehrsystem',
+  subject: 'ana-innere', lpe: 3, section: 'Lymph-, Blut- & Abwehrsystem',
   title: 'Blut und Abwehrsystem',
   focus: 'Blutzusammensetzung, Blutzellen mit Funktion und Normwerten, unspezifische und spezifische Abwehr (Zellen und Organe).',
   body: `
@@ -298,7 +298,7 @@ Transport (O₂, CO₂, Nährstoffe, Hormone, Stoffwechselprodukte), Wärmeverte
 
 PHYSIO.topic({
   id: 'ana-io-atmung',
-  subject: 'anatomie', lpe: 3, section: 'Respirationssystem',
+  subject: 'ana-innere', lpe: 3, section: 'Respirationssystem',
   title: 'Respirationssystem: obere und untere Atemwege, Lunge, Pleura – Atmung, Phonation, Schluckakt',
   focus: 'Oberer/unterer Respirationstrakt (Anteile, Grenzen, Aufgaben), Bronchialbaum makro-/mikroskopisch, Pulmones und Pleura, Zusammenwirken von Respiration, Phonation und Schluckakt.',
   body: `
@@ -392,7 +392,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-io-verdauung',
-  subject: 'anatomie', lpe: 3, section: 'Verdauungssystem',
+  subject: 'ana-innere', lpe: 3, section: 'Verdauungssystem',
   title: 'Verdauungssystem, Bauchhöhle und Bauchfellbeziehungen',
   focus: 'Organe des Verdauungstrakts mit Lage und Funktion, Leber/Galle/Pankreas, Peritoneum mit intra-, retro- und extraperitonealer Lage.',
   body: `
@@ -463,7 +463,7 @@ Epigastrium, rechter/linker Hypochondrium, Umbilikalregion, rechte/linke Flanke,
 
 PHYSIO.topic({
   id: 'ana-io-urogenital',
-  subject: 'anatomie', lpe: 3, section: 'Urogenital- & endokrines System',
+  subject: 'ana-innere', lpe: 3, section: 'Urogenital- & endokrines System',
   title: 'Urogenitalsystem: Harnorgane und Geschlechtsorgane',
   focus: 'Niere (Lage, Aufbau, Nephron), ableitende Harnwege, Kontinenz; männliche und weibliche Geschlechtsorgane mit Funktion.',
   body: `
@@ -528,7 +528,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-io-endokrin',
-  subject: 'anatomie', lpe: 3, section: 'Urogenital- & endokrines System',
+  subject: 'ana-innere', lpe: 3, section: 'Urogenital- & endokrines System',
   title: 'Endokrines System: Drüsen, Hormone und ihre Wirkungen',
   focus: 'Bedeutung des Hormonsystems, Regelkreis Hypothalamus–Hypophyse, Hormondrüsen mit Lage, Hormon und Wirkung.',
   body: `

@@ -7,7 +7,7 @@
 
 PHYSIO.topic({
   id: 'ana-oe-knochen',
-  subject: 'anatomie', lpe: 2, section: 'Schultergürtel & obere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Schultergürtel & obere Extremität',
   title: 'Knochen des Schultergürtels und der oberen Extremität',
   focus: 'Knochenpunkte am Skelett zeigen und lateinisch benennen (Testat): Clavicula, Scapula, Humerus, Radius/Ulna, Handwurzel.',
   body: `
@@ -104,7 +104,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-oe-schultergelenke',
-  subject: 'anatomie', lpe: 2, section: 'Schultergürtel & obere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Schultergürtel & obere Extremität',
   title: 'Gelenke des Schultergürtels und Schultergelenk – funktioneller Aufbau',
   focus: '„Erläutern und demonstrieren Sie den funktionellen Aufbau“ von SCG, ACG, Gleiträumen und Art. humeri inkl. passiver/aktiver Sicherung und skapulohumeralem Rhythmus.',
   body: `
@@ -206,7 +206,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-oe-muskeln-schultergürtel',
-  subject: 'anatomie', lpe: 2, section: 'Schultergürtel & obere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Schultergürtel & obere Extremität',
   title: 'Muskulatur des Schultergürtels und Muskelschlingen der Scapula',
   focus: 'Muskeln mit U/A/I/F am Muskelmann; Zuordnung zu den Scapula-Bewegungen und **Muskelschlingen** (Elevations-Depressions-Schlinge, Abduktions-Adduktions-Schlinge, Rotatorenschlinge).',
   body: `
@@ -279,7 +279,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-oe-muskeln-schultergelenk',
-  subject: 'anatomie', lpe: 2, section: 'Schultergürtel & obere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Schultergürtel & obere Extremität',
   title: 'Muskulatur des Schultergelenks (inkl. Rotatorenmanschette)',
   focus: 'Bewegende Muskulatur des Schultergelenks nach Bewegungsrichtung (Flexoren, Extensoren, Abduktoren, Adduktoren, Innen-/Außenrotatoren) mit U/A/I/F.',
   body: `
@@ -362,7 +362,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-oe-ellenbogen',
-  subject: 'anatomie', lpe: 2, section: 'Schultergürtel & obere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Schultergürtel & obere Extremität',
   title: 'Ellenbogengelenk, Unterarmgelenke und Oberarmmuskulatur',
   focus: 'Funktioneller Aufbau der Art. cubiti (3 Teilgelenke, Bänder), Pro-/Supination (proximales + distales Radioulnargelenk), Flexoren/Extensoren und Pro-/Supinatoren mit U/A/I/F.',
   body: `
@@ -452,7 +452,7 @@ Drei Teilgelenke in **einer gemeinsamen Gelenkkapsel**:
 
 PHYSIO.topic({
   id: 'ana-oe-hand-gelenke',
-  subject: 'anatomie', lpe: 2, section: 'Schultergürtel & obere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Schultergürtel & obere Extremität',
   title: 'Hand- und Fingergelenke – funktioneller Aufbau',
   focus: '„Das Handgelenk“: proximales (Art. radiocarpalis) und distales Handgelenk (Art. mediocarpalis), Bänder, Karpaltunnel; Daumensattelgelenk; MCP/PIP/DIP mit Bewegungsausmaßen.',
   body: `
@@ -539,7 +539,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-oe-muskeln-hand',
-  subject: 'anatomie', lpe: 2, section: 'Schultergürtel & obere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Schultergürtel & obere Extremität',
   title: 'Muskulatur von Unterarm, Hand und Fingern',
   focus: 'Unterarmflexoren (oberflächlich/tief) und -extensoren mit den **6 Sehnenfächern**, Thenar/Hypothenar, Mm. interossei und lumbricales; Innervation (Medianus/Ulnaris/Radialis) sicher zuordnen.',
   body: `
@@ -663,7 +663,7 @@ Sehnenplatte über dem Fingerrücken aus Sehne des M. extensor digitorum (Tractu
 
 PHYSIO.topic({
   id: 'ana-oe-plexus-gefaesse',
-  subject: 'anatomie', lpe: 2, section: 'Schultergürtel & obere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Schultergürtel & obere Extremität',
   title: 'Plexus brachialis, Achselhöhle und Gefäße der oberen Extremität',
   focus: 'Aufbau des Plexus brachialis (Wurzeln → Trunci → Fasciculi → Nerven), Verlauf und Versorgungsgebiet der großen Armnerven, Läsionsbilder; Grenzen/Inhalt der Achselhöhle; arterielle Versorgung.',
   body: `
