@@ -1,0 +1,45 @@
+/* Faecher – Fächer und Lehrplaneinheiten (LPE) nach dem Lehrplan für die Berufsfachschule
+ * Physiotherapeut/Physiotherapeutin des Freistaates Sachsen (2005/2020, freigegeben ab 1.8.2020).
+ * Prüfung nach PhysTh-APrV (Stand: zuletzt geändert 7.6.2023):
+ *  schriftlich (§ 12): FG1 BGS + Psych/Päd/Soz · FG2 Physik/Biomechanik, Trainingslehre, Bewegungslehre ·
+ *                      FG3 Prävention & Reha + Methodische Anwendung · FG4 Spezielle Krankheitslehre
+ *  mündlich (§ 13):    Anatomie (≤30 min), Physiologie (≤15 min), Spezielle Krankheitslehre (≤30 min)
+ *  praktisch (§ 14):   KG-Techniken/Bewegungserziehung · Massage/Elektro/Hydro · Methodische Anwendung am Patienten
+ */
+
+PHYSIO.subject({
+  id: 'anatomie',
+  title: 'Anatomie',
+  icon: '🦴',
+  hours: 240,
+  exam: ['mündlich'],
+  info: 'Mündliches Prüfungsfach der staatlichen Prüfung (§ 13 PhysTh-APrV, max. 30 Minuten, zwei Fachprüfer, einzeln oder in Gruppen bis 5). In der mündlichen Prüfung wird typischerweise am Skelett/Muskelmann demonstriert: funktioneller Aufbau eines Gelenks + bewegende Muskulatur mit Ursprung, Ansatz, Innervation, Funktion.',
+  lpe: [
+    { nr: 1, title: 'Grundlagen der Anatomie', hours: 30 },
+    { nr: 2, title: 'Funktionelle Anatomie des Bewegungsapparates', hours: 80 },
+    { nr: 3, title: 'Anatomie der inneren Organe', hours: 30 },
+    { nr: 4, title: 'Anatomie des Nervensystems', hours: 40 },
+    { nr: 5, title: 'Anatomie der Sinnesorgane und der Haut', hours: 10 }
+  ]
+});
+
+/* Weitere Prüfungsfächer – Inhalte folgen mit den nächsten Lernordnern */
+[
+  ['physiologie', 'Physiologie', '🫀', 140, ['mündlich']],
+  ['spez-krankheitslehre', 'Spezielle Krankheitslehre', '🩺', 360, ['schriftlich', 'mündlich']],
+  ['allg-krankheitslehre', 'Allgemeine Krankheitslehre', '🧫', 30, []],
+  ['bgs', 'Berufs-, Gesetzes- und Staatskunde', '⚖️', 40, ['schriftlich']],
+  ['praevention-reha', 'Prävention und Rehabilitation', '♻️', 20, ['schriftlich']],
+  ['hygiene', 'Hygiene', '🧼', 30, []],
+  ['physik-biomechanik', 'Angewandte Physik und Biomechanik', '📐', 40, ['schriftlich']],
+  ['trainingslehre', 'Trainingslehre', '🏋️', 40, ['schriftlich']],
+  ['psych-paed-soz', 'Psychologie / Pädagogik / Soziologie', '🧠', 60, ['schriftlich']],
+  ['bewegungslehre', 'Bewegungslehre', '🚶', 60, ['schriftlich']],
+  ['bewegungserziehung', 'Bewegungserziehung', '⛹️', 120, ['praktisch']],
+  ['befund', 'Befund- und Untersuchungstechniken', '📋', 100, []],
+  ['kg-techniken', 'Krankengymnastische Behandlungstechniken', '🤸', 500, ['praktisch']],
+  ['methodische-anwendungen', 'Methodische Anwendung in den med. Fachgebieten', '🏥', 700, ['schriftlich', 'praktisch']],
+  ['massage', 'Massagetherapie', '💆', 150, ['praktisch']],
+  ['elektro', 'Elektro-, Licht-, Strahlentherapie', '⚡', 60, ['praktisch']],
+  ['hydro', 'Hydro-, Balneo-, Thermo- und Inhalationstherapie', '💧', 60, ['praktisch']]
+].forEach(([id, title, icon, hours, exam]) => PHYSIO.subject({ id, title, icon, hours, exam, lpe: [] }));
