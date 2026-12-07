@@ -10,7 +10,7 @@ PHYSIO.topic({
 ## So lernst du mit der Tabelle
 Kennzeichne für dich die Funktionsgruppen: Flexoren, Extensoren, Abduktoren, Adduktoren, Außenrotatoren (pelvitrochantere Gruppe) – topographisch: ventrale/dorsale (ischiocrurale) Oberschenkelmuskulatur.
 
-Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz).
+Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz, HaG = Handgelenk, RAbd/UAbd = Radial-/Ulnarabduktion, Rad.Ul.G = Radioulnargelenk, DSG = Daumensattelgelenk, DGG = Daumengrundgelenk, IP (DEG) = Daumenendgelenk).
 
 | Muskel | Innervation | Ursprung | Ansatz | Funktion |
 |---|---|---|---|---|
@@ -136,7 +136,7 @@ PHYSIO.topic({
 ## So lernst du mit der Tabelle
 Gruppen: Streckergruppe, Fibularisgruppe (Peronaeusgruppe), Flexorengruppe (oberflächlich/tief), kurze Muskeln des Fußrückens und der Fußsohle (Großzehenballen, Fußmitte, Kleinzehenballen).
 
-Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz).
+Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz, HaG = Handgelenk, RAbd/UAbd = Radial-/Ulnarabduktion, Rad.Ul.G = Radioulnargelenk, DSG = Daumensattelgelenk, DGG = Daumengrundgelenk, IP (DEG) = Daumenendgelenk).
 
 | Muskel | Innervation | Ursprung | Ansatz | Funktion |
 |---|---|---|---|---|
@@ -253,7 +253,7 @@ PHYSIO.topic({
 ## So lernst du mit der Tabelle
 Antagonistische Muskelschlingen: Elevation – Depression, VR – DR, Protraktion – Retraktion; Rotatorenmanschette; ventrale/dorsale Oberarmmuskeln.
 
-Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz).
+Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz, HaG = Handgelenk, RAbd/UAbd = Radial-/Ulnarabduktion, Rad.Ul.G = Radioulnargelenk, DSG = Daumensattelgelenk, DGG = Daumengrundgelenk, IP (DEG) = Daumenendgelenk).
 
 | Muskel | Innervation | Ursprung | Ansatz | Funktion |
 |---|---|---|---|---|
@@ -377,107 +377,107 @@ PHYSIO.topic({
   focus: 'Ursprung, Ansatz, Innervation und Funktion jedes Muskels – in der mündlichen Prüfung am Muskelmann zeigen und benennen.',
   body: `
 ## So lernst du mit der Tabelle
-Gruppen: ventrale Unterarmmuskeln (oberflächlich/tief), radiale und dorsale Unterarmmuskeln (oberflächlich/tief), kurze Handmuskeln (Thenar, Handmitte, Hypothenar). Funktionen ergänzt (in deiner Tabelle leer).
+Gruppen: ventrale Unterarmmuskeln (oberflächlich/tief), radiale und dorsale Unterarmmuskeln (oberflächlich/tief), kurze Handmuskeln (Thenar, Handmitte, Hypothenar). Funktionen aus deiner überarbeiteten Tabelle.
 
-Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz).
+Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz, HaG = Handgelenk, RAbd/UAbd = Radial-/Ulnarabduktion, Rad.Ul.G = Radioulnargelenk, DSG = Daumensattelgelenk, DGG = Daumengrundgelenk, IP (DEG) = Daumenendgelenk).
 
 | Muskel | Innervation | Ursprung | Ansatz | Funktion |
 |---|---|---|---|---|
-| **M. pronator teres** | N. medianus (Plexus brachialis) | Caput humerale: Epicondylus medialis humeri; Caput ulnare: Processus coronoideus ulnae | Mitte des Corpus radii (radiale Seite) | EG: Pronation, Flexion |
-| **M. flexor digitorum superficialis** | N. medianus (Plexus brachialis) | Caput humeroulnare: Epicondylus medialis humeri, Processus coronoideus; Caput radiale: distal der Tuberositas radii | mit 2 Zügel an der Basis der Phalanx media des 2.-5. Fingers | PIP + MCP (2–5): Flex; HG: Palmarflexion |
-| **M. flexor carpi radialis** | N. medianus (Plexus brachialis) | Epicondylus medialis humeri | Palmarfläche der Basis des Os metacarpale II (III) | HG: Palmarflexion, Radialabduktion; EG: Pronation (schwach) |
-| **M. palmaris longus** | N. medianus (Plexus brachialis) | Epicondylus medialis humeri | Palmaraponeurose | HG: Palmarflexion; spannt Palmaraponeurose |
-| **M. flexor carpi ulnaris** | N. ulnaris (Plexus brachialis) | Caput humerale: Epicondylus medialis humeri; Caput ulnare: Olecranon, oberes Drittel der Margo posterior ulnae | Os pisiforme (→ Os hamatum), Basis des Os metacarpale V | HG: Palmarflexion, Ulnarabduktion |
-| **M. pronator quadratus** | N. medianus (Plexus brachialis) | distales Viertel der Palmarfläche der Ulna | distales Viertel der Palmarfläche des Radius | Pronation (Hauptpronator) |
-| **M. flexor digitorum profundus** | N. medianus (Finger 2/3); N. ulnaris (Finger 4/5) (Plexus brachialis) | prox. 2/3 der Palmarfläche der Ulna und Membrana interossea | Basen der Phalanx distalis des 2.-5. Fingers | DIP + PIP + MCP (2–5): Flex; HG: Palmarflexion |
-| **M. flexor pollicis longus** | N. medianus (Plexus brachialis) | Vorderfläche Radius unter der Tuberositas radii, Membrana interossea | Basis der Phalanx distalis des Daumens | IP + MCP (1): Flex; HG: Palmarflexion |
-| **M. brachioradialis** | N. radialis (Plexus brachialis) | proximal des Epicondylus lateralis humeri | Processus styloideus radii | EG: Flexion (v. a. in Mittelstellung), bringt Unterarm in Mittelstellung zwischen Pro- und Supination |
-| **M. extensor carpi radialis longus** | N. radialis (Plexus brachialis) | über Epicondylus lateralis humeri (unter U. des M. brachiorad.) | Basis des Os metacarpale II (dorsal) | HG: Dorsalextension, Radialabduktion; EG: Flexion (schwach) |
-| **M. extensor carpi radialis brevis** | N. radialis (Plexus brachialis) | Epicondylus lateralis humeri, Lig. collat. rad. und anulare radii | Basis des Os metacarpale III (dorsal) | HG: Dorsalextension, Radialabduktion |
-| **M. extensor digitorum** | N. radialis (Plexus brachialis) | Epicondylus lateralis humeri | Dorsalaponeurose des 2.-5. Fingers | MCP/PIP/DIP (2–5): Ext; HG: Dorsalextension |
-| **M. extensor digiti minimi** | N. radialis (Plexus brachialis) | Epicondylus lateralis humeri | Dorsalaponeurose 5. Finger | Ext 5. Finger; HG: Dorsalextension, Ulnarabduktion |
-| **M. extensor carpi ulnaris** | N. radialis (Plexus brachialis) | Epicondylus lateralis humeri dorsales Corpus ulnae | Basis Os metacarpale V | HG: Dorsalextension, Ulnarabduktion |
-| **M. supinator** | N. radialis (Plexus brachialis) | Crista m. supinatoris ulnae, Epicondylus lateralis humeri, Lig. collat. rad. und anulare radii | Radius (unter Tuberositas radii) | Supination |
-| **M. abductor pollicis longus** | N. radialis (Plexus brachialis) | Dorsalfläche von Radius und Ulna; Membrana interossea | Basis Os metacarpale I (verläuft im 1. Sehnenfach) | CMC (1): Abd (Radialabduktion); HG: Radialabduktion |
-| **M. extensor pollicis brevis** | N. radialis (Plexus brachialis) | distal des M. abd. poll. longus an Radius und Membrana interossea | Basis der Phalanx proximalis des Daumens | MCP (1): Ext; CMC (1): Abd/Ext |
-| **M. extensor pollicis longus** | N. radialis (Plexus brachialis) | Dorsalfläche der Ulna und Membrana interossea distal des M. ext. poll. brevis | Basis der Phalanx distalis des Daumens | IP + MCP (1): Ext; CMC (1): Reposition/Add; HG: Dorsalextension |
-| **M. extensor indicis** | N. radialis (Plexus brachialis) | distales Drittel der Facies dorsalis ulnae, Membrana interossea | Dorsalaponeurose Zeigefinger | Ext Zeigefinger (unabhängig) |
-| **Mm. interossei palmares (3)** | N. ulnaris (Plexus brachialis) | Os metacarpale II/IV/V | Basen der entspr. Phalanx prox., strahlen in Dorsalaponeurose | MCP: Add (zum Mittelfinger), Flex; PIP/DIP: Ext |
-| **Mm. interossei dorsales (4)** | N. ulnaris | zweiköpfig an benachbarten Ossa metacarpi | Phalanx prox. 2.-4. Finger und Dorsalaponeurose (3.Finger 2x) | MCP: Abd (vom Mittelfinger weg), Flex; PIP/DIP: Ext |
-| **Mm. lumbricales (4)** | N. medianus (radial 2x) und N. ulnaris (ulnar 2x) (Plexus brachialis) | radiale Seite der Sehnen des M. flex. dig. prof. | Basen der entspr. Phalanx prox., strahlen in Dorsalaponeurose | MCP (2–5): Flex; PIP/DIP: Ext |
-| **M. abductor pollicis brevis** | N. medianus (Plexus brachialis) | Tuberculum ossis scaphoidei, Retinaculum flexorum | über radiales Sesambein zur Basis der Grundphalanx des Daumens, Dorsalaponeurose | CMC (1): Palmarabduktion; Opposition (Teil) |
-| **M. flexor pollicis brevis – Caput superficiale** | N. medianus (Plexus brachialis) | Retinaculum flexorum | radiales Sesambein, Basis der Grundphalanx I, Dorsalaponeurose | MCP (1): Flex; Opposition (Teil) |
-| **M. flexor pollicis brevis – Caput profundum** | N. ulnaris (Plexus brachialis) | Os trapezium, Os trapezoideum, Os capitatum | radiales Sesambein, Basis der Grundphalanx I, Dorsalaponeurose | MCP (1): Flex; Opposition (Teil) |
-| **M. adductor pollicis – Caput transversum** | N. ulnaris (Plexus brachialis) | ganze Länge des Os metacarpale III | ulnares Sesambein des Daumengrundgelenks, Basis der Grundphalanx I, Dorsalaponeurose | CMC (1): Add (Daumen an Zeigefinger), MCP (1): Flex; Schlüssel-/Spitzgriff |
-| **M. adductor pollicis – Caput obliquum** | N. ulnaris | Os trapezoideum, Os capitatum | ulnares Sesambein des Daumengrundgelenks, Basis der Grundphalanx I, Dorsalaponeurose | CMC (1): Add (Daumen an Zeigefinger), MCP (1): Flex; Schlüssel-/Spitzgriff |
-| **M. opponens pollicis** | N. medianus (Plexus brachialis) | Os trapezium, Retinaculum flexorum | radialer Rand des Os metacarp. I | CMC (1): Opposition |
-| **M. abductor digiti minimi** | N. ulnaris (Plexus brachialis) | Os pisiforme, Retinaculum flexorum | ulnarer Rand der Phalanx prox. | MCP (5): Abd |
-| **M. flexor digiti minimi brevis** | N. ulnaris (Plexus brachialis) | Retinaculum flexorum, Hamulus des Os hamatum | Palmarfläche der Phalanx prox. | MCP (5): Flex |
-| **M. opponens digiti minimi** | N. ulnaris (Plexus brachialis) | Retinaculum flexorum, Hamulus des Os hamatum | ulnarer Rand des Os metac. V | Opposition des Kleinfingers (zieht MC V nach palmar) |
+| **M. pronator teres** | N. medianus (Plexus brachialis) | Caput humerale: Epicondylus medialis humeri; Caput ulnare: Processus coronoideus ulnae | Mitte des Corpus radii (radiale Seite) | EG: Flexion; prox. + dist. Radioulnargelenk: Pronation |
+| **M. flexor digitorum superficialis** | N. medianus (Plexus brachialis) | Caput humeroulnare: Epicondylus medialis humeri, Processus coronoideus; Caput radiale: distal der Tuberositas radii | mit 2 Zügel an der Basis der Phalanx media des 2.-5. Fingers | EG: Flexion; HaG: PF; MCP/PIP (2–5): Flex |
+| **M. flexor carpi radialis** | N. medianus (Plexus brachialis) | Epicondylus medialis humeri | Palmarfläche der Basis des Os metacarpale II (III) | Prox+dist Rad.Ul.G: Pronation HaG: PF, RAbd |
+| **M. palmaris longus** | N. medianus (Plexus brachialis) | Epicondylus medialis humeri | Palmaraponeurose | EG: Flex HaG: PF |
+| **M. flexor carpi ulnaris** | N. ulnaris (Plexus brachialis) | Caput humerale: Epicondylus medialis humeri; Caput ulnare: Olecranon, oberes Drittel der Margo posterior ulnae | Os pisiforme (→ Os hamatum), Basis des Os metacarpale V | HaG: PF, UAbd |
+| **M. pronator quadratus** | N. medianus (Plexus brachialis) | distales Viertel der Palmarfläche der Ulna | distales Viertel der Palmarfläche des Radius | Prox+dist Rad.Ul.G: Pronation |
+| **M. flexor digitorum profundus** | N. medianus (Finger 2/3); N. ulnaris (Finger 4/5) (Plexus brachialis) | prox. 2/3 der Palmarfläche der Ulna und Membrana interossea | Basen der Phalanx distalis des 2.-5. Fingers | HaG: PF MCP/PIP/DIP (2-5): Flex |
+| **M. flexor pollicis longus** | N. medianus (Plexus brachialis) | Vorderfläche Radius unter der Tuberositas radii, Membrana interossea | Basis der Phalanx distalis des Daumens | HaG: PF, RAbd DSG/DGG/IP(DEG): Flexion |
+| **M. brachioradialis** | N. radialis (Plexus brachialis) | proximal des Epicondylus lateralis humeri | Processus styloideus radii | EG: Flex, Prox+dist Rad.Ul.G: Supination, Pronation |
+| **M. extensor carpi radialis longus** | N. radialis (Plexus brachialis) | über Epicondylus lateralis humeri (unter U. des M. brachiorad.) | Basis des Os metacarpale II (dorsal) | EG: Flex HaG: DE, RAbd |
+| **M. extensor carpi radialis brevis** | N. radialis (Plexus brachialis) | Epicondylus lateralis humeri, Lig. collat. rad. und anulare radii | Basis des Os metacarpale III (dorsal) | EG: Flex HaG: DE, RAbd |
+| **M. extensor digitorum** | N. radialis (Plexus brachialis) | Epicondylus lateralis humeri | Dorsalaponeurose des 2.-5. Fingers | HaG: DE, UAbd; MCP/PIP/DIP (2–5): Ext |
+| **M. extensor digiti minimi** | N. radialis (Plexus brachialis) | Epicondylus lateralis humeri | Dorsalaponeurose 5. Finger | HaG: UAbd; MCP/PIP/DIP 5: Ext |
+| **M. extensor carpi ulnaris** | N. radialis (Plexus brachialis) | Epicondylus lateralis humeri dorsales Corpus ulnae | Basis Os metacarpale V | HaG: DE, UAbd |
+| **M. supinator** | N. radialis (Plexus brachialis) | Crista m. supinatoris ulnae, Epicondylus lateralis humeri, Lig. collat. rad. und anulare radii | Radius (unter Tuberositas radii) | Prox+dist Rad.Ul.Gel: Supi |
+| **M. abductor pollicis longus** | N. radialis (Plexus brachialis) | Dorsalfläche von Radius und Ulna; Membrana interossea | Basis Os metacarpale I (verläuft im 1. Sehnenfach) | Prox+dist Rad.Ul.G: Supi HaG: RAbd DSG: Abd |
+| **M. extensor pollicis brevis** | N. radialis (Plexus brachialis) | distal des M. abd. poll. longus an Radius und Membrana interossea | Basis der Phalanx proximalis des Daumens | DSG/DGG: Ext DSG: Abd |
+| **M. extensor pollicis longus** | N. radialis (Plexus brachialis) | Dorsalfläche der Ulna und Membrana interossea distal des M. ext. poll. brevis | Basis der Phalanx distalis des Daumens | DSG/DGG/IP(DEG): Ext DSG: Abd |
+| **M. extensor indicis** | N. radialis (Plexus brachialis) | distales Drittel der Facies dorsalis ulnae, Membrana interossea | Dorsalaponeurose Zeigefinger | MCP/PIP/DIP 2: Ext |
+| **Mm. interossei palmares (3)** | N. ulnaris (Plexus brachialis) | Os metacarpale II/IV/V | Basen der entspr. Phalanx prox., strahlen in Dorsalaponeurose | MCP (2,4,5): Add, Flex PIP/DIP (2,4,5): Extension |
+| **Mm. interossei dorsales (4)** | N. ulnaris | zweiköpfig an benachbarten Ossa metacarpi | Phalanx prox. 2.-4. Finger und Dorsalaponeurose (3.Finger 2x) | MCP(2,3,4): Abd; Flex; MCP (3): RAbd, UAbd PIP/DIP (2,3,4): Extension |
+| **Mm. lumbricales (4)** | N. medianus (radial 2x) und N. ulnaris (ulnar 2x) (Plexus brachialis) | radiale Seite der Sehnen des M. flex. dig. prof. | Basen der entspr. Phalanx prox., strahlen in Dorsalaponeurose | MCP (1-4): Flexion PIP/DIP(1-4): Extension |
+| **M. abductor pollicis brevis** | N. medianus (Plexus brachialis) | Tuberculum ossis scaphoidei, Retinaculum flexorum | über radiales Sesambein zur Basis der Grundphalanx des Daumens, Dorsalaponeurose | DSG: Abduktion, Oppositionsbewegung |
+| **M. flexor pollicis brevis – Caput superficiale** | N. medianus (Plexus brachialis) | Retinaculum flexorum | radiales Sesambein, Basis der Grundphalanx I, Dorsalaponeurose | DSG:Flexion, Adduktion, Opposition DGG: Flexion |
+| **M. flexor pollicis brevis – Caput profundum** | N. ulnaris (Plexus brachialis) | Os trapezium, Os trapezoideum, Os capitatum | radiales Sesambein, Basis der Grundphalanx I, Dorsalaponeurose | DSG: Flexion, Opposition DGG: Flexion |
+| **M. adductor pollicis – Caput transversum** | N. ulnaris (Plexus brachialis) | ganze Länge des Os metacarpale III | ulnares Sesambein des Daumengrundgelenks, Basis der Grundphalanx I, Dorsalaponeurose | DSG: Adduktion, Opposition DGG: Flexion |
+| **M. adductor pollicis – Caput obliquum** | N. ulnaris | Os trapezoideum, Os capitatum | ulnares Sesambein des Daumengrundgelenks, Basis der Grundphalanx I, Dorsalaponeurose | DSG: Adduktion, Opposition DGG: Flexion |
+| **M. opponens pollicis** | N. medianus (Plexus brachialis) | Os trapezium, Retinaculum flexorum | radialer Rand des Os metacarp. I | DSG: Opposition, Flexion, Adduktion |
+| **M. abductor digiti minimi** | N. ulnaris (Plexus brachialis) | Os pisiforme, Retinaculum flexorum | ulnarer Rand der Phalanx prox. | MCP (5): Abduktion, Flexion |
+| **M. flexor digiti minimi brevis** | N. ulnaris (Plexus brachialis) | Retinaculum flexorum, Hamulus des Os hamatum | Palmarfläche der Phalanx prox. | MCP (5): Flexion |
+| **M. opponens digiti minimi** | N. ulnaris (Plexus brachialis) | Retinaculum flexorum, Hamulus des Os hamatum | ulnarer Rand des Os metac. V | MCP (5): Opposition, Flex |
 `,
   cards: [
     ['M. pronator teres: Ursprung und Ansatz?', 'U: Caput humerale: Epicondylus medialis humeri; Caput ulnare: Processus coronoideus ulnae · A: Mitte des Corpus radii (radiale Seite)'],
-    ['M. pronator teres: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: EG: Pronation, Flexion'],
+    ['M. pronator teres: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: EG: Flexion; prox. + dist. Radioulnargelenk: Pronation'],
     ['M. flexor digitorum superficialis: Ursprung und Ansatz?', 'U: Caput humeroulnare: Epicondylus medialis humeri, Processus coronoideus; Caput radiale: distal der Tuberositas radii · A: mit 2 Zügel an der Basis der Phalanx media des 2.-5. Fingers'],
-    ['M. flexor digitorum superficialis: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: PIP + MCP (2–5): Flex; HG: Palmarflexion'],
+    ['M. flexor digitorum superficialis: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: EG: Flexion; HaG: PF; MCP/PIP (2–5): Flex'],
     ['M. flexor carpi radialis: Ursprung und Ansatz?', 'U: Epicondylus medialis humeri · A: Palmarfläche der Basis des Os metacarpale II (III)'],
-    ['M. flexor carpi radialis: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: HG: Palmarflexion, Radialabduktion; EG: Pronation (schwach)'],
+    ['M. flexor carpi radialis: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: Prox+dist Rad.Ul.G: Pronation HaG: PF, RAbd'],
     ['M. palmaris longus: Ursprung und Ansatz?', 'U: Epicondylus medialis humeri · A: Palmaraponeurose'],
-    ['M. palmaris longus: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: HG: Palmarflexion; spannt Palmaraponeurose'],
+    ['M. palmaris longus: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: EG: Flex HaG: PF'],
     ['M. flexor carpi ulnaris: Ursprung und Ansatz?', 'U: Caput humerale: Epicondylus medialis humeri; Caput ulnare: Olecranon, oberes Drittel der Margo posterior ulnae · A: Os pisiforme (→ Os hamatum), Basis des Os metacarpale V'],
-    ['M. flexor carpi ulnaris: Innervation und Funktion?', 'I: N. ulnaris (Plexus brachialis) · F: HG: Palmarflexion, Ulnarabduktion'],
+    ['M. flexor carpi ulnaris: Innervation und Funktion?', 'I: N. ulnaris (Plexus brachialis) · F: HaG: PF, UAbd'],
     ['M. pronator quadratus: Ursprung und Ansatz?', 'U: distales Viertel der Palmarfläche der Ulna · A: distales Viertel der Palmarfläche des Radius'],
-    ['M. pronator quadratus: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: Pronation (Hauptpronator)'],
+    ['M. pronator quadratus: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: Prox+dist Rad.Ul.G: Pronation'],
     ['M. flexor digitorum profundus: Ursprung und Ansatz?', 'U: prox. 2/3 der Palmarfläche der Ulna und Membrana interossea · A: Basen der Phalanx distalis des 2.-5. Fingers'],
-    ['M. flexor digitorum profundus: Innervation und Funktion?', 'I: N. medianus (Finger 2/3); N. ulnaris (Finger 4/5) (Plexus brachialis) · F: DIP + PIP + MCP (2–5): Flex; HG: Palmarflexion'],
+    ['M. flexor digitorum profundus: Innervation und Funktion?', 'I: N. medianus (Finger 2/3); N. ulnaris (Finger 4/5) (Plexus brachialis) · F: HaG: PF MCP/PIP/DIP (2-5): Flex'],
     ['M. flexor pollicis longus: Ursprung und Ansatz?', 'U: Vorderfläche Radius unter der Tuberositas radii, Membrana interossea · A: Basis der Phalanx distalis des Daumens'],
-    ['M. flexor pollicis longus: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: IP + MCP (1): Flex; HG: Palmarflexion'],
+    ['M. flexor pollicis longus: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: HaG: PF, RAbd DSG/DGG/IP(DEG): Flexion'],
     ['M. brachioradialis: Ursprung und Ansatz?', 'U: proximal des Epicondylus lateralis humeri · A: Processus styloideus radii'],
-    ['M. brachioradialis: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: EG: Flexion (v. a. in Mittelstellung), bringt Unterarm in Mittelstellung zwischen Pro- und Supination'],
+    ['M. brachioradialis: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: EG: Flex, Prox+dist Rad.Ul.G: Supination, Pronation'],
     ['M. extensor carpi radialis longus: Ursprung und Ansatz?', 'U: über Epicondylus lateralis humeri (unter U. des M. brachiorad.) · A: Basis des Os metacarpale II (dorsal)'],
-    ['M. extensor carpi radialis longus: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: HG: Dorsalextension, Radialabduktion; EG: Flexion (schwach)'],
+    ['M. extensor carpi radialis longus: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: EG: Flex HaG: DE, RAbd'],
     ['M. extensor carpi radialis brevis: Ursprung und Ansatz?', 'U: Epicondylus lateralis humeri, Lig. collat. rad. und anulare radii · A: Basis des Os metacarpale III (dorsal)'],
-    ['M. extensor carpi radialis brevis: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: HG: Dorsalextension, Radialabduktion'],
+    ['M. extensor carpi radialis brevis: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: EG: Flex HaG: DE, RAbd'],
     ['M. extensor digitorum: Ursprung und Ansatz?', 'U: Epicondylus lateralis humeri · A: Dorsalaponeurose des 2.-5. Fingers'],
-    ['M. extensor digitorum: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: MCP/PIP/DIP (2–5): Ext; HG: Dorsalextension'],
+    ['M. extensor digitorum: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: HaG: DE, UAbd; MCP/PIP/DIP (2–5): Ext'],
     ['M. extensor digiti minimi: Ursprung und Ansatz?', 'U: Epicondylus lateralis humeri · A: Dorsalaponeurose 5. Finger'],
-    ['M. extensor digiti minimi: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: Ext 5. Finger; HG: Dorsalextension, Ulnarabduktion'],
+    ['M. extensor digiti minimi: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: HaG: UAbd; MCP/PIP/DIP 5: Ext'],
     ['M. extensor carpi ulnaris: Ursprung und Ansatz?', 'U: Epicondylus lateralis humeri dorsales Corpus ulnae · A: Basis Os metacarpale V'],
-    ['M. extensor carpi ulnaris: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: HG: Dorsalextension, Ulnarabduktion'],
+    ['M. extensor carpi ulnaris: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: HaG: DE, UAbd'],
     ['M. supinator: Ursprung und Ansatz?', 'U: Crista m. supinatoris ulnae, Epicondylus lateralis humeri, Lig. collat. rad. und anulare radii · A: Radius (unter Tuberositas radii)'],
-    ['M. supinator: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: Supination'],
+    ['M. supinator: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: Prox+dist Rad.Ul.Gel: Supi'],
     ['M. abductor pollicis longus: Ursprung und Ansatz?', 'U: Dorsalfläche von Radius und Ulna; Membrana interossea · A: Basis Os metacarpale I (verläuft im 1. Sehnenfach)'],
-    ['M. abductor pollicis longus: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: CMC (1): Abd (Radialabduktion); HG: Radialabduktion'],
+    ['M. abductor pollicis longus: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: Prox+dist Rad.Ul.G: Supi HaG: RAbd DSG: Abd'],
     ['M. extensor pollicis brevis: Ursprung und Ansatz?', 'U: distal des M. abd. poll. longus an Radius und Membrana interossea · A: Basis der Phalanx proximalis des Daumens'],
-    ['M. extensor pollicis brevis: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: MCP (1): Ext; CMC (1): Abd/Ext'],
+    ['M. extensor pollicis brevis: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: DSG/DGG: Ext DSG: Abd'],
     ['M. extensor pollicis longus: Ursprung und Ansatz?', 'U: Dorsalfläche der Ulna und Membrana interossea distal des M. ext. poll. brevis · A: Basis der Phalanx distalis des Daumens'],
-    ['M. extensor pollicis longus: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: IP + MCP (1): Ext; CMC (1): Reposition/Add; HG: Dorsalextension'],
+    ['M. extensor pollicis longus: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: DSG/DGG/IP(DEG): Ext DSG: Abd'],
     ['M. extensor indicis: Ursprung und Ansatz?', 'U: distales Drittel der Facies dorsalis ulnae, Membrana interossea · A: Dorsalaponeurose Zeigefinger'],
-    ['M. extensor indicis: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: Ext Zeigefinger (unabhängig)'],
+    ['M. extensor indicis: Innervation und Funktion?', 'I: N. radialis (Plexus brachialis) · F: MCP/PIP/DIP 2: Ext'],
     ['Mm. interossei palmares (3): Ursprung und Ansatz?', 'U: Os metacarpale II/IV/V · A: Basen der entspr. Phalanx prox., strahlen in Dorsalaponeurose'],
-    ['Mm. interossei palmares (3): Innervation und Funktion?', 'I: N. ulnaris (Plexus brachialis) · F: MCP: Add (zum Mittelfinger), Flex; PIP/DIP: Ext'],
+    ['Mm. interossei palmares (3): Innervation und Funktion?', 'I: N. ulnaris (Plexus brachialis) · F: MCP (2,4,5): Add, Flex PIP/DIP (2,4,5): Extension'],
     ['Mm. interossei dorsales (4): Ursprung und Ansatz?', 'U: zweiköpfig an benachbarten Ossa metacarpi · A: Phalanx prox. 2.-4. Finger und Dorsalaponeurose (3.Finger 2x)'],
-    ['Mm. interossei dorsales (4): Innervation und Funktion?', 'I: N. ulnaris · F: MCP: Abd (vom Mittelfinger weg), Flex; PIP/DIP: Ext'],
+    ['Mm. interossei dorsales (4): Innervation und Funktion?', 'I: N. ulnaris · F: MCP(2,3,4): Abd; Flex; MCP (3): RAbd, UAbd PIP/DIP (2,3,4): Extension'],
     ['Mm. lumbricales (4): Ursprung und Ansatz?', 'U: radiale Seite der Sehnen des M. flex. dig. prof. · A: Basen der entspr. Phalanx prox., strahlen in Dorsalaponeurose'],
-    ['Mm. lumbricales (4): Innervation und Funktion?', 'I: N. medianus (radial 2x) und N. ulnaris (ulnar 2x) (Plexus brachialis) · F: MCP (2–5): Flex; PIP/DIP: Ext'],
+    ['Mm. lumbricales (4): Innervation und Funktion?', 'I: N. medianus (radial 2x) und N. ulnaris (ulnar 2x) (Plexus brachialis) · F: MCP (1-4): Flexion PIP/DIP(1-4): Extension'],
     ['M. abductor pollicis brevis: Ursprung und Ansatz?', 'U: Tuberculum ossis scaphoidei, Retinaculum flexorum · A: über radiales Sesambein zur Basis der Grundphalanx des Daumens, Dorsalaponeurose'],
-    ['M. abductor pollicis brevis: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: CMC (1): Palmarabduktion; Opposition (Teil)'],
+    ['M. abductor pollicis brevis: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: DSG: Abduktion, Oppositionsbewegung'],
     ['M. flexor pollicis brevis – Caput superficiale: Ursprung und Ansatz?', 'U: Retinaculum flexorum · A: radiales Sesambein, Basis der Grundphalanx I, Dorsalaponeurose'],
-    ['M. flexor pollicis brevis – Caput superficiale: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: MCP (1): Flex; Opposition (Teil)'],
+    ['M. flexor pollicis brevis – Caput superficiale: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: DSG:Flexion, Adduktion, Opposition DGG: Flexion'],
     ['M. flexor pollicis brevis – Caput profundum: Ursprung und Ansatz?', 'U: Os trapezium, Os trapezoideum, Os capitatum · A: radiales Sesambein, Basis der Grundphalanx I, Dorsalaponeurose'],
-    ['M. flexor pollicis brevis – Caput profundum: Innervation und Funktion?', 'I: N. ulnaris (Plexus brachialis) · F: MCP (1): Flex; Opposition (Teil)'],
+    ['M. flexor pollicis brevis – Caput profundum: Innervation und Funktion?', 'I: N. ulnaris (Plexus brachialis) · F: DSG: Flexion, Opposition DGG: Flexion'],
     ['M. adductor pollicis – Caput transversum: Ursprung und Ansatz?', 'U: ganze Länge des Os metacarpale III · A: ulnares Sesambein des Daumengrundgelenks, Basis der Grundphalanx I, Dorsalaponeurose'],
-    ['M. adductor pollicis – Caput transversum: Innervation und Funktion?', 'I: N. ulnaris (Plexus brachialis) · F: CMC (1): Add (Daumen an Zeigefinger), MCP (1): Flex; Schlüssel-/Spitzgriff'],
+    ['M. adductor pollicis – Caput transversum: Innervation und Funktion?', 'I: N. ulnaris (Plexus brachialis) · F: DSG: Adduktion, Opposition DGG: Flexion'],
     ['M. adductor pollicis – Caput obliquum: Ursprung und Ansatz?', 'U: Os trapezoideum, Os capitatum · A: ulnares Sesambein des Daumengrundgelenks, Basis der Grundphalanx I, Dorsalaponeurose'],
-    ['M. adductor pollicis – Caput obliquum: Innervation und Funktion?', 'I: N. ulnaris · F: CMC (1): Add (Daumen an Zeigefinger), MCP (1): Flex; Schlüssel-/Spitzgriff'],
+    ['M. adductor pollicis – Caput obliquum: Innervation und Funktion?', 'I: N. ulnaris · F: DSG: Adduktion, Opposition DGG: Flexion'],
     ['M. opponens pollicis: Ursprung und Ansatz?', 'U: Os trapezium, Retinaculum flexorum · A: radialer Rand des Os metacarp. I'],
-    ['M. opponens pollicis: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: CMC (1): Opposition'],
+    ['M. opponens pollicis: Innervation und Funktion?', 'I: N. medianus (Plexus brachialis) · F: DSG: Opposition, Flexion, Adduktion'],
     ['M. abductor digiti minimi: Ursprung und Ansatz?', 'U: Os pisiforme, Retinaculum flexorum · A: ulnarer Rand der Phalanx prox.'],
-    ['M. abductor digiti minimi: Innervation und Funktion?', 'I: N. ulnaris (Plexus brachialis) · F: MCP (5): Abd'],
+    ['M. abductor digiti minimi: Innervation und Funktion?', 'I: N. ulnaris (Plexus brachialis) · F: MCP (5): Abduktion, Flexion'],
     ['M. flexor digiti minimi brevis: Ursprung und Ansatz?', 'U: Retinaculum flexorum, Hamulus des Os hamatum · A: Palmarfläche der Phalanx prox.'],
-    ['M. flexor digiti minimi brevis: Innervation und Funktion?', 'I: N. ulnaris (Plexus brachialis) · F: MCP (5): Flex'],
+    ['M. flexor digiti minimi brevis: Innervation und Funktion?', 'I: N. ulnaris (Plexus brachialis) · F: MCP (5): Flexion'],
     ['M. opponens digiti minimi: Ursprung und Ansatz?', 'U: Retinaculum flexorum, Hamulus des Os hamatum · A: ulnarer Rand des Os metac. V'],
-    ['M. opponens digiti minimi: Innervation und Funktion?', 'I: N. ulnaris (Plexus brachialis) · F: Opposition des Kleinfingers (zieht MC V nach palmar)']
+    ['M. opponens digiti minimi: Innervation und Funktion?', 'I: N. ulnaris (Plexus brachialis) · F: MCP (5): Opposition, Flex']
   ],
   quiz: [
 
@@ -494,7 +494,7 @@ PHYSIO.topic({
 ## So lernst du mit der Tabelle
 Lateraler Trakt (sakrospinales Gerad- und spinotransversales Schrägsystem) und medialer Trakt (intertransversales/spinales Gerad- und transversospinales Schrägsystem), suboccipitale und spinokostale Muskeln. Innervation der autochthonen Rückenmuskeln: Rr. dorsales der Spinalnerven.
 
-Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz).
+Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz, HaG = Handgelenk, RAbd/UAbd = Radial-/Ulnarabduktion, Rad.Ul.G = Radioulnargelenk, DSG = Daumensattelgelenk, DGG = Daumengrundgelenk, IP (DEG) = Daumenendgelenk).
 
 
 ### Lateraler Trakt - Sakrospinales System (Geradsystem)
@@ -652,7 +652,7 @@ PHYSIO.topic({
 ## So lernst du mit der Tabelle
 Vordere und hintere Bauchmuskeln, Thoraxmuskeln (Diaphragma, Intercostales, Scaleni), Beckenboden (Diaphragma pelvis/urogenitale), Halsmuskeln (SCM, prävertebrale Muskeln).
 
-Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz).
+Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz, HaG = Handgelenk, RAbd/UAbd = Radial-/Ulnarabduktion, Rad.Ul.G = Radioulnargelenk, DSG = Daumensattelgelenk, DGG = Daumengrundgelenk, IP (DEG) = Daumenendgelenk).
 
 
 ### Vordere Bauchmuskeln
@@ -812,7 +812,7 @@ PHYSIO.topic({
 ## So lernst du mit der Tabelle
 Obere und untere Zungenbeinmuskeln, Kaumuskulatur (alle N. mandibularis V3).
 
-Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz).
+Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz, HaG = Handgelenk, RAbd/UAbd = Radial-/Ulnarabduktion, Rad.Ul.G = Radioulnargelenk, DSG = Daumensattelgelenk, DGG = Daumengrundgelenk, IP (DEG) = Daumenendgelenk).
 
 
 ### Obere Zungenbeinmuskeln

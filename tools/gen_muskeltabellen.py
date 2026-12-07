@@ -61,6 +61,9 @@ FIXES = {  # (Name, Feld): neuer Wert  – Korrekturen offensichtlicher Fehler
  ('M. flexor digitorum longus (Fuß)', 'f'): 'OSG: PF; USG: Inv; Lisf/Chop: Supi; MTP/PIP/DIP (2–5): Flex d. 2.–5. Zehe',
  ('M. abductor digiti minimi (Fuß)', 'f'): 'MTP (5): Abd, Flex',
  ('M. extensor digitorum brevis', 'f'): 'MTP/PIP (2–4): Ext d. 2.–4. Zehe',
+ ('M. extensor digitorum (Hand)', 'f'): 'HaG: DE, UAbd; MCP/PIP/DIP (2–5): Ext',
+ ('M. extensor digiti minimi', 'f'): 'HaG: UAbd; MCP/PIP/DIP 5: Ext',
+ ('M. extensor indicis', 'f'): 'MCP/PIP/DIP 2: Ext',
  ('M. sternohyoideus', 'inn'): 'Ansa cervicalis (Plexus cervicalis)',
 }
 
@@ -81,11 +84,11 @@ OVR = {
  'M. trapezius – Pars descendens': {'inn': 'N. accessorius (Hirnnerv XI) und Rr. ventrales aus dem Plexus cervicalis'},
  'M. trapezius – Pars transversa': {'inn': 'N. accessorius (Hirnnerv XI) und Rr. ventrales aus dem Plexus cervicalis'},
  'M. trapezius – Pars ascendens': {'inn': 'N. accessorius (Hirnnerv XI) und Rr. ventrales aus dem Plexus cervicalis'},
- 'M. pronator teres – Caput humerale': {'name': 'M. pronator teres', 'u': 'Caput humerale: Epicondylus medialis humeri; Caput ulnare: Processus coronoideus ulnae', 'a': 'Mitte des Corpus radii (radiale Seite)', 'f': 'EG: Pronation, Flexion'},
+ 'M. pronator teres – Caput humerale': {'name': 'M. pronator teres', 'u': 'Caput humerale: Epicondylus medialis humeri; Caput ulnare: Processus coronoideus ulnae', 'a': 'Mitte des Corpus radii (radiale Seite)', 'f': 'EG: Flexion; prox. + dist. Radioulnargelenk: Pronation'},
  'Caput humerale': {}, 
- 'M. flexor carpi ulnaris – Caput humerale': {'name': 'M. flexor carpi ulnaris', 'u': 'Caput humerale: Epicondylus medialis humeri; Caput ulnare: Olecranon, oberes Drittel der Margo posterior ulnae', 'a': 'Os pisiforme (→ Os hamatum), Basis des Os metacarpale V', 'f': 'HG: Palmarflexion, Ulnarabduktion'},
- 'M. flexor pollicis brevis – Caput superficiale': {'a': 'radiales Sesambein, Basis der Grundphalanx I, Dorsalaponeurose', 'f': 'MCP (1): Flex; Opposition (Teil)'},
- 'M. flexor pollicis brevis – Caput profundum': {'a': 'radiales Sesambein, Basis der Grundphalanx I, Dorsalaponeurose', 'f': 'MCP (1): Flex; Opposition (Teil)'},
+ 'M. flexor carpi ulnaris – Caput humerale': {'name': 'M. flexor carpi ulnaris', 'u': 'Caput humerale: Epicondylus medialis humeri; Caput ulnare: Olecranon, oberes Drittel der Margo posterior ulnae', 'a': 'Os pisiforme (→ Os hamatum), Basis des Os metacarpale V'},
+ 'M. flexor pollicis brevis – Caput superficiale': {'a': 'radiales Sesambein, Basis der Grundphalanx I, Dorsalaponeurose'},
+ 'M. flexor pollicis brevis – Caput profundum': {'a': 'radiales Sesambein, Basis der Grundphalanx I, Dorsalaponeurose'},
  'M. adductor pollicis – Caput transversum': {'a': 'ulnares Sesambein des Daumengrundgelenks, Basis der Grundphalanx I, Dorsalaponeurose'},
  'M. adductor pollicis – Caput obliquum': {'a': 'ulnares Sesambein des Daumengrundgelenks, Basis der Grundphalanx I, Dorsalaponeurose'},
  'M. iliocostalis cervicis': {'inn': 'Rr. dorsales der Spinalnerven'},
@@ -106,7 +109,7 @@ SHEETS = [
  ('ana-mt-hueft-knie', 'Muskeltabelle Hüfte und Knie', ['Untere Extremität_Hg_Kg'], 'Kennzeichne für dich die Funktionsgruppen: Flexoren, Extensoren, Abduktoren, Adduktoren, Außenrotatoren (pelvitrochantere Gruppe) – topographisch: ventrale/dorsale (ischiocrurale) Oberschenkelmuskulatur.', 'Fuß'),
  ('ana-mt-fuss', 'Muskeltabelle Unterschenkel und Fuß', ['Untere Extremität_Fuß_Zehen'], 'Gruppen: Streckergruppe, Fibularisgruppe (Peronaeusgruppe), Flexorengruppe (oberflächlich/tief), kurze Muskeln des Fußrückens und der Fußsohle (Großzehenballen, Fußmitte, Kleinzehenballen).', 'Fuß'),
  ('ana-mt-schulter', 'Muskeltabelle Schulter und Oberarm', ['Obere Extremität_Schulter', 'Obere Extremität_Oberarm'], 'Antagonistische Muskelschlingen: Elevation – Depression, VR – DR, Protraktion – Retraktion; Rotatorenmanschette; ventrale/dorsale Oberarmmuskeln.', 'Hand'),
- ('ana-mt-hand', 'Muskeltabelle Unterarm und Hand', ['Obere Extremität_Hand_Finger'], 'Gruppen: ventrale Unterarmmuskeln (oberflächlich/tief), radiale und dorsale Unterarmmuskeln (oberflächlich/tief), kurze Handmuskeln (Thenar, Handmitte, Hypothenar). Funktionen ergänzt (in deiner Tabelle leer).', 'Hand'),
+ ('ana-mt-hand', 'Muskeltabelle Unterarm und Hand', ['Obere Extremität_Hand_Finger'], 'Gruppen: ventrale Unterarmmuskeln (oberflächlich/tief), radiale und dorsale Unterarmmuskeln (oberflächlich/tief), kurze Handmuskeln (Thenar, Handmitte, Hypothenar). Funktionen aus deiner überarbeiteten Tabelle.', 'Hand'),
  ('ana-mt-ruecken', 'Muskeltabelle Rücken (autochthone Rückenmuskulatur)', ['Truncus:ruecken'], 'Lateraler Trakt (sakrospinales Gerad- und spinotransversales Schrägsystem) und medialer Trakt (intertransversales/spinales Gerad- und transversospinales Schrägsystem), suboccipitale und spinokostale Muskeln. Innervation der autochthonen Rückenmuskeln: Rr. dorsales der Spinalnerven.', 'Rumpf'),
  ('ana-mt-rumpf', 'Muskeltabelle Bauch, Thorax, Beckenboden, Hals', ['Truncus:rest'], 'Vordere und hintere Bauchmuskeln, Thoraxmuskeln (Diaphragma, Intercostales, Scaleni), Beckenboden (Diaphragma pelvis/urogenitale), Halsmuskeln (SCM, prävertebrale Muskeln).', 'Rumpf'),
  ('ana-mt-kopf', 'Muskeltabelle Zungenbein- und Kaumuskeln', ['Hals und Schädel'], 'Obere und untere Zungenbeinmuskeln, Kaumuskulatur (alle N. mandibularis V3).', 'Kopf'),
@@ -157,7 +160,7 @@ def clean(list_, tag):
     final = []; seenN = set()
     for e in res:
         if e['name'] == 'M. flexor digitorum superficialis':
-            e.update({'inn': 'N. medianus (Plexus brachialis)', 'u': 'Caput humeroulnare: Epicondylus medialis humeri, Processus coronoideus; Caput radiale: distal der Tuberositas radii', 'f': FUNC['M. flexor digitorum superficialis']})
+            e.update({'inn': 'N. medianus (Plexus brachialis)', 'u': 'Caput humeroulnare: Epicondylus medialis humeri, Processus coronoideus; Caput radiale: distal der Tuberositas radii', 'f': 'EG: Flexion; HaG: PF; MCP/PIP (2–5): Flex'})
             e['hasChild'] = False
         if e.get('hasChild') and not e['u']: continue
         # dedupe names across hand/foot
@@ -183,7 +186,7 @@ for tid, title, keys, intro, tag in SHEETS:
     rows = []
     for k in keys: rows += clean(entries_for(k), tag)
     total += len(rows)
-    body = ['', '## So lernst du mit der Tabelle', intro, '', 'Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz).', '']
+    body = ['', '## So lernst du mit der Tabelle', intro, '', 'Präge dir je Muskel **U**rsprung, **A**nsatz, **I**nnervation und **F**unktion ein (Abkürzungen: Hg = Hüftgelenk, Kg = Kniegelenk, EG = Ellenbogengelenk, GHG = Glenohumeralgelenk, HG = Handgelenk, PF/DE = Plantarflexion/Dorsalextension, Inv/Evers = Inversion/Eversion, Supi/Pron = Supination/Pronation, VR/DR = Ventral-/Dorsalrotation der Scapula, QF/DF = Quer-/Dornfortsatz, HaG = Handgelenk, RAbd/UAbd = Radial-/Ulnarabduktion, Rad.Ul.G = Radioulnargelenk, DSG = Daumensattelgelenk, DGG = Daumengrundgelenk, IP (DEG) = Daumenendgelenk).', '']
     sec = None
     for e in rows:
         if e['section'] != sec and e['section']:
