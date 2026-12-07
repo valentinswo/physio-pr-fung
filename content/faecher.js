@@ -50,9 +50,25 @@ PHYSIO.subject({
   ]
 });
 
+PHYSIO.subject({
+  id: 'physiologie',
+  title: 'Physiologie',
+  icon: '🫀',
+  hours: 140,
+  exam: ['mündlich'],
+  info: 'Mündliche Prüfung: bis zu 15 Minuten, in der Regel zwei Aufgaben aus verschiedenen Themenblöcken, zwei Fachprüfer. Die Gliederung folgt den Unterrichtsblöcken Physiologie I (Energie- und Wärmehaushalt, Muskulatur, Bindegewebe, Niere, Blut, Hormonsystem). Vegetatives Nervensystem und Verdauung folgen mit dem nächsten Lernordner. Die Orientierungsfragen aus dem Unterricht stehen bei jedem Thema unter „Mündliche Prüfung“.',
+  lpe: [
+    { nr: 1, title: 'Energie- und Wärmehaushalt' },
+    { nr: 2, title: 'Muskelphysiologie' },
+    { nr: 3, title: 'Bindegewebe und Wundheilung' },
+    { nr: 4, title: 'Niere, Wasser-, Elektrolyt- und Säure-Basen-Haushalt' },
+    { nr: 5, title: 'Blut und Immunabwehr' },
+    { nr: 6, title: 'Hormonsystem (Endokrinologie)' }
+  ]
+});
+
 /* Weitere Prüfungsfächer – Inhalte folgen mit den nächsten Lernordnern */
 [
-  ['physiologie', 'Physiologie', '🫀', 140, ['mündlich']],
   ['spez-krankheitslehre', 'Spezielle Krankheitslehre', '🩺', 360, ['schriftlich', 'mündlich']],
   ['allg-krankheitslehre', 'Allgemeine Krankheitslehre', '🧫', 30, []],
   ['bgs', 'Berufs-, Gesetzes- und Staatskunde', '⚖️', 40, ['schriftlich']],
