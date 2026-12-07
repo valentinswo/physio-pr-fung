@@ -7,25 +7,68 @@
  *  praktisch (§ 14):   KG-Techniken/Bewegungserziehung · Massage/Elektro/Hydro · Methodische Anwendung am Patienten
  */
 
+/* Anatomie: an der MBFS als vier getrennte Fächer unterrichtet (je ein Heft).
+ * Gemeinsam bilden sie das mündliche Prüfungsfach Anatomie (§ 13 PhysTh-APrV, max. 30 Minuten). */
+const ANA_PRUEFUNG = 'Teil des mündlichen Prüfungsfachs Anatomie (§ 13 PhysTh-APrV, max. 30 Minuten, zwei Fachprüfer). ';
 PHYSIO.subject({
-  id: 'anatomie',
-  title: 'Anatomie',
-  icon: '🦴',
-  hours: 240,
+  id: 'ana-allgemein', group: 'anatomie',
+  title: 'Allgemeine Anatomie',
+  icon: '🔬',
+  hours: 30,
   exam: ['mündlich'],
-  info: 'Mündliches Prüfungsfach der staatlichen Prüfung (§ 13 PhysTh-APrV, max. 30 Minuten, zwei Fachprüfer, einzeln oder in Gruppen bis 5). In der mündlichen Prüfung wird typischerweise am Skelett/Muskelmann demonstriert: funktioneller Aufbau eines Gelenks + bewegende Muskulatur mit Ursprung, Ansatz, Innervation, Funktion.',
+  info: ANA_PRUEFUNG + 'Bauplan und Nomenklatur, Zelle, Gewebe sowie die allgemeine Knochen-, Gelenk- und Muskellehre.',
+  lpe: [{ nr: 1, title: 'Grundlagen der Anatomie', hours: 30 }]
+});
+PHYSIO.subject({
+  id: 'ana-bewegung', group: 'anatomie',
+  title: 'Anatomie – Bewegungssystem',
+  icon: '🦴',
+  hours: 80,
+  exam: ['mündlich'],
+  info: ANA_PRUEFUNG + 'In der Prüfung wird am Skelett/Muskelmann demonstriert: funktioneller Aufbau eines Gelenks nach Schema A–D und die bewegende Muskulatur mit Ursprung, Ansatz, Innervation, Funktion.',
+  lpe: [{ nr: 2, title: 'Funktionelle Anatomie des Bewegungsapparates', hours: 80 }]
+});
+PHYSIO.subject({
+  id: 'ana-innere', group: 'anatomie',
+  title: 'Innere Anatomie',
+  icon: '🫁',
+  hours: 30,
+  exam: ['mündlich'],
+  info: ANA_PRUEFUNG + 'Herz-Kreislauf, Lymphsystem, Blut, Atmung, Verdauung, Urogenital- und Hormonsystem.',
+  lpe: [{ nr: 3, title: 'Anatomie der inneren Organe', hours: 30 }]
+});
+PHYSIO.subject({
+  id: 'ana-neuro', group: 'anatomie',
+  title: 'Neuroanatomie',
+  icon: '🧠',
+  hours: 50,
+  exam: ['mündlich'],
+  info: ANA_PRUEFUNG + 'Zentrales, peripheres und vegetatives Nervensystem sowie Sinnesorgane und Haut.',
   lpe: [
-    { nr: 1, title: 'Grundlagen der Anatomie', hours: 30 },
-    { nr: 2, title: 'Funktionelle Anatomie des Bewegungsapparates', hours: 80 },
-    { nr: 3, title: 'Anatomie der inneren Organe', hours: 30 },
     { nr: 4, title: 'Anatomie des Nervensystems', hours: 40 },
     { nr: 5, title: 'Anatomie der Sinnesorgane und der Haut', hours: 10 }
   ]
 });
 
+PHYSIO.subject({
+  id: 'physiologie',
+  title: 'Physiologie',
+  icon: '🫀',
+  hours: 140,
+  exam: ['mündlich'],
+  info: 'Mündliche Prüfung: bis zu 15 Minuten, in der Regel zwei Aufgaben aus verschiedenen Themenblöcken, zwei Fachprüfer. Die Gliederung folgt den Unterrichtsblöcken Physiologie I (Energie- und Wärmehaushalt, Muskulatur, Bindegewebe, Niere, Blut, Hormonsystem). Vegetatives Nervensystem und Verdauung folgen mit dem nächsten Lernordner. Die Orientierungsfragen aus dem Unterricht stehen bei jedem Thema unter „Mündliche Prüfung“.',
+  lpe: [
+    { nr: 1, title: 'Energie- und Wärmehaushalt' },
+    { nr: 2, title: 'Muskelphysiologie' },
+    { nr: 3, title: 'Bindegewebe und Wundheilung' },
+    { nr: 4, title: 'Niere, Wasser-, Elektrolyt- und Säure-Basen-Haushalt' },
+    { nr: 5, title: 'Blut und Immunabwehr' },
+    { nr: 6, title: 'Hormonsystem (Endokrinologie)' }
+  ]
+});
+
 /* Weitere Prüfungsfächer – Inhalte folgen mit den nächsten Lernordnern */
 [
-  ['physiologie', 'Physiologie', '🫀', 140, ['mündlich']],
   ['spez-krankheitslehre', 'Spezielle Krankheitslehre', '🩺', 360, ['schriftlich', 'mündlich']],
   ['allg-krankheitslehre', 'Allgemeine Krankheitslehre', '🧫', 30, []],
   ['bgs', 'Berufs-, Gesetzes- und Staatskunde', '⚖️', 40, ['schriftlich']],

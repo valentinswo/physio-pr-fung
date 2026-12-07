@@ -107,7 +107,7 @@ Trachea → Bifurcatio → **Bronchi principales** (rechts kürzer, steiler, wen
 
 PHYSIO.topic({
   id: 'ana-io-atemphysiologie',
-  subject: 'anatomie', lpe: 3, section: 'Respirationssystem',
+  subject: 'ana-innere', lpe: 3, section: 'Respirationssystem',
   title: 'Atemphysiologie: Mechanik, Volumina, Gasaustausch, Regulation',
   focus: 'Physiologie-Teil der SOL-Themenliste Respiration: Atemmechanik, Volumina/Kapazitäten, Compliance/Resistance, Restriktion vs. Obstruktion, Reinigung (Husten, mukoziliär, alveolär), Gasaustausch und V/Q, Atemregulation, Azidose/Alkalose, Bronchialkaliberschwankungen.',
   body: `

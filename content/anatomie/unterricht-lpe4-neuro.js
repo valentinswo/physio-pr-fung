@@ -118,7 +118,7 @@ PHYSIO.extend('ana-ns-rueckenmark', {
 
 PHYSIO.topic({
   id: 'ana-ns-reflexe',
-  subject: 'anatomie', lpe: 4, section: 'Zentrales Nervensystem',
+  subject: 'ana-neuro', lpe: 4, section: 'Zentrales Nervensystem',
   title: 'Reflexe: Muskeldehnungs- und Sehnenreflex',
   focus: 'Eigen- vs. Fremdreflex; phasischer und tonischer Muskeldehnungsreflex (Rezeptor, Afferenz, Efferenz, Beispiele aus der Physio) und autogene Hemmung über das Golgi-Sehnenorgan.',
   body: `

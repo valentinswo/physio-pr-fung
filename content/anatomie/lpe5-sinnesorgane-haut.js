@@ -5,7 +5,7 @@
 
 PHYSIO.topic({
   id: 'ana-sinne-auge',
-  subject: 'anatomie', lpe: 5, section: 'Sinnesorgane',
+  subject: 'ana-neuro', lpe: 5, section: 'Sinnesorgane',
   title: 'Auge: Aufbau, Sehbahn und Augenmuskeln',
   focus: 'Schichten des Augapfels, Linse/Akkommodation, Netzhaut, Sehbahn mit Gesichtsfeldausfällen, äußere Augenmuskeln mit Innervation, Schutzeinrichtungen.',
   body: `
@@ -79,7 +79,7 @@ Augenhöhle (Orbita, Fettkörper), **Augenlider** (M. orbicularis oculi – N. V
 
 PHYSIO.topic({
   id: 'ana-sinne-ohr-gleichgewicht',
-  subject: 'anatomie', lpe: 5, section: 'Sinnesorgane',
+  subject: 'ana-neuro', lpe: 5, section: 'Sinnesorgane',
   title: 'Gehör- und Gleichgewichtsorgan + Zusammenspiel mit Augen- und Halsmuskeln',
   focus: 'Äußeres/Mittel-/Innenohr, Hörvorgang, Vestibularapparat (Bogengänge, Makulaorgane), vestibulookulärer und vestibulospinaler Reflex, Zusammenspiel von Augenmuskeln, Halsmuskeln und Gleichgewichtsorgan (Lehrplan explizit).',
   body: `
@@ -150,7 +150,7 @@ Ziel: **stabiles Bild auf der Netzhaut** und **aufrechte Kopf- und Körperhaltun
 
 PHYSIO.topic({
   id: 'ana-sinne-geruch-geschmack',
-  subject: 'anatomie', lpe: 5, section: 'Sinnesorgane',
+  subject: 'ana-neuro', lpe: 5, section: 'Sinnesorgane',
   title: 'Geruchs- und Geschmacksorgan',
   focus: 'Riechschleimhaut und Riechbahn (N. I), Geschmacksknospen, Geschmacksqualitäten und Innervation (VII, IX, X).',
   body: `
@@ -196,7 +196,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-sinne-haut',
-  subject: 'anatomie', lpe: 5, section: 'Haut',
+  subject: 'ana-neuro', lpe: 5, section: 'Haut',
   title: 'Haut und Anhangsgebilde',
   focus: 'Schichtenaufbau (Epidermis, Dermis, Subcutis), Funktionen, Hautrezeptoren, Anhangsgebilde (Haare, Nägel, Drüsen) – Bezug zu Massage, Dekubitus, Wundheilung.',
   body: `

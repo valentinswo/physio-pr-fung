@@ -25,9 +25,11 @@
     topics.forEach(t => t.oral.forEach(x => out.push(Object.assign({ id: t.id + ':o:' + SRS.hash(x.q), topic: t }, x))));
     return out;
   }
+  const GROUP_LABEL = { anatomie: 'Anatomie gesamt (alle 4 Anatomiefächer)' };
   function scopeTopics(scope) {
     if (!scope || scope === 'alle') return P.topics;
     if (scope.startsWith('fach:')) { const [, sid, lpe] = scope.split(':'); return P.topics_(sid, lpe ? +lpe : null); }
+    if (scope.startsWith('gruppe:')) { const g = scope.slice(7); return P.topics.filter(t => (subjectOf(t.subject) || {}).group === g); }
     const t = topicOf(scope); return t ? [t] : [];
   }
   function scopeLabel(scope) {
@@ -36,6 +38,7 @@
       const [, sid, lpe] = scope.split(':'); const s = subjectOf(sid);
       return s.title + (lpe ? ' · LPE ' + lpe : '');
     }
+    if (scope.startsWith('gruppe:')) return GROUP_LABEL[scope.slice(7)] || scope.slice(7);
     const t = topicOf(scope); return t ? t.title : '';
   }
   function topicProgress(t) {
@@ -136,6 +139,7 @@
         <a class="btn primary" href="#/karten/fach:${sid}">Karteikarten</a>
         <a class="btn" href="#/quiz/fach:${sid}">Quiz</a>
         <a class="btn" href="#/muendlich/fach:${sid}">Mündlich üben</a>
+        ${s.group ? `<a class="btn" href="#/muendlich/gruppe:${s.group}?n=3&min=30">Simulation ${h(GROUP_LABEL[s.group] || s.group)}</a>` : ''}
       </div>
       ${groups.map(g => {
         const gt = ts.filter(t => g.nr == null || t.lpe === g.nr);
@@ -388,6 +392,19 @@
         </ul>
         <p class="muted small">Jedes Fach muss mindestens „ausreichend“ sein.</p>
       </div>
+      ${(() => {
+        const ts = scopeTopics('gruppe:anatomie'); if (!ts.length) return '';
+        const nq = quizOf(ts).length, no = oralOf(ts).length;
+        return `<section class="card-box">
+          <h3>🦴🧠 Anatomie gesamt – mündliche Prüfung</h3>
+          <p class="muted small">In der staatlichen Prüfung ist Anatomie <b>ein</b> mündliches Fach: Fragen können aus allen vier Anatomiefächern kommen.</p>
+          <div class="row wrap">
+            <a class="btn primary" href="#/muendlich/gruppe:anatomie?n=3&min=30">Mündliche Simulation (3 Fragen · 30 min)</a>
+            <a class="btn" href="#/quiz/gruppe:anatomie?n=${Math.min(40, nq)}&min=45">Quiz ${Math.min(40, nq)} Fragen · 45 min</a>
+          </div>
+          <p class="muted small">${no} mündliche Prüfungsfragen · ${nq} MC-Fragen</p>
+        </section>`;
+      })()}
       ${subs.map(s => {
         const ts = P.topics_(s.id); const nq = quizOf(ts).length; const no = oralOf(ts).length;
         return `<section class="card-box">

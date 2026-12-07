@@ -18,5 +18,5 @@ for(const t of PHYSIO.topics){
 const dist=[0,0,0,0,0];PHYSIO.topics.forEach(t=>t.quiz.forEach(q=>dist[q.a]++));
 console.log('topics',PHYSIO.topics.length,'cards',PHYSIO.topics.reduce((a,t)=>a+t.cards.length,0),'quiz',PHYSIO.topics.reduce((a,t)=>a+t.quiz.length,0),'oral',PHYSIO.topics.reduce((a,t)=>a+t.oral.length,0),'answerdist',dist,'errors',errs);
 const words=PHYSIO.topics.reduce((a,t)=>a+t.body.split(/\s+/).length,0);console.log('body words',words);
-for(const l of [1,2,3,4,5]) console.log('LPE',l,PHYSIO.topics_('anatomie',l).length);
+PHYSIO.subjects.forEach(s=>{const n=PHYSIO.topics_(s.id).length; if(n) console.log(s.id,n);});
 if(errs) process.exit(1);

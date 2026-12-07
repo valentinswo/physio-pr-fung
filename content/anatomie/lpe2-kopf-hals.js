@@ -8,7 +8,7 @@
 
 PHYSIO.topic({
   id: 'ana-kopf-schaedel',
-  subject: 'anatomie', lpe: 2, section: 'Kopf & Hals',
+  subject: 'ana-bewegung', lpe: 2, section: 'Kopf & Hals',
   title: 'Knöcherner Schädel (Cranium) und Öffnungen der Schädelbasis',
   focus: 'Orientierungsfrage 6: „Demonstrieren Sie die Knochen des Schädels! Zeigen und benennen Sie die wichtigsten Öffnungen mit durchtretenden Strukturen!“',
   body: `
@@ -96,7 +96,7 @@ Schutz des Gehirns und der Sinnesorgane, Ursprung/Ansatz von Kau-, Mimik- und Na
 
 PHYSIO.topic({
   id: 'ana-kopf-mimik-kau',
-  subject: 'anatomie', lpe: 2, section: 'Kopf & Hals',
+  subject: 'ana-bewegung', lpe: 2, section: 'Kopf & Hals',
   title: 'Mimische Muskulatur, Kaumuskulatur und Kiefergelenk',
   focus: 'Mimische Muskeln am Muskelmann demonstrieren mit Funktion und Innervation (N. facialis); Kaumuskeln (N. mandibularis); funktioneller Aufbau des Kiefergelenks.',
   body: `
@@ -189,7 +189,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-kopf-hals',
-  subject: 'anatomie', lpe: 2, section: 'Kopf & Hals',
+  subject: 'ana-bewegung', lpe: 2, section: 'Kopf & Hals',
   title: 'Halsmuskulatur, Zusammenspiel der Muskelgruppen, Gefäße und Nerven von Kopf und Hals',
   focus: 'Supra-/infrahyoidale Muskeln, Halsmuskel-Schichten, Kopfbalance; A. carotis/A. vertebralis, V. jugularis, Plexus cervicalis und N. phrenicus.',
   body: `

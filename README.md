@@ -15,7 +15,12 @@ und abgeglichen mit den eigenen Unterrichtsunterlagen.
 ## Stand der Inhalte
 | Fach | Stand |
 |---|---|
-| Anatomie (LPE 1–5) | 60 Themen · 996 Karten · 386 Quizfragen · 119 mündliche Fragen – inkl. Inhalte aus deinen Heften (Allgemeine Anatomie, Innere Organe/Respiration, Neuroanatomie) |
+| Allgemeine Anatomie (LPE 1) | 9 Themen – inkl. Heft „Allgemeine Anatomie“ und Leistungskontrolle |
+| Anatomie – Bewegungssystem (LPE 2) | 36 Themen, davon 7 Muskeltabellen (195 Muskeln mit U/A/I/F) – inkl. der 5 Hefte „Anatomie-Bewegungssystem“ und der Numbers-Datei |
+| Innere Anatomie (LPE 3) | 9 Themen – inkl. Heft „Innere Organe“ (Respiration) |
+| Neuroanatomie (LPE 4–5) | 13 Themen – inkl. Heft „Neuroanatomie“ |
+| **Anatomie gesamt** | 67 Themen · 1635 Karten · 541 Quizfragen · 136 mündliche Fragen; in der Prüfung ein gemeinsames mündliches Fach → eigene Simulation „Anatomie gesamt“ |
+| Physiologie (Blöcke 1–6) | 17 Themen · 336 Karten · 131 Quizfragen · 40 mündliche Fragen – Energie-/Wärmehaushalt, Muskel, Bindegewebe/Wundheilung, Niere/Wasser/Säure-Basen, Blut/Immunabwehr, Hormone; Orientierungsfragen als mündliche Fragen. Vegetatives NS und Verdauung folgen |
 | alle weiteren Prüfungsfächer | Platzhalter – folgen mit den nächsten Lernordnern |
 
 ## Nutzung
@@ -33,6 +38,7 @@ js/md.js              kleiner Markdown-Renderer für Lerntexte
 content/faecher.js    Fächer + Lehrplaneinheiten + Prüfungsform
 content/<fach>/*.js   Themen eines Fachs
 content/anatomie/unterricht-*.js  Ergänzungen aus den Unterrichtsheften (PHYSIO.extend, laden nach den Grundthemen)
+content/anatomie/muskeltabellen.js  erzeugt aus der Numbers-Datei (tools/parse_numbers.py → tools/gen_muskeltabellen.py)
 ```
 
 Neue Inhalte hinzufügen: siehe [CONTRIBUTING.md](CONTRIBUTING.md).

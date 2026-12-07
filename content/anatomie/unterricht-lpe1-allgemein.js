@@ -115,7 +115,7 @@ PHYSIO.extend('ana-zytologie', {
 
 PHYSIO.topic({
   id: 'ana-zellstoffwechsel',
-  subject: 'anatomie', lpe: 1, section: 'Zytologie & Histologie',
+  subject: 'ana-allgemein', lpe: 1, section: 'Zytologie & Histologie',
   title: 'Zellstoffwechsel: Proteinbiosynthese und Zellatmung',
   focus: 'Transkription (Initiation, Elongation, Termination, Spleißen) und Translation; Zellatmung mit Glykolyse, oxidativer Decarboxylierung, Citratzyklus, Atmungskette und ATP-Bilanz – so ausführlich wie in deinem Heft.',
   body: `
@@ -391,7 +391,7 @@ PHYSIO.extend('ana-gelenklehre', {
 
 PHYSIO.topic({
   id: 'ana-allg-leistungskontrolle',
-  subject: 'anatomie', lpe: 1, section: 'Zytologie & Histologie',
+  subject: 'ana-allgemein', lpe: 1, section: 'Zytologie & Histologie',
   title: 'Komplexe Leistungskontrolle Allgemeine Anatomie/Histologie (Originalfragen)',
   focus: 'Die 16 Aufgaben der Leistungskontrolle MBFS/T21 vom 10.02.2022 (80 Punkte) – Notenschlüssel: 80–75 = 1 · 74–66 = 2 · 65–56 = 3 · 55–41 = 4 · 40–25 = 5 · ≤ 24 = 6.',
   body: `

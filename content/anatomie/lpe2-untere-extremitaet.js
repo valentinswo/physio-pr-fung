@@ -9,7 +9,7 @@
 
 PHYSIO.topic({
   id: 'ana-ue-knochen',
-  subject: 'anatomie', lpe: 2, section: 'Becken & untere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Becken & untere Extremität',
   title: 'Knochen der unteren Extremität',
   focus: 'Knochenpunkte am Skelett (Os coxae, Femur, Patella, Tibia, Fibula, Fußskelett) zeigen und als Ursprung/Ansatz zuordnen.',
   body: `
@@ -85,7 +85,7 @@ Größtes **Sesambein** des Körpers, in der Quadricepssehne. **Basis** (oben), 
 
 PHYSIO.topic({
   id: 'ana-ue-hueftgelenk',
-  subject: 'anatomie', lpe: 2, section: 'Becken & untere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Becken & untere Extremität',
   title: 'Hüftgelenk – funktioneller Aufbau und Stabilisation',
   focus: 'SOL-Ziel: „den funktionellen Aufbau der Art. coxae erläutern und am Skelett demonstrieren“ (A Gelenkpartner, B Kapsel, C Hilfseinrichtungen, D Gelenkmechanik) + Stabilisation in Sagittal- und Frontalebene (Trendelenburg/Duchenne).',
   body: `
@@ -180,7 +180,7 @@ Rotatorische Stabilisation durch Außen-/Innenrotatoren (pelvitrochantäre Muske
 
 PHYSIO.topic({
   id: 'ana-ue-hueftmuskeln',
-  subject: 'anatomie', lpe: 2, section: 'Becken & untere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Becken & untere Extremität',
   title: 'Muskulatur des Hüftgelenks',
   focus: 'Bewegende Muskulatur für Flexion, Extension, Abduktion, Adduktion, Innen- und Außenrotation mit U/A/I/F demonstrieren.',
   body: `
@@ -276,7 +276,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-ue-kniegelenk',
-  subject: 'anatomie', lpe: 2, section: 'Becken & untere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Becken & untere Extremität',
   title: 'Kniegelenk – funktioneller Aufbau und Stabilisation',
   focus: 'A Gelenkpartner – B Kapsel – C Hilfseinrichtungen (Seiten-/Kreuzbänder, Menisken, Bursen) – D Gelenkmechanik (Roll-Gleiten, Schlussrotation); Stabilisation in Sagittal- und Frontalebene (Genu valgum/varum/recurvatum).',
   body: `
@@ -418,7 +418,7 @@ Rotation in Flexion: IR gehemmt durch Kreuzbänder, AR durch Kollateralbänder; 
 
 PHYSIO.topic({
   id: 'ana-ue-kniemuskeln',
-  subject: 'anatomie', lpe: 2, section: 'Becken & untere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Becken & untere Extremität',
   title: 'Muskulatur des Kniegelenks',
   focus: 'Extensoren (Quadriceps), Flexoren (Ischiocrurale, Gastrocnemius …), Innen- und Außenrotatoren; Pes anserinus.',
   body: `
@@ -484,7 +484,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-ue-fuss-gelenke',
-  subject: 'anatomie', lpe: 2, section: 'Becken & untere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Becken & untere Extremität',
   title: 'Sprunggelenke und Fußgelenke – funktioneller Aufbau',
   focus: 'OSG (Art. talocruralis) und USG (Art. subtalaris + Art. talocalcaneonavicularis) mit Bändern; Chopart- und Lisfranc-Gelenklinie; Gelenke für Pro- und Supination.',
   body: `
@@ -565,7 +565,7 @@ Zwei vollständig getrennte Gelenkkammern, getrennt durch den **Sinus tarsi** mi
 
 PHYSIO.topic({
   id: 'ana-ue-fussgewoelbe',
-  subject: 'anatomie', lpe: 2, section: 'Becken & untere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Becken & untere Extremität',
   title: 'Fußgewölbe – passive und aktive Sicherung',
   focus: 'Lehrplan explizit: „Fußgewölbe (passive und aktive Sicherung)“ – Stützpfeiler, Längs- und Quergewölbe, Gewichtsverteilung, Gründe für die Gewölbekonstruktion, Fußdeformitäten.',
   body: `
@@ -657,7 +657,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-ue-muskeln-us-fuss',
-  subject: 'anatomie', lpe: 2, section: 'Becken & untere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Becken & untere Extremität',
   title: 'Muskulatur von Unterschenkel und Fuß',
   focus: 'Streckergruppe, Fibularisgruppe, oberflächliche und tiefe Flexorengruppe, kurze Fußrücken- und Fußsohlenmuskeln; Muskeln für OSG- und USG-Bewegungen.',
   body: `
@@ -752,7 +752,7 @@ Funktion der kurzen Fußsohlenmuskeln: aktive Verspannung der Fußgewölbe, Zehe
 
 PHYSIO.topic({
   id: 'ana-ue-nerven-gefaesse-gang',
-  subject: 'anatomie', lpe: 2, section: 'Becken & untere Extremität',
+  subject: 'ana-bewegung', lpe: 2, section: 'Becken & untere Extremität',
   title: 'Plexus lumbosacralis, Gefäße des Beins und Muskelketten für Stand und Gang',
   focus: 'Nerven der unteren Extremität mit Verlauf/Versorgung/Läsion; Lacuna musculorum/vasorum; arterielle und venöse Versorgung; Muskelketten in Stand und Gangzyklus.',
   body: `

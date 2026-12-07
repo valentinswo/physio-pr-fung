@@ -9,7 +9,7 @@
 
 PHYSIO.topic({
   id: 'ana-ns-gliederung',
-  subject: 'anatomie', lpe: 4, section: 'Zentrales Nervensystem',
+  subject: 'ana-neuro', lpe: 4, section: 'Zentrales Nervensystem',
   title: 'Gliederung und Entwicklung des Nervensystems',
   focus: 'Gliederung nach Lage (ZNS/PNS) und Funktion (somatisch/vegetativ, afferent/efferent), graue/weiße Substanz, Entwicklung aus dem Neuralrohr (Überblick).',
   body: `
@@ -69,7 +69,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-ns-rueckenmark',
-  subject: 'anatomie', lpe: 4, section: 'Zentrales Nervensystem',
+  subject: 'ana-neuro', lpe: 4, section: 'Zentrales Nervensystem',
   title: 'Rückenmark (Medulla spinalis) und Spinalnerv',
   focus: 'Lage und Segmente, Querschnitt (Hörner, Stränge), Aufbau des Spinalnervs, Reflexbogen, Querschnittssyndrom.',
   body: `
@@ -143,7 +143,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-ns-gehirn',
-  subject: 'anatomie', lpe: 4, section: 'Zentrales Nervensystem',
+  subject: 'ana-neuro', lpe: 4, section: 'Zentrales Nervensystem',
   title: 'Gehirn: Großhirn, Zwischenhirn, Hirnstamm, Kleinhirn',
   focus: 'Hirnlappen und funktionelle Rindenfelder (Homunculus), Basalganglien, Thalamus/Hypothalamus, Hirnstamm, Kleinhirn mit Funktion und Ausfallerscheinungen (neurologischer Bezug!).',
   body: `
@@ -221,7 +221,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-ns-haeute-liquor-gefaesse',
-  subject: 'anatomie', lpe: 4, section: 'Zentrales Nervensystem',
+  subject: 'ana-neuro', lpe: 4, section: 'Zentrales Nervensystem',
   title: 'Hirn- und Rückenmarkshäute, Ventrikelsystem, Liquor, Hirngefäße',
   focus: 'Meningen mit Räumen und Blutungsformen, Ventrikel und Liquorzirkulation, arterielle Versorgung (Circulus arteriosus, Versorgungsgebiete) und venöser Abfluss.',
   body: `
@@ -304,7 +304,7 @@ Oberflächliche und tiefe Hirnvenen → **Sinus durae matris** (Sinus sagittalis
 
 PHYSIO.topic({
   id: 'ana-ns-bahnen',
-  subject: 'anatomie', lpe: 4, section: 'Funktionelle Anatomie',
+  subject: 'ana-neuro', lpe: 4, section: 'Funktionelle Anatomie',
   title: 'Bahnsysteme und limbisches System',
   focus: 'Pyramidenbahn (Verlauf, Kreuzung, 1./2. Motoneuron, zentrale vs. periphere Lähmung), extrapyramidales System, Hinterstrangbahn, Vorderseitenstrangbahn, Kleinhirnbahnen; limbisches System.',
   body: `
@@ -373,7 +373,7 @@ Motorische Bahnen außerhalb der Pyramidenbahn mit Ursprung in Hirnstammkernen (
 
 PHYSIO.topic({
   id: 'ana-ns-hirnnerven',
-  subject: 'anatomie', lpe: 4, section: 'Peripheres Nervensystem',
+  subject: 'ana-neuro', lpe: 4, section: 'Peripheres Nervensystem',
   title: 'Die 12 Hirnnervenpaare und ihre Versorgung',
   focus: 'Hirnnerven I–XII mit Qualität, Versorgungsgebiet und Ausfallsymptomatik (Tabelle im Neuro-Heft).',
   body: `
@@ -434,7 +434,7 @@ I am Bulbus olfactorius (Frontallappen) · II am Chiasma (Zwischenhirn) · III, 
 
 PHYSIO.topic({
   id: 'ana-ns-spinalnerven',
-  subject: 'anatomie', lpe: 4, section: 'Peripheres Nervensystem',
+  subject: 'ana-neuro', lpe: 4, section: 'Peripheres Nervensystem',
   title: 'Spinalnerven, Plexus, Dermatome und Kennmuskeln',
   focus: 'Rückenmarksnervenpaare und ihre Versorgung: Plexusbildung, segmentale vs. periphere Innervation, Dermatome, Kennmuskeln, Reflexe – Grundlage der Befundung.',
   body: `
@@ -527,7 +527,7 @@ PHYSIO.topic({
 
 PHYSIO.topic({
   id: 'ana-ns-vegetativ',
-  subject: 'anatomie', lpe: 4, section: 'Vegetatives Nervensystem',
+  subject: 'ana-neuro', lpe: 4, section: 'Vegetatives Nervensystem',
   title: 'Vegetatives Nervensystem: Sympathikus und Parasympathikus',
   focus: 'Aufbau (Ursprungsorte, Ganglien, Transmitter) und Wirkungen von Sympathikus und Parasympathikus an den Organen.',
   body: `
