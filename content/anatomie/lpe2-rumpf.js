@@ -79,12 +79,12 @@ Kleinste funktionelle Einheit der Wirbelsäule: **zwei benachbarte Wirbel** + **
     ['Palpationshilfe: Höhe der Cristae iliacae?', 'Dornfortsatz L4 (Interspinalraum L4/L5)']
   ],
   quiz: [
-    { q: 'Welcher Wirbel besitzt keinen Wirbelkörper?', o: ['Axis', 'Atlas', 'C7', 'L5'], a: 1 },
-    { q: 'Proc. mammillares findet man an …', o: ['Halswirbeln', 'Brustwirbeln', 'Lendenwirbeln', 'dem Sacrum'], a: 2 },
-    { q: 'Wie sind die Gelenkflächen der LWS-Wirbelbogengelenke überwiegend ausgerichtet?', o: ['frontal', 'sagittal', 'transversal', 'horizontal'], a: 1, e: 'Sagittale Ausrichtung → Flexion/Extension gut möglich, Rotation stark eingeschränkt.' },
-    { q: 'In welchem Abschnitt findet man Foveae costales?', o: ['HWS', 'BWS', 'LWS', 'Sacrum'], a: 1 },
-    { q: 'Welche Krümmung hat die BWS physiologisch?', o: ['Lordose', 'Kyphose', 'Skoliose', 'gerade'], a: 1 },
-    { q: 'Was liegt NICHT im Bewegungssegment?', o: ['Bandscheibe', 'Wirbelbogengelenke', 'Iliosakralgelenk', 'segmentale Muskeln'], a: 2 }
+    { q: 'Welcher Wirbel besitzt keinen Wirbelkörper?', o: ['Atlas', 'Axis', 'C7', 'L5'], a: 0 },
+    { q: 'Proc. mammillares findet man an …', o: ['Halswirbeln', 'Lendenwirbeln', 'Brustwirbeln', 'dem Sacrum'], a: 1 },
+    { q: 'Wie sind die Gelenkflächen der LWS-Wirbelbogengelenke überwiegend ausgerichtet?', o: ['frontal', 'transversal', 'sagittal', 'horizontal'], a: 2, e: 'Sagittale Ausrichtung → Flexion/Extension gut möglich, Rotation stark eingeschränkt.' },
+    { q: 'In welchem Abschnitt findet man Foveae costales?', o: ['HWS', 'LWS', 'Sacrum', 'BWS'], a: 3 },
+    { q: 'Welche Krümmung hat die BWS physiologisch?', o: ['Kyphose', 'Lordose', 'Skoliose', 'gerade'], a: 0 },
+    { q: 'Was liegt NICHT im Bewegungssegment?', o: ['Bandscheibe', 'Iliosakralgelenk', 'Wirbelbogengelenke', 'segmentale Muskeln'], a: 1 }
   ],
   oral: [
     { q: 'Demonstrieren Sie an Einzelwirbeln die Unterschiede zwischen Hals-, Brust- und Lendenwirbel und erklären Sie deren funktionelle Bedeutung!', a: 'Grundbauplan · HWS: Foramen transversarium, Uncus, kleine Körper → Beweglichkeit · BWS: Foveae costales, frontale Facetten, Dachziegel-Dornfortsätze → Rotation, Thoraxverbund · LWS: massive Körper, Proc. costales/mammillares, sagittale Facetten → Flex/Ext, Last · Atlas/Axis als Sonderformen.' }
@@ -165,12 +165,12 @@ PHYSIO.topic({
     ['In welcher Position ist der Bandscheibendruck am höchsten?', 'Heben mit gebeugtem (rundem) Rücken, Sitzen nach vorn gebeugt']
   ],
   quiz: [
-    { q: 'Welches Band hemmt die Extension der Wirbelsäule?', o: ['Lig. longitudinale posterius', 'Lig. longitudinale anterius', 'Ligg. flava', 'Lig. supraspinale'], a: 1 },
-    { q: 'Welche Bänder sind elastisch?', o: ['Ligg. interspinalia', 'Ligg. flava', 'Ligg. intertransversaria', 'Lig. longitudinale anterius'], a: 1 },
-    { q: 'Unkovertebralgelenke findet man …', o: ['an der gesamten WS', 'in der HWS C3–C7', 'nur zwischen C1 und C2', 'in der LWS'], a: 1 },
-    { q: 'Welche Bewegung ist in der LWS am geringsten?', o: ['Flexion', 'Extension', 'Rotation', 'Lateralflexion'], a: 2 },
-    { q: 'Aus welchem Gewebe besteht der Anulus fibrosus?', o: ['hyaliner Knorpel', 'Faserknorpel', 'elastischer Knorpel', 'straffes Bindegewebe ohne Knorpel'], a: 1 },
-    { q: 'Wo ist der Bandscheibendruck am geringsten?', o: ['Rückenlage', 'aufrechter Stand', 'aufrechtes Sitzen', 'vorgebeugtes Sitzen'], a: 0 }
+    { q: 'Welches Band hemmt die Extension der Wirbelsäule?', o: ['Lig. longitudinale posterius', 'Ligg. flava', 'Lig. longitudinale anterius', 'Lig. supraspinale'], a: 2 },
+    { q: 'Welche Bänder sind elastisch?', o: ['Ligg. interspinalia', 'Ligg. intertransversaria', 'Lig. longitudinale anterius', 'Ligg. flava'], a: 3 },
+    { q: 'Unkovertebralgelenke findet man …', o: ['in der HWS C3–C7', 'an der gesamten WS', 'nur zwischen C1 und C2', 'in der LWS'], a: 0 },
+    { q: 'Welche Bewegung ist in der LWS am geringsten?', o: ['Flexion', 'Rotation', 'Extension', 'Lateralflexion'], a: 1 },
+    { q: 'Aus welchem Gewebe besteht der Anulus fibrosus?', o: ['hyaliner Knorpel', 'elastischer Knorpel', 'Faserknorpel', 'straffes Bindegewebe ohne Knorpel'], a: 2 },
+    { q: 'Wo ist der Bandscheibendruck am geringsten?', o: ['aufrechter Stand', 'aufrechtes Sitzen', 'vorgebeugtes Sitzen', 'Rückenlage'], a: 3 }
   ],
   oral: [
     { q: 'Erläutern und demonstrieren Sie den funktionellen Aufbau der LWS!', a: 'Wirbel (massiv, Proc. costales/mammillares) · Bandscheibe (Bau, Ernährung, Kernwanderung, Prolaps L4/5, L5/S1) · Facetten sagittal → Flex/Ext, kaum Rotation · Bänder mit Funktion · Lordose, Lastübertragung, lumbosakraler Übergang · Bewegungsausmaße (Schober).' },
@@ -254,11 +254,11 @@ Autochthone Rückenmuskulatur, Innervation: **N. suboccipitalis** (R. posterior 
     ['Kräftigster Kopfstrecker?', 'M. semispinalis capitis']
   ],
   quiz: [
-    { q: 'Welches Gelenk ermöglicht hauptsächlich die Rotation des Kopfes?', o: ['Art. atlantooccipitalis', 'Art. atlantoaxialis', 'Unkovertebralgelenke', 'Facettengelenke C2/C3'], a: 1 },
+    { q: 'Welches Gelenk ermöglicht hauptsächlich die Rotation des Kopfes?', o: ['Art. atlantoaxialis', 'Art. atlantooccipitalis', 'Unkovertebralgelenke', 'Facettengelenke C2/C3'], a: 0 },
     { q: 'Welche Bänder hemmen die Rotation in den Kopfgelenken?', o: ['Membrana atlantooccipitalis', 'Ligg. alaria', 'Lig. apicis dentis', 'Lig. nuchae'], a: 1 },
-    { q: 'Wie wird der M. obliquus capitis inferior innerviert?', o: ['N. accessorius', 'N. suboccipitalis', 'Plexus brachialis', 'N. occipitalis major'], a: 1 },
-    { q: 'Welche Funktion hat der M. sternocleidomastoideus bei einseitiger Kontraktion?', o: ['Rotation ipsilateral', 'Rotation kontralateral + Lateralflexion ipsilateral', 'nur Flexion', 'Elevation der Scapula'], a: 1 },
-    { q: 'Das obere Kopfgelenk ist ein …', o: ['Radgelenk', 'Eigelenk', 'Sattelgelenk', 'Kugelgelenk'], a: 1 },
+    { q: 'Wie wird der M. obliquus capitis inferior innerviert?', o: ['N. accessorius', 'Plexus brachialis', 'N. suboccipitalis', 'N. occipitalis major'], a: 2 },
+    { q: 'Welche Funktion hat der M. sternocleidomastoideus bei einseitiger Kontraktion?', o: ['Rotation ipsilateral', 'nur Flexion', 'Elevation der Scapula', 'Rotation kontralateral + Lateralflexion ipsilateral'], a: 3 },
+    { q: 'Das obere Kopfgelenk ist ein …', o: ['Eigelenk', 'Radgelenk', 'Sattelgelenk', 'Kugelgelenk'], a: 0 },
     { q: 'Welcher Muskel gehört NICHT zu den Mm. suboccipitales?', o: ['M. rectus capitis posterior minor', 'M. rectus capitis anterior', 'M. obliquus capitis superior', 'M. obliquus capitis inferior'], a: 1 }
   ],
   oral: [
@@ -334,11 +334,11 @@ PHYSIO.topic({
     ['Wo tritt der Spinalnerv C6 aus?', 'zwischen C5 und C6 (oberhalb des gleichnamigen Wirbels); C8 zwischen C7 und Th1']
   ],
   quiz: [
-    { q: 'Welcher Muskel ist ein tiefer Halsflexor?', o: ['M. splenius cervicis', 'M. longus colli', 'M. semispinalis cervicis', 'M. levator scapulae'], a: 1 },
-    { q: 'Einseitige Kontraktion des M. multifidus bewirkt …', o: ['Rotation ipsilateral', 'Rotation kontralateral', 'Flexion', 'nur Extension'], a: 1 },
-    { q: 'Wo setzt der M. scalenus posterior an?', o: ['1. Rippe', '2. Rippe', 'Clavicula', 'Proc. mastoideus'], a: 1 },
+    { q: 'Welcher Muskel ist ein tiefer Halsflexor?', o: ['M. splenius cervicis', 'M. semispinalis cervicis', 'M. longus colli', 'M. levator scapulae'], a: 2 },
+    { q: 'Einseitige Kontraktion des M. multifidus bewirkt …', o: ['Rotation ipsilateral', 'Flexion', 'nur Extension', 'Rotation kontralateral'], a: 3 },
+    { q: 'Wo setzt der M. scalenus posterior an?', o: ['2. Rippe', '1. Rippe', 'Clavicula', 'Proc. mastoideus'], a: 0 },
     { q: 'Welcher Muskel gehört zum spinotransversalen System?', o: ['M. longissimus', 'M. splenius', 'M. multifidus', 'M. spinalis'], a: 1 },
-    { q: 'Welche Innervation haben die Mm. scaleni?', o: ['Rr. posteriores', 'Rr. anteriores (Plexus cervicalis/brachialis)', 'N. accessorius', 'N. phrenicus'], a: 1 }
+    { q: 'Welche Innervation haben die Mm. scaleni?', o: ['Rr. posteriores', 'N. accessorius', 'Rr. anteriores (Plexus cervicalis/brachialis)', 'N. phrenicus'], a: 2 }
   ],
   oral: [
     { q: 'Demonstrieren und erläutern Sie die bewegende Muskulatur für die Extension der unteren HWS mit Ursprung und Ansatz oder Verlauf, Innervation und weiteren Funktionen!', a: 'Autochthon (Rr. posteriores): lateraler Trakt – Iliocostalis/Longissimus cervicis (sakrospinal), Splenius cervicis (spinotransversal); medialer Trakt – Interspinales, Spinalis, Multifidus, Semispinalis, Rotatores · nicht autochthon: Trapezius desc., Levator scapulae · Funktionen bds/1s (ipsi vs. kontra Rotation) · Klinik: Vorkopfhaltung.' },
@@ -401,11 +401,11 @@ Eingewanderte Muskeln, innerviert durch **Rr. anteriores** bzw. Plexus/Hirnnerve
     ['Warum ist der Trapezius keine autochthone Rückenmuskulatur?', 'eingewandert, innerviert von N. accessorius + Plexus cervicalis (nicht von Rr. posteriores)']
   ],
   quiz: [
-    { q: 'Welcher Muskel rotiert die Wirbelsäule bei einseitiger Kontraktion zur Gegenseite?', o: ['M. iliocostalis', 'M. longissimus', 'M. multifidus', 'M. splenius'], a: 2 },
-    { q: 'Zu welchem System gehört der M. longissimus?', o: ['transversospinal', 'sakrospinal', 'spinal', 'spinotransversal'], a: 1 },
+    { q: 'Welcher Muskel rotiert die Wirbelsäule bei einseitiger Kontraktion zur Gegenseite?', o: ['M. iliocostalis', 'M. longissimus', 'M. splenius', 'M. multifidus'], a: 3 },
+    { q: 'Zu welchem System gehört der M. longissimus?', o: ['sakrospinal', 'transversospinal', 'spinal', 'spinotransversal'], a: 0 },
     { q: 'Welcher Muskel gehört zum medialen Trakt?', o: ['M. iliocostalis lumborum', 'M. semispinalis thoracis', 'M. splenius capitis', 'M. longissimus thoracis'], a: 1 },
-    { q: 'Die autochthone Rückenmuskulatur wird innerviert durch …', o: ['Rr. anteriores', 'Rr. posteriores', 'N. accessorius', 'Plexus lumbalis'], a: 1 },
-    { q: 'Der M. serratus posterior superior ist ein …', o: ['autochthoner Rückenmuskel', 'Inspirationshilfsmuskel', 'Bauchmuskel', 'Exspirationsmuskel'], a: 1 }
+    { q: 'Die autochthone Rückenmuskulatur wird innerviert durch …', o: ['Rr. anteriores', 'N. accessorius', 'Rr. posteriores', 'Plexus lumbalis'], a: 2 },
+    { q: 'Der M. serratus posterior superior ist ein …', o: ['autochthoner Rückenmuskel', 'Bauchmuskel', 'Exspirationsmuskel', 'Inspirationshilfsmuskel'], a: 3 }
   ],
   oral: [
     { q: 'Erläutern Sie die Gliederung der autochthonen Rückenmuskulatur und die Funktionen der Systeme!', a: 'Definition/Innervation (Rr. posteriores) · lateraler Trakt (sakrospinal, spinotransversal, intertransversal) · medialer Trakt (spinal, transversospinal) · Gerad- vs. Schrägsystem · ipsi- vs. kontralaterale Rotation · Fascia thoracolumbalis · Multifidus und Stabilisation.' }
@@ -484,12 +484,12 @@ PHYSIO.topic({
     ['Direkte vs. indirekte Leistenhernie?', 'direkt: medial der Vasa epigastrica, durch Hinterwand, erworben · indirekt: lateral, durch inneren Leistenring, angeboren oder erworben']
   ],
   quiz: [
-    { q: 'Welcher Muskel bildet die Vorderwand des Leistenkanals?', o: ['M. transversus abdominis', 'Aponeurose M. obliquus externus', 'M. rectus abdominis', 'Fascia transversalis'], a: 1 },
+    { q: 'Welcher Muskel bildet die Vorderwand des Leistenkanals?', o: ['Aponeurose M. obliquus externus', 'M. transversus abdominis', 'M. rectus abdominis', 'Fascia transversalis'], a: 0 },
     { q: 'Einseitige Kontraktion des M. obliquus externus bewirkt eine Rotation …', o: ['ipsilateral', 'kontralateral', 'keine Rotation', 'nur Flexion'], a: 1 },
-    { q: 'Was bildet den Boden des Leistenkanals?', o: ['Lig. inguinale', 'Linea alba', 'Lig. lacunare allein', 'Fascia transversalis'], a: 0 },
-    { q: 'Welcher Bauchmuskel setzt an der 12. Rippe und den Proc. costales an?', o: ['M. transversus abdominis', 'M. quadratus lumborum', 'M. rectus abdominis', 'M. obliquus externus'], a: 1 },
-    { q: 'Eine indirekte Leistenhernie tritt …', o: ['medial der Vasa epigastrica aus', 'durch den inneren Leistenring lateral der Vasa epigastrica', 'unterhalb des Lig. inguinale', 'durch die Linea alba'], a: 1 },
-    { q: 'Welcher Muskel hat Intersectiones tendineae?', o: ['M. rectus abdominis', 'M. transversus abdominis', 'M. obliquus internus', 'M. quadratus lumborum'], a: 0 }
+    { q: 'Was bildet den Boden des Leistenkanals?', o: ['Linea alba', 'Lig. lacunare allein', 'Lig. inguinale', 'Fascia transversalis'], a: 2 },
+    { q: 'Welcher Bauchmuskel setzt an der 12. Rippe und den Proc. costales an?', o: ['M. transversus abdominis', 'M. rectus abdominis', 'M. obliquus externus', 'M. quadratus lumborum'], a: 3 },
+    { q: 'Eine indirekte Leistenhernie tritt …', o: ['durch den inneren Leistenring lateral der Vasa epigastrica', 'medial der Vasa epigastrica aus', 'unterhalb des Lig. inguinale', 'durch die Linea alba'], a: 0 },
+    { q: 'Welcher Muskel hat Intersectiones tendineae?', o: ['M. transversus abdominis', 'M. rectus abdominis', 'M. obliquus internus', 'M. quadratus lumborum'], a: 1 }
   ],
   oral: [
     { q: 'Erläutern Sie Aufbau, Wände und Inhalt des Leistenkanals sowie die Entstehung von Leistenhernien!', a: 'Lage über Lig. inguinale, Verlauf, Länge · innerer/äußerer Ring · Wände (vorne/oben/unten/hinten) · Inhalt (Mann/Frau, N. ilioinguinalis) · direkte vs. indirekte Hernie, Schenkelhernie · Bezug Bauchmuskeln/Rektusscheide.' }
@@ -571,11 +571,11 @@ Haltung der LWS hängt von der **Beckenstellung** ab (Becken als Basis):
   ],
   quiz: [
     { q: 'Welcher Muskel rotiert die BWS ipsilateral?', o: ['M. multifidus', 'M. obliquus externus', 'M. longissimus thoracis', 'M. semispinalis thoracis'], a: 2 },
-    { q: 'Welche Muskelkombination vermindert die Lendenlordose?', o: ['Iliopsoas + Erector spinae', 'Rectus abdominis + Gluteus maximus', 'Rectus femoris + Quadratus lumborum', 'Multifidus + TFL'], a: 1 },
-    { q: 'Welches Band verbindet die LWS mit dem Becken?', o: ['Lig. sacrotuberale', 'Lig. iliolumbale', 'Lig. inguinale', 'Lig. sacrospinale'], a: 1 },
+    { q: 'Welche Muskelkombination vermindert die Lendenlordose?', o: ['Iliopsoas + Erector spinae', 'Rectus femoris + Quadratus lumborum', 'Multifidus + TFL', 'Rectus abdominis + Gluteus maximus'], a: 3 },
+    { q: 'Welches Band verbindet die LWS mit dem Becken?', o: ['Lig. iliolumbale', 'Lig. sacrotuberale', 'Lig. inguinale', 'Lig. sacrospinale'], a: 0 },
     { q: 'Der Hauptseitneiger der LWS ist …', o: ['M. rectus abdominis', 'M. quadratus lumborum', 'M. transversus abdominis', 'M. gluteus medius'], a: 1 },
     { q: 'Was gehört NICHT zu den tiefen Stabilisatoren der LWS?', o: ['M. transversus abdominis', 'M. multifidus', 'M. rectus abdominis', 'Beckenboden'], a: 2 },
-    { q: 'Rotation der BWS nach rechts – welcher Bauchmuskel der LINKEN Seite ist aktiv?', o: ['M. obliquus internus links', 'M. obliquus externus links', 'M. rectus abdominis links', 'M. transversus links'], a: 1 }
+    { q: 'Rotation der BWS nach rechts – welcher Bauchmuskel der LINKEN Seite ist aktiv?', o: ['M. obliquus internus links', 'M. rectus abdominis links', 'M. transversus links', 'M. obliquus externus links'], a: 3 }
   ],
   oral: [
     { q: 'Demonstrieren und erläutern Sie die Muskulatur für die kontralaterale und ipsilaterale Rotation der BWS!', a: 'ipsilateral: Iliocostalis/Longissimus thoracis (lateraler Trakt), Obliquus internus · kontralateral: Rotatores, Multifidus, Semispinalis (transversospinal), Obliquus externus · Verlauf/U/A, Innervation (Rr. posteriores bzw. Nn. intercostales) · schräge Bauchmuskelkette · Bedeutung der frontalen Facetten.' },
@@ -665,13 +665,13 @@ In Ruhe erfolgt die Exspiration **passiv** (elastische Rückstellkräfte von Lun
     ['Ist die Ruheexspiration aktiv?', 'Nein – passiv durch elastische Rückstellkräfte']
   ],
   quiz: [
-    { q: 'Wichtigster Inspirationsmuskel?', o: ['Mm. intercostales externi', 'Diaphragma', 'Mm. scaleni', 'M. sternocleidomastoideus'], a: 1 },
-    { q: 'Durch welche Öffnung zieht die Aorta durch das Zwerchfell?', o: ['Foramen venae cavae', 'Hiatus oesophageus', 'Hiatus aorticus', 'Trigonum lumbocostale'], a: 2 },
-    { q: 'Die Eimerhenkelbewegung betrifft vor allem …', o: ['die oberen Rippen', 'die unteren Rippen', 'nur die 1. Rippe', 'das Sternum'], a: 1 },
-    { q: 'Welcher Muskel ist ein Exspirationsmuskel?', o: ['M. serratus posterior superior', 'M. transversus thoracis', 'M. scalenus medius', 'Mm. intercostales externi'], a: 1 },
-    { q: 'Welche Segmente bilden den N. phrenicus?', o: ['C1–C3', 'C3–C5', 'C5–C7', 'Th1–Th3'], a: 1 },
-    { q: 'Welche Rippen sind Costae fluctuantes?', o: ['1–2', '8–10', '11–12', '10–12'], a: 2 },
-    { q: 'Wo artikuliert das Tuberculum costae?', o: ['am Wirbelkörper', 'an der Fovea costalis processus transversi', 'am Sternum', 'an der Bandscheibe'], a: 1 }
+    { q: 'Wichtigster Inspirationsmuskel?', o: ['Diaphragma', 'Mm. intercostales externi', 'Mm. scaleni', 'M. sternocleidomastoideus'], a: 0 },
+    { q: 'Durch welche Öffnung zieht die Aorta durch das Zwerchfell?', o: ['Foramen venae cavae', 'Hiatus aorticus', 'Hiatus oesophageus', 'Trigonum lumbocostale'], a: 1 },
+    { q: 'Die Eimerhenkelbewegung betrifft vor allem …', o: ['die oberen Rippen', 'nur die 1. Rippe', 'die unteren Rippen', 'das Sternum'], a: 2 },
+    { q: 'Welcher Muskel ist ein Exspirationsmuskel?', o: ['M. serratus posterior superior', 'M. scalenus medius', 'Mm. intercostales externi', 'M. transversus thoracis'], a: 3 },
+    { q: 'Welche Segmente bilden den N. phrenicus?', o: ['C3–C5', 'C1–C3', 'C5–C7', 'Th1–Th3'], a: 0 },
+    { q: 'Welche Rippen sind Costae fluctuantes?', o: ['1–2', '11–12', '8–10', '10–12'], a: 1 },
+    { q: 'Wo artikuliert das Tuberculum costae?', o: ['am Wirbelkörper', 'am Sternum', 'an der Fovea costalis processus transversi', 'an der Bandscheibe'], a: 2 }
   ],
   oral: [
     { q: 'Erläutern und demonstrieren Sie den funktionellen Aufbau der Wirbel-Rippen-Gelenke!', a: 'Art. capitis costae (Partner, 1 vs. 2 Wirbel, Bänder radiatum/intraarticulare) + Art. costotransversaria (Rippen 1–10, Bänder) · gemeinsame Achse durch Collum · Pumpenschwengel (oben) vs. Eimerhenkel (unten) · Rippenknorpel-Torsion, BWS-Beteiligung · Sternokostalgelenke.' },
@@ -773,12 +773,12 @@ Muskulär-bindegewebiger Verschluss des Beckenausgangs, **trichterförmig**, in 
     ['Grenze zwischen großem und kleinem Becken?', 'Linea terminalis (Promontorium – Linea arcuata – Pecten ossis pubis – Symphyse)']
   ],
   quiz: [
-    { q: 'Welches Band hemmt die Nutation im ISG?', o: ['Lig. iliolumbale', 'Lig. sacrotuberale', 'Lig. inguinale', 'Lig. arcuatum pubis'], a: 1 },
-    { q: 'Das ISG ist eine …', o: ['Synostose', 'Amphiarthrose', 'Symphyse', 'Kugelgelenk'], a: 1 },
-    { q: 'Welcher Muskel gehört NICHT zum M. levator ani?', o: ['M. puborectalis', 'M. iliococcygeus', 'M. coccygeus', 'M. pubococcygeus'], a: 2 },
-    { q: 'Welcher Nerv innerviert die Sphinkteren und Perinealmuskeln?', o: ['N. obturatorius', 'N. pudendus', 'N. femoralis', 'N. gluteus inferior'], a: 1 },
-    { q: 'Bei der Nutation wird …', o: ['der Beckeneingang größer', 'der Beckenausgang größer', 'die Symphyse verknöchert', 'das Sacrum nach dorsal gekippt (Promontorium)'], a: 1 },
-    { q: 'Aus welchem Gewebe besteht der Discus interpubicus?', o: ['hyaliner Knorpel', 'Faserknorpel', 'elastischer Knorpel', 'straffes Bindegewebe'], a: 1 }
+    { q: 'Welches Band hemmt die Nutation im ISG?', o: ['Lig. iliolumbale', 'Lig. inguinale', 'Lig. arcuatum pubis', 'Lig. sacrotuberale'], a: 3 },
+    { q: 'Das ISG ist eine …', o: ['Amphiarthrose', 'Synostose', 'Symphyse', 'Kugelgelenk'], a: 0 },
+    { q: 'Welcher Muskel gehört NICHT zum M. levator ani?', o: ['M. puborectalis', 'M. coccygeus', 'M. iliococcygeus', 'M. pubococcygeus'], a: 1 },
+    { q: 'Welcher Nerv innerviert die Sphinkteren und Perinealmuskeln?', o: ['N. obturatorius', 'N. femoralis', 'N. pudendus', 'N. gluteus inferior'], a: 2 },
+    { q: 'Bei der Nutation wird …', o: ['der Beckeneingang größer', 'die Symphyse verknöchert', 'das Sacrum nach dorsal gekippt (Promontorium)', 'der Beckenausgang größer'], a: 3 },
+    { q: 'Aus welchem Gewebe besteht der Discus interpubicus?', o: ['Faserknorpel', 'hyaliner Knorpel', 'elastischer Knorpel', 'straffes Bindegewebe'], a: 0 }
   ],
   oral: [
     { q: 'Erläutern und demonstrieren Sie den funktionellen Aufbau der Verbindungen des Beckens!', a: 'Beckenring · ISG nach A–D (Facies auriculares, Amphiarthrose, straffe Kapsel, Bänder mit Funktion, Nutation/Kontranutation, Selbstverspannung/Form- und Kraftschluss) · Symphyse (Faserknorpel, Bänder) · Ligg. sacrotuberale/sacrospinale, Foramina ischiadica · Lastübertragung · Geschlechtsunterschiede.' },

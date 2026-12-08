@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 590" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<title>Hüftgelenk (Art. coxae) – Antagonisten-Tafel</title>
+<rect width="960" height="590" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#8a9590"/></marker></defs>
+<text x="20" y="34" font-size="20" font-weight="bold" fill="#1c2321">Hüftgelenk (Art. coxae) – wer macht welche Bewegung?</text>
+<rect x="20" y="58" width="420" height="158" rx="10" fill="#e3f3ea" stroke="#2f8f5b"/>
+<text x="34" y="82" font-weight="bold" font-size="15" fill="#2f8f5b">Flexion</text>
+<text x="38" y="104" fill="#1c2321">• M. iliopsoas</text>
+<text x="38" y="123" fill="#1c2321">• M. rectus femoris</text>
+<text x="38" y="142" fill="#1c2321">• M. tensor fasciae latae</text>
+<text x="38" y="161" fill="#1c2321">• M. sartorius</text>
+<text x="38" y="180" fill="#1c2321">• M. pectineus, Mm. adductores longus/brevis</text>
+<text x="38" y="199" fill="#1c2321">• ventrale Fasern Mm. glutei medius/minimus</text>
+<rect x="520" y="58" width="420" height="158" rx="10" fill="#e3edf8" stroke="#2f6fb3"/>
+<text x="534" y="82" font-weight="bold" font-size="15" fill="#2f6fb3">Extension</text>
+<text x="538" y="104" fill="#1c2321">• M. gluteus maximus</text>
+<text x="538" y="123" fill="#1c2321">• M. semitendinosus, M. semimembranosus</text>
+<text x="538" y="142" fill="#1c2321">• M. biceps femoris caput longum</text>
+<text x="538" y="161" fill="#1c2321">• M. adductor magnus (dorsaler Teil)</text>
+<text x="538" y="180" fill="#1c2321">• dorsale Fasern M. gluteus medius</text>
+<path d="M448 137.0 L512 137.0" stroke="#8a9590" stroke-width="2.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="480.0" y="129.0" text-anchor="middle" font-size="11" fill="#5f6b67">Antagonisten</text>
+<rect x="20" y="234" width="420" height="139" rx="10" fill="#e3f3ea" stroke="#2f8f5b"/>
+<text x="34" y="258" font-weight="bold" font-size="15" fill="#2f8f5b">Abduktion</text>
+<text x="38" y="280" fill="#1c2321">• M. gluteus medius (wichtigster)</text>
+<text x="38" y="299" fill="#1c2321">• M. gluteus minimus</text>
+<text x="38" y="318" fill="#1c2321">• M. tensor fasciae latae</text>
+<text x="38" y="337" fill="#1c2321">• M. gluteus maximus (kranialer Teil)</text>
+<text x="38" y="356" fill="#1c2321">• M. piriformis</text>
+<rect x="520" y="234" width="420" height="139" rx="10" fill="#e3edf8" stroke="#2f6fb3"/>
+<text x="534" y="258" font-weight="bold" font-size="15" fill="#2f6fb3">Adduktion</text>
+<text x="538" y="280" fill="#1c2321">• M. adductor magnus, longus, brevis, minimus</text>
+<text x="538" y="299" fill="#1c2321">• M. pectineus</text>
+<text x="538" y="318" fill="#1c2321">• M. gracilis</text>
+<text x="538" y="337" fill="#1c2321">• M. gluteus maximus (kaudaler Teil)</text>
+<text x="538" y="356" fill="#1c2321">• M. quadratus femoris</text>
+<path d="M448 303.5 L512 303.5" stroke="#8a9590" stroke-width="2.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="480.0" y="295.5" text-anchor="middle" font-size="11" fill="#5f6b67">Antagonisten</text>
+<rect x="20" y="391" width="420" height="139" rx="10" fill="#e3f3ea" stroke="#2f8f5b"/>
+<text x="34" y="415" font-weight="bold" font-size="15" fill="#2f8f5b">Außenrotation</text>
+<text x="38" y="437" fill="#1c2321">• M. gluteus maximus</text>
+<text x="38" y="456" fill="#1c2321">• M. piriformis, Mm. gemelli</text>
+<text x="38" y="475" fill="#1c2321">• M. obturatorius internus + externus</text>
+<text x="38" y="494" fill="#1c2321">• M. quadratus femoris</text>
+<text x="38" y="513" fill="#1c2321">• M. iliopsoas, M. sartorius</text>
+<rect x="520" y="391" width="420" height="139" rx="10" fill="#e3edf8" stroke="#2f6fb3"/>
+<text x="534" y="415" font-weight="bold" font-size="15" fill="#2f6fb3">Innenrotation</text>
+<text x="538" y="437" fill="#1c2321">• M. gluteus medius + minimus (ventrale Fasern)</text>
+<text x="538" y="456" fill="#1c2321">• M. tensor fasciae latae</text>
+<text x="538" y="475" fill="#1c2321">• (M. adductor magnus, Pars tendinea)</text>
+<path d="M448 460.5 L512 460.5" stroke="#8a9590" stroke-width="2.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="480.0" y="452.5" text-anchor="middle" font-size="11" fill="#5f6b67">Antagonisten</text>
+<text x="20" y="578" font-size="11.5" fill="#5f6b67">Eigene Übersicht nach deiner Muskeltabelle und Schünke/Prometheus – Hauptmuskeln zuerst, (Klammer) = Hilfsmuskel/abhängig von der Gelenkstellung.</text>
+</svg>

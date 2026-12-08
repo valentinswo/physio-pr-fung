@@ -1,6 +1,7 @@
 /* Minimaler Markdown-Renderer für Lerntexte.
  * Unterstützt: ## / ### Überschriften, Absätze, Listen (- / 1.) mit Einrückung,
- * Tabellen (| a | b |), > Merkkasten, **fett**, *kursiv*, ==Markierung==.
+ * Tabellen (| a | b |), > Merkkasten, **fett**, *kursiv*, ==Markierung==,
+ * Abbildungen (eigene Zeile: ![Bildunterschrift](img/datei.svg)) und Links [Text](https://…).
  */
 (function () {
   const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -8,6 +9,7 @@
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/(^|[^*])\*(?!\s)(.+?)\*(?!\*)/g, '$1<em>$2</em>')
     .replace(/==(.+?)==/g, '<mark>$1</mark>')
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
     .replace(/-&gt;/g, '→').replace(/&lt;-/g, '←');
 
   function list(lines) {
@@ -53,6 +55,10 @@
         const id = m[2].toLowerCase().replace(/[^a-z0-9äöüß]+/g, '-');
         out += `<h${lvl} id="${id}">${inline(m[2])}</h${lvl}>`; i++; continue;
       }
+      if ((m = line.match(/^!\[([^\]]*)\]\((img\/[\w.-]+\.(?:svg|png|jpe?g|webp))\)\s*$/))) {
+        out += `<figure class="abb"><a href="${m[2]}" target="_blank" rel="noopener"><img src="${m[2]}" alt="${esc(m[1])}" loading="lazy"></a><figcaption>${inline(m[1])} · <small>antippen zum Vergrößern</small></figcaption></figure>`;
+        i++; continue;
+      }
       if (/^\s*\|/.test(line)) {
         const rows = [];
         while (i < lines.length && /^\s*\|/.test(lines[i])) rows.push(lines[i++]);
@@ -73,7 +79,7 @@
         out += list(items); continue;
       }
       const buf = [];
-      while (i < lines.length && lines[i].trim() && !/^(#{2,4}\s|\s*\||>|\s*(-|\d+\.)\s)/.test(lines[i])) buf.push(lines[i++]);
+      while (i < lines.length && lines[i].trim() && !/^(#{2,4}\s|\s*\||>|\s*(-|\d+\.)\s|!\[)/.test(lines[i])) buf.push(lines[i++]);
       out += '<p>' + inline(buf.join(' ')) + '</p>';
     }
     return out;

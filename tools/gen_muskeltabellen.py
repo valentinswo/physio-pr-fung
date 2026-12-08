@@ -177,6 +177,46 @@ def clean(list_, tag):
         if e['name'] in ('Caput humerale', 'Caput ulnare', 'Caput radiale'): continue
         final.append(e)
     return final
+
+ABBR = [(r'\bFlex\b', 'Flexion'), (r'\bExt\b', 'Extension'), (r'\bEXT\b', 'Extension'), (r'\bAbd\b', 'Abduktion'), (r'\bAdd\b', 'Adduktion'),
+ (r'\bAR\b', 'Außenrotation'), (r'\bIR\b', 'Innenrotation'), (r'\bROT\b', 'Rotation'), (r'\bPF\b', 'Plantarflexion'), (r'\bDE\b', 'Dorsalextension'),
+ (r'\bInv\b', 'Inversion'), (r'\bEvers?\b', 'Eversion'), (r'\bSupi\b', 'Supination'), (r'\bPron\b', 'Pronation'),
+ (r'\bLatflex\b', 'Lateralflexion'), (r'\bVR\b', 'Ventralrotation'), (r'\bDR\b', 'Dorsalrotation'), (r'\bRAbd\b', 'Radialabduktion'), (r'\bUAbd\b', 'Ulnarabduktion'),
+ (r'\bbds\.', 'beidseitig'), (r'\b1s\b:?', 'einseitig:'), (r'\bipsilat\.', 'ipsilateral'), (r'\bkontralat\.', 'kontralateral'),
+ (r'\bQF\b', 'Querfortsatz'), (r'\bDF\b', 'Dornfortsatz'), (r'\bHw\.', 'HW'), (r'\bBw\.', 'BW'), (r'\bLw\.', 'LW'), (r'\bd\. ', 'der ')]
+JOINTS = {'Hg': 'Hüftgelenk', 'Kg': 'Kniegelenk', 'OSG': 'oberen Sprunggelenk', 'USG': 'unteren Sprunggelenk', 'EG': 'Ellenbogengelenk', 'GHG': 'Schultergelenk (GHG)',
+ 'HG': 'Handgelenk', 'HaG': 'Handgelenk', 'MCP': 'Fingergrundgelenk (MCP)', 'MTP': 'Zehengrundgelenk (MTP)', 'PIP': 'Mittelgelenk (PIP)', 'DIP': 'Endgelenk (DIP)',
+ 'CMC': 'Daumensattelgelenk (CMC)', 'DSG': 'Daumensattelgelenk', 'DGG': 'Daumengrundgelenk', 'IP': 'Daumenendgelenk (IP)', 'Lisf/Chop': 'Lisfranc-/Chopart-Gelenk',
+ 'HWS': 'Bereich der HWS', 'BWS': 'Bereich der BWS', 'LWS': 'Bereich der LWS', 'obere HWS': 'Bereich der oberen HWS', 'untere HWS': 'Bereich der unteren HWS', 'Untere HWS': 'Bereich der unteren HWS', 'Scapula': 'Schultergürtel (Scapula)',
+ 'prox. + dist. Radioulnargelenk': 'Radioulnargelenk', 'Rad.Ul.G': 'Radioulnargelenk', 'Kiefergelenk': 'Kiefergelenk'}
+def expand(s):
+    for a, b in ABBR: s = re.sub(a, b, s)
+    return s
+JBASE = {'Hg': 'Hüftgelenk', 'Kg': 'Kniegelenk', 'OSG': 'OSG', 'USG': 'USG', 'EG': 'Ellenbogengelenk', 'GHG': 'Schultergelenk (GHG)',
+ 'HG': 'Handgelenk', 'HaG': 'Handgelenk', 'MCP': 'MCP', 'MTP': 'MTP', 'PIP': 'PIP', 'DIP': 'DIP', 'IP': 'IP', 'IP(DEG)': 'Daumenendgelenk',
+ 'CMC': 'Daumensattelgelenk', 'DSG': 'Daumensattelgelenk', 'DGG': 'Daumengrundgelenk', 'Lisf/Chop': 'Lisfranc-/Chopart-Gelenk',
+ 'HWS': 'HWS', 'BWS': 'BWS', 'LWS': 'LWS', 'Obere HWS': 'oberen HWS', 'Untere HWS': 'unteren HWS', 'obere HWS': 'oberen HWS', 'untere HWS': 'unteren HWS',
+ 'Prox+dist Rad.Ul.G': 'Radioulnargelenk', 'prox. + dist. Radioulnargelenk': 'Radioulnargelenk', 'Kiefergelenk': 'Kiefergelenk', 'Kg (Umkehr)': 'Kniegelenk'}
+JRE = re.compile(r'(?<![(\w])(Lisf/Chop|Prox\+dist Rad\.Ul\.G|prox\. \+ dist\. Radioulnargelenk|[Oo]bere HWS|[Uu]ntere HWS|(?:(?:MCP|MTP|PIP|DIP|IP\(DEG\)|IP|DSG|DGG|CMC)/?)+|Hg|Kg|OSG|USG|EG|GHG|HaG|HG|HWS|BWS|LWS|Kiefergelenk)\s*(\([^)]*\))?\s*(?:eins\.|beidseitig)?\s*:')
+def jlabel(tok, paren):
+    tok = tok.strip('/')
+    if tok in JBASE: base = JBASE[tok]
+    elif '/' in tok and tok != 'Lisf/Chop': base = '/'.join(JBASE.get(p, p) for p in tok.split('/'))
+    else: base = tok
+    lab = base + (' ' + paren.replace(' ', '') if paren else '')
+    if lab in ('HWS', 'BWS', 'LWS', 'oberen HWS', 'unteren HWS'): return 'Bereich der ' + lab
+    return lab
+def joint_parts(f):
+    ms = list(JRE.finditer(f))
+    if not ms: return []
+    if f[:ms[0].start()].strip(' ;,.'): return []
+    res = {}
+    for i, m in enumerate(ms):
+        end = ms[i + 1].start() if i + 1 < len(ms) else len(f)
+        txt = f[m.end():end].strip(' ;,.')
+        lab = jlabel(m.group(1), m.group(2))
+        res[lab] = (res[lab] + '; ' if lab in res else '') + txt
+    return list(res.items())
 def js(s): return "'" + s.replace('\\', '\\\\').replace("'", "\\'") + "'"
 def mdcell(s): return s.replace('|', '/').strip() or '–'
 out = ['/* Muskeltabellen aus deiner Numbers-Datei "Vollständig alles" (Bewegungssystem).',
@@ -199,26 +239,59 @@ for tid, title, keys, intro, tag in SHEETS:
     cards = []
     for e in rows:
         n = e['name']
-        if e['u'] or e['a']: cards.append([n + ': Ursprung und Ansatz?', 'U: ' + (e['u'] or '–') + ' · A: ' + (e['a'] or '–')])
-        if e['inn'] or e['f']: cards.append([n + ': Innervation und Funktion?', 'I: ' + (e['inn'] or '–') + ' · F: ' + (e['f'] or '–')])
+        if e['u']: cards.append([n + ': Ursprung?', expand(e['u'])])
+        if e['a']: cards.append([n + ': Ansatz?', expand(e['a'])])
+        if e['inn']: cards.append([n + ': Innervation?', e['inn']])
+        if e['f']:
+            parts = joint_parts(e['f'])
+            if len(parts) > 1:
+                for j, txt in parts:
+                    cards.append([n + ': Funktion – ' + j + '?', expand(txt)])
+                cards.append([n + ': Funktion (alle Gelenke)?', expand(e['f'])])
+            else:
+                cards.append([n + ': Funktion?', expand(e['f'])])
     seen = set(); cards = [c for c in cards if not (c[0] in seen or seen.add(c[0]))]
     import random
     rnd = random.Random(tid)
     def short(inn):
         m = re.search(r'(Nn?\. [a-zäöü]+(?: (?!und\b)[a-zäöü]+)?|Rr?\. (?:dorsales?|ventrales?)[^,;(]*|Ramus (?:dorsalis|ventralis) C\d|Ansa cervicalis|Plexus cervicalis(?: und brachialis)?|Ast des N\. mandibularis|kaudale Intercostalnerven|Zweige des N\. pudendus|Ast aus Plexus sacralis|direkte Fasern aus dem Plexus sacralis|direkte Fasern aus Plexus lumbalis)', inn)
         return m.group(1).strip() if m else ''
-    pool = sorted({short(e['inn']) for e in rows if short(e['inn'])})
+    def norm(s): return re.sub(r'[^a-z0-9]', '', s.lower())
     quiz = []
-    cand = [e for e in rows if short(e['inn'])]
-    rnd.shuffle(cand)
-    for e in cand:
-        corr = short(e['inn'])
-        others = [x for x in pool if x != corr and x.split()[-1] != corr.split()[-1]]
-        if len(others) < 3: continue
+    prof = lambda e: e['name'] + ' – I: ' + (e['inn'] or '–') + ' · U: ' + (expand(e['u']) or '–') + ' · A: ' + (expand(e['a']) or '–') + ' · F: ' + (expand(e['f']) or '–')
+    def mc(e, field, qtext, getter):
+        corr = getter(e)
+        if not corr: return
+        others = []
+        for x in rows:
+            v = getter(x)
+            if not v or norm(v) == norm(corr) or x is e: continue
+            if norm(v) in [norm(o) for o in others]: continue
+            if field == 'inn' and v.split()[-1] == corr.split()[-1]: continue
+            if field != 'inn' and (norm(v) in norm(corr) or norm(corr) in norm(v)): continue
+            if field == 'f':
+                ta = set(re.findall(r'\w+', v.lower())); tb = set(re.findall(r'\w+', corr.lower()))
+                if len(ta & tb) / max(1, len(ta | tb)) > 0.45: continue
+            others.append(v)
+        if len(others) < 3: return
         opts = rnd.sample(others, 3) + [corr]
         rnd.shuffle(opts)
-        quiz.append({'q': 'Welcher Nerv innerviert ' + e['name'] + '?', 'o': opts, 'a': opts.index(corr)})
-        if len(quiz) >= 15: break
+        quiz.append({'q': qtext, 'o': opts, 'a': opts.index(corr), 'e': prof(e)})
+    for e in rows:
+        n = e['name']
+        mc(e, 'inn', 'Welcher Nerv innerviert ' + n + '?', lambda x: short(x['inn']))
+        mc(e, 'u', 'Wo entspringt ' + n + '?', lambda x: expand(x['u']) if len(x['u']) < 140 else '')
+        mc(e, 'a', 'Wo setzt ' + n + ' an?', lambda x: expand(x['a']) if len(x['a']) < 140 else '')
+        mc(e, 'f', 'Welche Funktion hat ' + n + '?', lambda x: expand(x['f']) if len(x['f']) < 160 else '')
+    # Umkehrfragen: welcher Muskel?
+    for e in rows:
+        if e['a'] and len(e['a']) < 120:
+            same = [x for x in rows if x is not e and norm(x['a']) != norm(e['a']) and x['name'].split(' – ')[0] != e['name'].split(' – ')[0]]
+            if len(same) >= 3:
+                opts = [x['name'] for x in rnd.sample(same, 3)] + [e['name']]
+                if len(set(opts)) == 4:
+                    rnd.shuffle(opts)
+                    quiz.append({'q': 'Welcher Muskel setzt hier an: ' + expand(e['a']) + '?', 'o': opts, 'a': opts.index(e['name']), 'e': prof(e)})
     out.append('PHYSIO.topic({')
     out.append("  id: '%s'," % tid)
     out.append("  subject: 'ana-bewegung', lpe: 2, section: 'Muskeltabellen (U · A · I · F)',")
@@ -229,7 +302,7 @@ for tid, title, keys, intro, tag in SHEETS:
     out.append(',\n'.join('    [%s, %s]' % (js(q), js(a)) for q, a in cards))
     out.append('  ],')
     out.append('  quiz: [')
-    out.append(',\n'.join('    { q: %s, o: [%s], a: %d }' % (js(x['q']), ', '.join(js(o) for o in x['o']), x['a']) for x in quiz))
+    out.append(',\n'.join('    { q: %s, o: [%s], a: %d, e: %s }' % (js(x['q']), ', '.join(js(o) for o in x['o']), x['a'], js(x['e'])) for x in quiz))
     out.append('  ],')
     out.append("  sources: 'Numbers-Datei „Vollständig alles“ (Muskeltabellen).'")
     out.append('});\n')
