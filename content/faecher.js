@@ -67,6 +67,24 @@ PHYSIO.subject({
   ]
 });
 
+PHYSIO.subject({
+  id: 'methodische-anwendungen',
+  title: 'Methodische Anwendung in den med. Fachgebieten',
+  icon: '🏥',
+  hours: 700,
+  exam: ['schriftlich', 'praktisch'],
+  info: 'Schriftlich als Teil der Fächergruppe 3 (zusammen mit Prävention und Rehabilitation), praktisch als Befund und Behandlung am Patienten. Gliederung nach den medizinischen Fachgebieten. Die Orientierungsfragen zum Hemiparese-Testat stehen in der Neurologie unter „Mündliche Prüfung“.',
+  lpe: [
+    { nr: 1, title: 'Chirurgie/Traumatologie' },
+    { nr: 2, title: 'Orthopädie' },
+    { nr: 3, title: 'Innere Medizin (Herz-Kreislauf, Atmung)' },
+    { nr: 4, title: 'Neurologie' },
+    { nr: 5, title: 'Gynäkologie' },
+    { nr: 6, title: 'Pädiatrie' },
+    { nr: 7, title: 'Geriatrie' }
+  ]
+});
+
 /* Weitere Prüfungsfächer – Inhalte folgen mit den nächsten Lernordnern */
 [
   ['spez-krankheitslehre', 'Spezielle Krankheitslehre', '🩺', 360, ['schriftlich', 'mündlich']],
@@ -81,7 +99,6 @@ PHYSIO.subject({
   ['bewegungserziehung', 'Bewegungserziehung', '⛹️', 120, ['praktisch']],
   ['befund', 'Befund- und Untersuchungstechniken', '📋', 100, []],
   ['kg-techniken', 'Krankengymnastische Behandlungstechniken', '🤸', 500, ['praktisch']],
-  ['methodische-anwendungen', 'Methodische Anwendung in den med. Fachgebieten', '🏥', 700, ['schriftlich', 'praktisch']],
   ['massage', 'Massagetherapie', '💆', 150, ['praktisch']],
   ['elektro', 'Elektro-, Licht-, Strahlentherapie', '⚡', 60, ['praktisch']],
   ['hydro', 'Hydro-, Balneo-, Thermo- und Inhalationstherapie', '💧', 60, ['praktisch']]
