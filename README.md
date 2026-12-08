@@ -21,6 +21,7 @@ und abgeglichen mit den eigenen Unterrichtsunterlagen.
 | Neuroanatomie (LPE 4–5) | 13 Themen – inkl. Heft „Neuroanatomie“ |
 | **Anatomie gesamt** | 67 Themen · 1635 Karten · 541 Quizfragen · 136 mündliche Fragen; in der Prüfung ein gemeinsames mündliches Fach → eigene Simulation „Anatomie gesamt“ |
 | Physiologie (Blöcke 1–6) | 17 Themen · 336 Karten · 131 Quizfragen · 40 mündliche Fragen – Energie-/Wärmehaushalt, Muskel, Bindegewebe/Wundheilung, Niere/Wasser/Säure-Basen, Blut/Immunabwehr, Hormone; Orientierungsfragen als mündliche Fragen. Vegetatives NS und Verdauung folgen |
+| Methodische Anwendung (7 Fachgebiete) | 30 Themen · 505 Karten · 182 Quizfragen · 78 mündliche/praktische Fragen – Chirurgie/Traumatologie, Orthopädie, Innere Medizin, Neurologie (inkl. Hemiparese-Testat), Gynäkologie, Pädiatrie, Geriatrie |
 | alle weiteren Prüfungsfächer | Platzhalter – folgen mit den nächsten Lernordnern |
 
 ## Nutzung
