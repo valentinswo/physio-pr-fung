@@ -42,6 +42,18 @@
       '</tbody></table></div>';
   }
 
+  /* Fließschemata interaktiv machen: Schritt für Schritt aufdecken */
+  window.initFlows = function (root) {
+    (root || document).querySelectorAll('[data-flow]').forEach(f => {
+      const steps = [...f.querySelectorAll('.flow-step')];
+      const btn = f.querySelector('[data-fstep]'), all = f.querySelector('[data-fall]');
+      let n = steps.length;
+      const show = () => { steps.forEach((s, k) => s.classList.toggle('hid', k >= n)); btn.textContent = n >= steps.length ? 'Schritt für Schritt' : `Weiter (${n}/${steps.length})`; };
+      btn.onclick = () => { n = n >= steps.length ? 1 : n + 1; show(); };
+      all.onclick = () => { n = steps.length; show(); };
+    });
+  };
+
   window.md = function (src) {
     if (!src) return '';
     const lines = src.replace(/\r/g, '').split('\n');
@@ -54,6 +66,19 @@
         const lvl = m[1].length;
         const id = m[2].toLowerCase().replace(/[^a-z0-9äöüß]+/g, '-');
         out += `<h${lvl} id="${id}">${inline(m[2])}</h${lvl}>`; i++; continue;
+      }
+      if ((m = line.match(/^:::flow\s*(.*)$/))) {   // Fließschema: Zeilen „Schritt :: Erläuterung“ bis „:::“
+        const steps = []; i++;
+        while (i < lines.length && !/^:::\s*$/.test(lines[i])) {
+          const l = lines[i].trim(); i++;
+          if (!l) continue;
+          const [t, ...rest] = l.split('::');
+          steps.push([t.trim(), rest.join('::').trim()]);
+        }
+        i++;
+        out += `<div class="flow" data-flow><div class="flow-head"><b>${inline(m[1] || 'Fließschema')}</b><span class="flow-ctl"><button type="button" class="btn small" data-fstep>Schritt für Schritt</button><button type="button" class="btn small" data-fall>Alles zeigen</button></span></div><ol class="flow-steps">` +
+          steps.map(([t, e], k) => `<li class="flow-step"><div class="flow-box"><span class="flow-n">${k + 1}</span><span class="flow-t">${inline(t)}</span></div>${e ? `<div class="flow-e">${inline(e)}</div>` : ''}</li>`).join('') + '</ol></div>';
+        continue;
       }
       if ((m = line.match(/^!\[([^\]]*)\]\(mm:([\w-]+)\/([\w-]+)\)\s*$/)) && window.mmSvg) {
         out += `<figure class="abb mm">${window.mmSvg(m[2], m[3])}<figcaption>${inline(m[1])}</figcaption></figure>`;

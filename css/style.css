@@ -216,3 +216,15 @@ img.thumb { width: 56px; height: 56px; object-fit: cover; border-radius: 8px; ve
 .mm-static .mm-m { cursor: default; }
 span.thumb { display: inline-block; width: 56px; height: 56px; vertical-align: middle; margin-right: 8px; overflow: hidden; border-radius: 8px; background: #f4efe9; }
 span.thumb svg { width: 56px; height: 56px; }
+/* Fließschema */
+.flow { border: 1px solid var(--line-2); border-radius: 16px; padding: 14px 16px; margin: 18px 0; background: var(--surface); }
+.flow-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; font-family: var(--serif); font-size: 1.15rem; }
+.flow-head b { font-weight: 400; } .flow-ctl { display: flex; gap: 6px; font-family: var(--font); }
+.flow-steps { list-style: none; padding: 0; margin: 0; }
+.flow-step { position: relative; padding-bottom: 22px; }
+.flow-step:not(:last-child)::after { content: "↓"; position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); color: var(--accent); font-size: 1.1rem; line-height: 22px; }
+.flow-step.hid { display: none; }
+.flow-box { display: flex; gap: 10px; align-items: baseline; border: 1px solid var(--line-2); border-radius: 12px; padding: 10px 12px; background: var(--surface-2); }
+.flow-n { flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--ink); color: var(--bg); font-size: .78rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; }
+.flow-t { font-weight: 600; }
+.flow-e { font-size: .93rem; color: #d8d4cc; padding: 6px 4px 0 38px; line-height: 1.5; }
