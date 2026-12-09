@@ -54,6 +54,8 @@
   function dueCount(topics) { return cardsOf(topics).filter(c => !SRS.isNew(c.id) && SRS.isDue(c.id)).length; }
   /* Kartenvorderseite in Listen: Bildkarten als kleines Vorschaubild */
   function qPreview(q) {
+    const mm = q.match(/^!\[([^\]]*)\]\(mm:([\w-]+)\/([\w-]+)\)/);
+    if (mm && window.mmSvg) return `<span class="thumb">${window.mmSvg(mm[2], mm[3])}</span> ${mdInline(mm[1])}`;
     const m = q.match(/^!\[([^\]]*)\]\((img\/[\w\/.-]+)\)\s*([\s\S]*)$/);
     return m ? `<img class="thumb" src="${m[2]}" alt="" loading="lazy"> ${mdInline(m[3] || m[1])}` : mdInline(q);
   }

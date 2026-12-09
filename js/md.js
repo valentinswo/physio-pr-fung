@@ -55,6 +55,10 @@
         const id = m[2].toLowerCase().replace(/[^a-z0-9äöüß]+/g, '-');
         out += `<h${lvl} id="${id}">${inline(m[2])}</h${lvl}>`; i++; continue;
       }
+      if ((m = line.match(/^!\[([^\]]*)\]\(mm:([\w-]+)\/([\w-]+)\)\s*$/)) && window.mmSvg) {
+        out += `<figure class="abb mm">${window.mmSvg(m[2], m[3])}<figcaption>${inline(m[1])}</figcaption></figure>`;
+        i++; continue;
+      }
       if ((m = line.match(/^!\[([^\]]*)\]\((img\/(?:[\w-]+\/)?[\w.-]+\.(?:svg|png|jpe?g|webp))\)\s*$/))) {
         out += `<figure class="abb"><a href="${m[2]}" target="_blank" rel="noopener"><img src="${m[2]}" alt="${esc(m[1])}" loading="lazy"></a><figcaption>${inline(m[1])}<small> · antippen zum Vergrößern</small></figcaption></figure>`;
         i++; continue;

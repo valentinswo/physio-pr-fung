@@ -212,3 +212,7 @@ img.thumb { width: 56px; height: 56px; object-fit: cover; border-radius: 8px; ve
 .mm-list li { break-inside: avoid; padding: 4px 0; } .mm-list a { color: var(--muted); text-decoration: none; } .mm-list a:hover { color: var(--ink); }
 .ok-t { color: var(--good); font-weight: 600; } .bad-t { color: var(--bad); font-weight: 600; }
 @media (max-width: 760px) { .mm-wrap { grid-template-columns: 1fr; } .mm-fig { position: static; } .mm-fig svg { max-height: 62vh; } }
+.mm-static { width: 100%; height: auto; max-height: 46vh; background: #f4efe9; border-radius: 12px; }
+.mm-static .mm-m { cursor: default; }
+span.thumb { display: inline-block; width: 56px; height: 56px; vertical-align: middle; margin-right: 8px; overflow: hidden; border-radius: 8px; background: #f4efe9; }
+span.thumb svg { width: 56px; height: 56px; }

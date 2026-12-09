@@ -271,7 +271,6 @@ def svg_static(v, shapes, hl):
 
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', s.lower().replace('ä', 'ae').replace('ö', 'oe').replace('ü', 'ue')).strip('-')
 
-os.makedirs(os.path.join(ROOT, 'img/mm'), exist_ok=True)
 data = {'views': [], 'info': {}, 'card': {}}
 cards, quiz, missing = [], [], set()
 rnd = random.Random(11)
@@ -285,9 +284,8 @@ for v in V:
         key = v['id'] + '|' + n
         if inf: data['info'][key] = inf
         else: missing.add(n)
-        fn = 'img/mm/%s-%s.svg' % (v['id'], slug(n))
-        open(os.path.join(ROOT, fn), 'w').write(svg_static(v, shapes, n))
-        q = '![Welcher Muskel ist markiert? (%s)](%s)' % (v['title'], fn)
+        q = '![Welcher Muskel ist markiert? (%s)](mm:%s/%s)' % (v['title'], v['id'], slug(n))
+        data.setdefault('slugs', {})[v['id'] + '/' + slug(n)] = n
         data['card'][key] = q
         cards.append([q, '**' + n + '**' + ('\n' + inf if inf else '')])
         others = [x for x in names if x != n]
