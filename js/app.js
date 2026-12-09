@@ -52,6 +52,11 @@
     return Math.round((read * 0.15 + cardPct * 0.55 + quizPct * 0.30) * 100);
   }
   function dueCount(topics) { return cardsOf(topics).filter(c => !SRS.isNew(c.id) && SRS.isDue(c.id)).length; }
+  /* Kartenvorderseite in Listen: Bildkarten als kleines Vorschaubild */
+  function qPreview(q) {
+    const m = q.match(/^!\[([^\]]*)\]\((img\/[\w\/.-]+)\)\s*([\s\S]*)$/);
+    return m ? `<img class="thumb" src="${m[2]}" alt="" loading="lazy"> ${mdInline(m[3] || m[1])}` : mdInline(q);
+  }
   function bar(pct) { return `<div class="bar"><span style="width:${pct}%"></span></div>`; }
 
   /* ---------- Router ---------- */
@@ -128,6 +133,7 @@
       <div class="quick">
         <a class="btn primary" href="#/wiederholen">${due ? due + ' Karten wiederholen' : 'Neue Karten lernen'}</a>
         <a class="btn" href="#/klausur">Klausur schreiben</a>
+        ${cur === 'anaphy' ? '<a class="btn" href="#/muskelmann">Muskelmann</a>' : ''}
       </div>`;
     if (area) try { localStorage.setItem('physio-bereich', cur); } catch (e) {}
   });
@@ -143,6 +149,7 @@
         <a class="btn primary" href="#/karten/${r.group ? 'gruppe:' + r.group : 'fach:' + r.subjects[0]}">Karteikarten</a>
         <a class="btn" href="#/quiz/${r.group ? 'gruppe:' + r.group : 'fach:' + r.subjects[0]}">Quiz</a>
         ${r.group ? `<a class="btn" href="#/muendlich/gruppe:${r.group}?n=3&min=30">Mündliche Simulation</a>` : ''}
+        ${r.group === 'anatomie' ? '<a class="btn" href="#/muskelmann">Muskelmann</a>' : ''}
       </div>
       <div class="xrows">${r.subjects.map(id => areaRow({ id, subjects: [id] })).join('')}</div>
       <p class="muted small">${ts.length} Themen · ${cardsOf(ts).length} Karten · ${quizOf(ts).length} Quizfragen</p>`;
@@ -162,7 +169,7 @@
         <a class="xrow ${qs.length ? '' : 'leer'}" href="#/quiz/fehler"><div class="xrow-head"><span class="xrow-title">Fehlerfragen</span><span class="xrow-count">${qs.length}</span></div><div class="xrow-sub">Quizfragen, die zuletzt falsch waren</div></a>
       </div>
       ${Object.keys(bySub).length ? `<h2 class="label">Nach Fach</h2><ul class="plain">${Object.entries(bySub).map(([sid, v]) => `<li><span>${h(subjectOf(sid).title)}</span><span class="muted">${v.c} Karten · ${v.q} Fragen</span></li>`).join('')}</ul>` : '<p class="empty-note">Der Fehlerstapel ist leer. Gute Arbeit!</p>'}
-      ${cards.length ? `<h2 class="label">Fehlerkarten</h2><ul class="card-list">${cards.map(c => `<li><details><summary>${mdInline(c.q)} <small class="muted">· ${h(c.topic.title)}</small></summary><div class="prose">${md(c.a)}</div><button class="btn small" data-drop="${c.id}">Aus dem Stapel nehmen</button></details></li>`).join('')}</ul>` : ''}`;
+      ${cards.length ? `<h2 class="label">Fehlerkarten</h2><ul class="card-list">${cards.map(c => `<li><details><summary>${qPreview(c.q)} <small class="muted">· ${h(c.topic.title)}</small></summary><div class="prose">${md(c.a)}</div><button class="btn small" data-drop="${c.id}">Aus dem Stapel nehmen</button></details></li>`).join('')}</ul>` : ''}`;
     view.querySelectorAll('[data-drop]').forEach(b => b.onclick = () => { SRS.dropWrong(b.dataset.drop); b.closest('li').remove(); });
   });
 
@@ -184,6 +191,7 @@
         <a class="btn primary" href="#/karten/fach:${sid}">Karteikarten</a>
         <a class="btn" href="#/quiz/fach:${sid}">Quiz</a>
         <a class="btn" href="#/muendlich/fach:${sid}">Mündlich üben</a>
+        ${sid === 'ana-bewegung' ? '<a class="btn" href="#/muskelmann">Muskelmann</a>' : ''}
         ${s.group ? `<a class="btn" href="#/muendlich/gruppe:${s.group}?n=3&min=30">Simulation ${h(GROUP_LABEL[s.group] || s.group)}</a>` : ''}
       </div>
       ${groups.map(g => {
@@ -243,7 +251,7 @@
     } else if (tab === 'karten') {
       body.innerHTML = `<div class="row"><a class="btn primary" href="#/karten/${t.id}">Lernsitzung starten</a><a class="btn" href="#/karten/${t.id}?alle=1">Alle durchgehen</a></div>
         <ul class="card-list">${t.cards.map(([q, a]) => { const id = SRS.cardId(t.id, q); const st = SRS.get(id);
-          return `<li><details><summary>${mdInline(q)} ${st ? `<small class="muted">· nächste in ${fmtDue(st.due)}</small>` : '<small class="new">neu</small>'}</summary><div class="prose">${md(a)}</div></details></li>`; }).join('')}</ul>`;
+          return `<li><details><summary>${qPreview(q)} ${st ? `<small class="muted">· nächste in ${fmtDue(st.due)}</small>` : '<small class="new">neu</small>'}</summary><div class="prose">${md(a)}</div></details></li>`; }).join('')}</ul>`;
     } else if (tab === 'quiz') {
       const qz = SRS.state.quiz[t.id];
       body.innerHTML = `<div class="card-box"><p>${t.quiz.length} Multiple-Choice-Fragen zu diesem Thema.${qz ? ` Bestes Ergebnis: <b>${Math.round(qz.best * 100)} %</b> (${qz.attempts}×).` : ''}</p>
@@ -385,7 +393,7 @@
       const note = pct >= 93.75 ? '1 (sehr gut)' : pct >= 82.5 ? '2 (gut)' : pct >= 70 ? '3 (befriedigend)' : pct >= 51.25 ? '4 (ausreichend)' : pct >= 31.25 ? '5 (mangelhaft)' : '6 (ungenügend)';
       view.innerHTML = `<h1>Ergebnis</h1>
         <div class="card-box result"><b class="big">${pct} %</b><p>${correct} von ${qs.length} richtig · Orientierungsnote ${note}</p></div>
-        ${wrong.length ? `<h2 class="section-title">Nochmal anschauen</h2><ul class="card-list">${wrong.map(q => `<li><details><summary>${mdInline(q.q)}</summary><div class="prose"><p><b>Richtig:</b> ${mdInline(q.o[q.a])}</p>${q.e ? md(q.e) : ''}<p><a href="#/thema/${q.topic.id}">→ ${h(q.topic.title)}</a></p></div></details></li>`).join('')}</ul>` : ''}
+        ${wrong.length ? `<h2 class="section-title">Nochmal anschauen</h2><ul class="card-list">${wrong.map(q => `<li><details><summary>${qPreview(q.q)}</summary><div class="prose"><p><b>Richtig:</b> ${mdInline(q.o[q.a])}</p>${q.e ? md(q.e) : ''}<p><a href="#/thema/${q.topic.id}">→ ${h(q.topic.title)}</a></p></div></details></li>`).join('')}</ul>` : ''}
         <div class="row"><a class="btn primary" href="#/quiz/${scope}">Neues Quiz</a><a class="btn" href="#/">Start</a></div>
         <p class="muted small">Die Orientierungsnote nutzt eine übliche Prozentstaffel und ist keine offizielle Bewertung.</p>`;
     }
@@ -460,6 +468,67 @@
     view.innerHTML = `<p class="eyebrow">Klausur · auf Zeit</p><h1 class="serif">Prüfung simulieren.</h1>
       <p class="muted">Schriftlich: Multiple Choice unter Zeitdruck mit Orientierungsnote. Mündlich/praktisch: Prüfungsfragen laut beantworten, dann mit der Musterantwort vergleichen. Jedes Fach muss mindestens „ausreichend“ sein.</p>
       ${areas.map(block).join('')}`;
+  });
+
+  /* ---------- Muskelmann ---------- */
+  route(/^\/muskelmann$/, (_, params) => {
+    const MM = window.MUSKELMANN; if (!MM) return (view.innerHTML = '<p class="muted">Muskelmann nicht geladen.</p>');
+    const v = MM.views.find(x => x.id === params.get('v')) || MM.views[0];
+    const mode = params.get('m') || 'erkunden';
+    const names = [...new Set(v.shapes.map(s => s[0]))];
+    const link = (vid, m) => `#/muskelmann?v=${vid}&m=${m}`;
+    const groups = [...new Set(MM.views.map(x => x.group))];
+    view.innerHTML = `<p class="eyebrow">Muskelmann · ${names.length} Muskeln in dieser Ansicht</p><h1>${h(v.title)}</h1>
+      ${groups.map(g => `<p class="label">${h(g)}</p><nav class="seg">${MM.views.filter(x => x.group === g).map(x => `<a href="${link(x.id, mode)}" class="${x.id === v.id ? 'active' : ''}">${h(x.title.replace(/^Gesamt · /, ''))}</a>`).join('')}</nav>`).join('')}
+      <div class="tabs">${[['erkunden', 'Erkunden'], ['finden', 'Finden'], ['benennen', 'Benennen']].map(([k, l]) => `<a class="${k === mode ? 'active' : ''}" href="${link(v.id, k)}">${l}</a>`).join('')}</div>
+      <div class="mm-wrap">
+        <div class="mm-fig"><svg viewBox="0 0 ${v.w} ${v.h}" role="img" aria-label="${h(v.title)}">
+          ${v.outline.map(d => `<path class="mm-skin" d="${d}"/>`).join('')}
+          ${v.shapes.map(([n, d]) => `<path class="mm-m" data-n="${h(n)}" d="${d}" fill-rule="evenodd"><title>${h(n)}</title></path>`).join('')}
+        </svg></div>
+        <aside class="mm-panel" id="mmPanel"></aside>
+      </div>`;
+    const panel = $('#mmPanel');
+    const paths = [...view.querySelectorAll('.mm-m')];
+    const mark = (n, cls) => paths.forEach(p => p.classList.toggle(cls, p.dataset.n === n));
+    const clear = () => paths.forEach(p => p.classList.remove('sel', 'ok', 'bad', 'ask'));
+    const infoHtml = n => `<h2 class="serif">${h(n)}</h2><div class="prose">${MM.info[v.id + '|' + n] ? md(MM.info[v.id + '|' + n]) : '<p class="muted">Keine Daten.</p>'}</div>`;
+    if (mode === 'erkunden') {
+      panel.innerHTML = `<p class="empty-note">Tippe auf einen Muskel.</p><ul class="mm-list">${names.slice().sort().map(n => `<li><a href="#" data-n="${h(n)}">${h(n)}</a></li>`).join('')}</ul>`;
+      const show = n => { clear(); mark(n, 'sel'); panel.innerHTML = infoHtml(n) + `<button class="btn small" id="mmBack">Alle Muskeln</button>`; $('#mmBack').onclick = () => render(); };
+      paths.forEach(p => p.onclick = () => show(p.dataset.n));
+      panel.querySelectorAll('[data-n]').forEach(a => a.onclick = e => { e.preventDefault(); show(a.dataset.n); });
+    } else if (mode === 'finden') {
+      let order = shuffle(names), i = 0, right = 0, locked = false;
+      const ask = () => {
+        clear(); locked = false;
+        if (i >= order.length) { panel.innerHTML = `<p class="big">${right}/${order.length}</p><p>richtig gefunden.</p><a class="btn primary" href="${link(v.id, 'finden')}" onclick="setTimeout(()=>dispatchEvent(new HashChangeEvent('hashchange')),0)">Nochmal</a>`; return; }
+        panel.innerHTML = `<p class="label">Tippe auf</p><h2 class="serif">${h(order[i])}</h2><p class="muted small">${i + 1} von ${order.length} · ${right} richtig</p>`;
+      };
+      paths.forEach(p => p.onclick = () => {
+        if (locked || i >= order.length) return; locked = true;
+        const ok = p.dataset.n === order[i]; if (ok) right++;
+        mark(order[i], 'ok'); if (!ok) mark(p.dataset.n, 'bad');
+        panel.innerHTML = `<p class="${ok ? 'ok-t' : 'bad-t'}">${ok ? '✓ Richtig' : '✗ Das war ' + h(p.dataset.n)}</p>` + infoHtml(order[i]) + `<button class="btn primary wide" id="mmNext">Weiter</button>`;
+        $('#mmNext').onclick = () => { i++; ask(); };
+      });
+      ask();
+    } else {
+      const ids = n => SRS.cardId('ana-mm-bildkarten', MM.card[v.id + '|' + n] || n);
+      const due = names.filter(n => SRS.isDue(ids(n)));
+      let order = shuffle(due.length ? due : names), i = 0;
+      const ask = () => {
+        clear();
+        if (i >= order.length) { panel.innerHTML = `<p class="empty-note">Alle Muskeln dieser Ansicht durch.</p><a class="btn" href="${link(v.id, 'erkunden')}">Erkunden</a>`; return; }
+        const n = order[i]; mark(n, 'ask');
+        panel.innerHTML = `<p class="label">Welcher Muskel ist markiert?</p><p class="muted small">Nenne Name, Innervation, Ursprung, Ansatz und Funktion – dann aufdecken. (${i + 1}/${order.length})</p><button class="btn primary wide" id="mmRev">Lösung zeigen</button>`;
+        $('#mmRev').onclick = () => {
+          panel.innerHTML = infoHtml(n) + `<div class="grades"><button data-g="0" class="g0">Nochmal</button><button data-g="1" class="g1">Schwer</button><button data-g="2" class="g2">Gut</button><button data-g="3" class="g3">Leicht</button></div>`;
+          panel.querySelectorAll('.grades button').forEach(b => b.onclick = () => { SRS.grade(ids(n), +b.dataset.g); if (+b.dataset.g === 0) order.push(n); i++; ask(); });
+        };
+      };
+      ask();
+    }
   });
 
   /* ---------- Suche ---------- */

@@ -67,7 +67,8 @@ def svg(title, rows):
     o.append(f'<text x="20" y="{H - 12}" font-size="11.5" fill="#5f6b67">Eigene Übersicht nach deiner Muskeltabelle und Schünke/Prometheus – Hauptmuskeln zuerst, (Klammer) = Hilfsmuskel/abhängig von der Gelenkstellung.</text>')
     o.append('</svg>')
     return '\n'.join(o)
-base = os.path.join(os.path.dirname(__file__), '..', 'img')
-for k, (t, rows) in G.items():
+if __name__ == '__main__':
+  base = os.path.join(os.path.dirname(__file__), '..', 'img')
+  for k, (t, rows) in G.items():
     open(os.path.join(base, 'fg-' + k + '.svg'), 'w').write(svg(t, rows))
-print(len(G))
+  print(len(G))

@@ -193,3 +193,22 @@ details > summary { list-style-position: outside; }
   h1 { font-size: 1.7rem; }
   .flash .q, .quiz .q { font-size: 1.3rem; }
 }
+img.thumb { width: 56px; height: 56px; object-fit: cover; border-radius: 8px; vertical-align: middle; margin-right: 8px; background: #fff; }
+.flash figure.abb, .quiz figure.abb { margin: 4px 0 10px; }
+.flash figure.abb img, .quiz figure.abb img { max-height: 46vh; width: auto; max-width: 100%; border-radius: 12px; background: #fff; }
+.flash figure.abb figcaption, .quiz figure.abb figcaption { font-family: var(--font); font-size: .95rem; color: var(--muted); }
+.flash figure.abb small, .quiz figure.abb small { display: none; }
+/* Muskelmann */
+.mm-wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+.mm-fig { background: #f4efe9; border-radius: 18px; padding: 10px; position: sticky; top: 70px; }
+.mm-fig svg { width: 100%; height: auto; max-height: 78vh; display: block; touch-action: manipulation; }
+.mm-skin { fill: #ead6c4; stroke: #9c7f6a; stroke-width: 1.5; }
+.mm-m { fill: #c25b4f; fill-opacity: .55; stroke: #7a2c24; stroke-width: .8; cursor: pointer; transition: fill .15s, fill-opacity .15s; }
+.mm-m:hover { fill-opacity: .8; }
+.mm-m.sel, .mm-m.ask { fill: #3fbf62; fill-opacity: 1; stroke: #1f7a3a; stroke-width: 1.6; }
+.mm-m.ok { fill: #3fbf62; fill-opacity: 1; } .mm-m.bad { fill: #e2574c; fill-opacity: 1; }
+.mm-panel h2 { font-size: 1.6rem; margin: 4px 0 8px; }
+.mm-list { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 18px; font-size: .92rem; }
+.mm-list li { break-inside: avoid; padding: 4px 0; } .mm-list a { color: var(--muted); text-decoration: none; } .mm-list a:hover { color: var(--ink); }
+.ok-t { color: var(--good); font-weight: 600; } .bad-t { color: var(--bad); font-weight: 600; }
+@media (max-width: 760px) { .mm-wrap { grid-template-columns: 1fr; } .mm-fig { position: static; } .mm-fig svg { max-height: 62vh; } }
