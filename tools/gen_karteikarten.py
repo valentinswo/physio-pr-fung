@@ -8,6 +8,7 @@ import json, re, sys, random
 
 cards = json.load(open(sys.argv[1]))
 labels = json.load(open(sys.argv[2]))
+bild = json.load(open(sys.argv[4])) if len(sys.argv) > 4 else {}
 E, T = 'Karteikarten-Einsteigsthemen/', 'Karteikarten-Themen/'
 
 TOPICS = [
@@ -107,13 +108,15 @@ for tid, subj, lpe, title, decks, intro in TOPICS:
         else:
             merged[k] = (f, b, dk); order.append(k)
     cl = [merged[k] for k in order]
-    # Bildkarten-Beschriftungen als Sammelkarten (je Deck)
+    # Bildkarten: Bild vorne, Beschriftung hinten (aus deinen Goodnotes-Karten)
     extra = []
     for dk in decks:
-        labs2 = [oneline(clean(l)) for l in labels.get(dk, []) if clean(l)]
-        labs2 = list(dict.fromkeys(labs2))
-        if len(labs2) >= 3:
-            extra.append(('Bildkarten „' + deckname(dk) + '“: Welche Strukturen musst du zeigen können?', '\n'.join('- ' + l for l in labs2), dk))
+        for x in bild.get(dk, []):
+            lab = clean(x['label'])
+            if not lab: continue
+            frage = 'Welche Struktur ist markiert?' if '/Knochen/' in dk or '/Gelenke/' in dk or 'Lage' in dk else 'Welcher Muskel ist markiert?'
+            hint = clean(x.get('hint', ''))
+            extra.append(('![' + frage + '](' + x['img'] + ')' + ('\n\n' + hint if hint else ''), lab, dk))
     fronts = set()
     final = []
     for f, b, dk in cl + extra:
@@ -124,12 +127,12 @@ for tid, subj, lpe, title, decks, intro in TOPICS:
     # Quiz: Multiple Choice aus den eigenen Karten
     quiz = []
     for q, b, dk in final:
-        if b.startswith('- ') and q.startswith('Bildkarten'): continue
+        if q.startswith('!['): continue
         if is_muscle_back(b): continue
         corr = oneline(b)
         if len(corr) > 170 or len(corr) < 2: continue
-        pool = [oneline(x[1]) for x in final if x[2] == dk and x[1] != b and not is_muscle_back(x[1])]
-        if len(pool) < 3: pool = [oneline(x[1]) for x in final if x[1] != b and not is_muscle_back(x[1])]
+        pool = [oneline(x[1]) for x in final if x[2] == dk and x[1] != b and not is_muscle_back(x[1]) and not x[0].startswith('![')]
+        if len(pool) < 3: pool = [oneline(x[1]) for x in final if x[1] != b and not is_muscle_back(x[1]) and not x[0].startswith('![')]
         frontsl = {x[0].lower().strip(' ?') for x in final}
         def ok(v):
             if v.lower() == corr.lower() or v.lower().strip(' ?') in frontsl and q.lower().strip(' ?') in {oneline(y[1]).lower() for y in final if y[0].lower().strip(' ?') == v.lower().strip(' ?')}: return False
@@ -144,6 +147,16 @@ for tid, subj, lpe, title, decks, intro in TOPICS:
         qq = oneline(q)
         if not qq.endswith('?'): qq = '„' + qq + '“ – was gehört dazu?'
         quiz.append({'q': qq, 'o': opts, 'a': opts.index(corr)})
+    # Bild-MC: welcher Muskel / welche Struktur?
+    imgc = [(q, b, dk) for q, b, dk in final if q.startswith('![')]
+    for q, b, dk in imgc:
+        corr = b.split('\n')[0].strip(' -')
+        if len(corr) > 70: continue
+        pool = list(dict.fromkeys(x[1].split('\n')[0].strip(' -') for x in imgc if x[2] == dk and x[1].split('\n')[0].strip(' -').lower() != corr.lower()))
+        pool = [p for p in pool if len(p) <= 70]
+        if len(pool) < 3: continue
+        opts = rnd.sample(pool, 3) + [corr]; rnd.shuffle(opts)
+        quiz.append({'q': q, 'o': opts, 'a': opts.index(corr), 'e': oneline(b)})
     # Muskel-Karten (I · U · A · F auf der Rückseite) als MC: welcher Muskel?
     mus = [(q, b) for q, b, dk in final if is_muscle_back(b)]
     for q, b in mus:

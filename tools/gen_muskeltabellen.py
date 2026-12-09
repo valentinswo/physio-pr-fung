@@ -217,7 +217,7 @@ def joint_parts(f):
         lab = jlabel(m.group(1), m.group(2))
         res[lab] = (res[lab] + '; ' if lab in res else '') + txt
     return list(res.items())
-def js(s): return "'" + s.replace('\\', '\\\\').replace("'", "\\'") + "'"
+def js(s): return "'" + s.replace('\\', '\\\\').replace("'", "\\'").replace('\n', '\\n') + "'"
 def mdcell(s): return s.replace('|', '/').strip() or '–'
 out = ['/* Muskeltabellen aus deiner Numbers-Datei "Vollständig alles" (Bewegungssystem).',
        ' * Automatisch erzeugt mit tools/gen_muskeltabellen.py; fehlende Funktionen ergänzt, offensichtliche Fehler korrigiert. */', '']
@@ -237,19 +237,37 @@ for tid, title, keys, intro, tag in SHEETS:
         nm = '**' + e['name'] + '**' + (' · *' + e['note'] + '*' if e['note'] else '')
         body.append('| ' + ' | '.join([mdcell(nm), mdcell(e['inn']), mdcell(e['u']), mdcell(e['a']), mdcell(e['f'])]) + ' |')
     cards = []
-    for e in rows:
-        n = e['name']
-        if e['u']: cards.append([n + ': Ursprung?', expand(e['u'])])
-        if e['a']: cards.append([n + ': Ansatz?', expand(e['a'])])
-        if e['inn']: cards.append([n + ': Innervation?', e['inn']])
+    def back(e):
+        L = []
+        if e['inn']: L.append('- **Innervation:** ' + e['inn'])
+        if e['u']: L.append('- **Ursprung:** ' + expand(e['u']))
+        if e['a']: L.append('- **Ansatz:** ' + expand(e['a']))
         if e['f']:
             parts = joint_parts(e['f'])
             if len(parts) > 1:
-                for j, txt in parts:
-                    cards.append([n + ': Funktion – ' + j + '?', expand(txt)])
-                cards.append([n + ': Funktion (alle Gelenke)?', expand(e['f'])])
+                L += ['- **Funktion ' + j + ':** ' + expand(t) for j, t in parts]
             else:
-                cards.append([n + ': Funktion?', expand(e['f'])])
+                L.append('- **Funktion:** ' + expand(e['f']))
+        if e.get('note'): L.append('- *' + e['note'] + '*')
+        return '\n'.join(L)
+    # Muskelgruppen (Abschnitte der Tabelle) und Muskeln mit Anteilen
+    groups = {}
+    for e in rows:
+        if e['section']: groups.setdefault(e['section'], []).append(e['name'])
+    for g, names in groups.items():
+        cards.append([g, '\n'.join('- ' + n for n in names)])
+    kids = {}
+    for e in rows:
+        if e.get('parent'): kids.setdefault(fix(e['parent']), []).append(e['name'].split(' – ', 1)[-1])
+    rown = {e['name'] for e in rows}
+    for pn, ks in kids.items():
+        if pn not in rown: cards.append([pn, '- **Anteile:** ' + ', '.join(ks) + '\n- Details: siehe die einzelnen Anteile'])
+    for e in rows:
+        n = e['name']
+        b_ = back(e)
+        if n in kids:
+            b_ = (b_ + '\n' if b_ else '') + '- **Anteile:** ' + ', '.join(kids[n])
+        if b_: cards.append([n, b_])
     seen = set(); cards = [c for c in cards if not (c[0] in seen or seen.add(c[0]))]
     import random
     rnd = random.Random(tid)

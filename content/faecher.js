@@ -103,3 +103,35 @@ PHYSIO.subject({
   ['elektro', 'Elektro-, Licht-, Strahlentherapie', '⚡', 60, ['praktisch']],
   ['hydro', 'Hydro-, Balneo-, Thermo- und Inhalationstherapie', '💧', 60, ['praktisch']]
 ].forEach(([id, title, icon, hours, exam]) => PHYSIO.subject({ id, title, icon, hours, exam, lpe: [] }));
+
+/* Prüfungsbereiche für die Startseite (Reiter) – Ordnung nach PhysTh-APrV §§ 12–14.
+ * rows: eine Zeile pro Fach; mehrere subjects in einer Zeile = Sammelseite (#/bereich/<row-id>). */
+PHYSIO.areas = [
+  { id: 'fg1', tab: 'FG 1', title: 'Fächergruppe 1',
+    exams: [{ art: 'schriftlich', text: 'Aufsichtsarbeit · 45 min', ref: '§ 12' }],
+    rows: [{ id: 'bgs', subjects: ['bgs'] }, { id: 'psych-paed-soz', subjects: ['psych-paed-soz'] }] },
+  { id: 'fg2', tab: 'FG 2', title: 'Fächergruppe 2',
+    exams: [{ art: 'schriftlich', text: 'Aufsichtsarbeit · 90 min', ref: '§ 12' }],
+    rows: [{ id: 'physik-biomechanik', subjects: ['physik-biomechanik'] }, { id: 'trainingslehre', subjects: ['trainingslehre'] }, { id: 'bewegungslehre', subjects: ['bewegungslehre'] }] },
+  { id: 'fg3', tab: 'FG 3', title: 'Fächergruppe 3',
+    exams: [{ art: 'schriftlich', text: 'Aufsichtsarbeit · 180 min', ref: '§ 12' }, { art: 'praktisch', text: 'Methodische Anwendung am Patienten', ref: '§ 14' }],
+    rows: [{ id: 'praevention-reha', subjects: ['praevention-reha'] }, { id: 'methodische-anwendungen', subjects: ['methodische-anwendungen'] }] },
+  { id: 'fg4', tab: 'FG 4', title: 'Fächergruppe 4',
+    exams: [{ art: 'schriftlich', text: 'Aufsichtsarbeit · 90 min', ref: '§ 12' }, { art: 'mündlich', text: 'Prüfungsgespräch · bis 30 min', ref: '§ 13' }],
+    rows: [{ id: 'spez-krankheitslehre', subjects: ['spez-krankheitslehre'] }] },
+  { id: 'praktisch', tab: 'Praktisch', title: 'Praktische Prüfung',
+    exams: [{ art: 'praktisch', text: 'Am Probanden bzw. Patienten', ref: '§ 14' }],
+    rows: [
+      { id: 'kg-techniken', subjects: ['kg-techniken'] },
+      { id: 'hydro', subjects: ['hydro'], title: 'Hydrotherapie', sub: 'Hydro-, Balneo-, Thermo- und Inhalationstherapie' },
+      { id: 'training-bewegung', subjects: ['bewegungserziehung'], title: 'Trainings- und Bewegungslehre', sub: 'Bewegungserziehung, Gruppenbehandlung' },
+      { id: 'elektro', subjects: ['elektro'], title: 'Elektrotherapie', sub: 'Elektro-, Licht- und Strahlentherapie' },
+      { id: 'massage', subjects: ['massage'] }
+    ] },
+  { id: 'anaphy', tab: 'Anatomie · Physiologie', title: 'Anatomie und Physiologie',
+    exams: [{ art: 'mündlich', text: 'Anatomie bis 30 min · Physiologie bis 15 min', ref: '§ 13' }],
+    rows: [
+      { id: 'anatomie', subjects: ['ana-allgemein', 'ana-bewegung', 'ana-innere', 'ana-neuro'], title: 'Anatomie', sub: 'Allgemeine Anatomie · Bewegungssystem · Innere Organe · Neuroanatomie · mündlich bis 30 min', group: 'anatomie' },
+      { id: 'physiologie', subjects: ['physiologie'], sub: 'mündlich bis 15 min' }
+    ] }
+];

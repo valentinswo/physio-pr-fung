@@ -10,6 +10,7 @@
   state.wrong = state.wrong || {};   // questionId -> count
   state.settings = state.settings || { newPerDay: 30 };
   state.log = state.log || {};       // YYYY-MM-DD -> reviews
+  state.wrongCards = state.wrongCards || {}; // cardId -> Zeitpunkt des letzten „Nochmal“ (Fehlerstapel)
 
   function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
   function hash(s) { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return (h >>> 0).toString(36); }
@@ -35,6 +36,7 @@
         c.due = Date.now() + c.iv * DAY;
       }
       state.cards[id] = c;
+      if (g === 0) state.wrongCards[id] = Date.now(); else if (g >= 2) delete state.wrongCards[id];
       const d = today(); state.log[d] = (state.log[d] || 0) + 1;
       save();
       return c;
@@ -53,6 +55,7 @@
       else if (state.wrong[qid]) { state.wrong[qid]--; if (!state.wrong[qid]) delete state.wrong[qid]; }
       save();
     },
+    dropWrong(id) { delete state.wrongCards[id]; delete state.wrong[id]; save(); },
     reviewedToday() { return state.log[today()] || 0; },
     streak() {
       let n = 0; const d = new Date();
@@ -64,9 +67,9 @@
       const s = JSON.parse(txt);
       if (!s || typeof s !== 'object' || !s.cards) throw new Error('Ungültige Datei');
       Object.keys(state).forEach(k => delete state[k]);
-      Object.assign(state, s); save();
+      Object.assign(state, s); state.wrongCards = state.wrongCards || {}; save();
     },
-    reset() { Object.keys(state).forEach(k => delete state[k]); Object.assign(state, { cards: {}, quiz: {}, read: {}, wrong: {}, settings: { newPerDay: 30 }, log: {} }); save(); }
+    reset() { Object.keys(state).forEach(k => delete state[k]); Object.assign(state, { cards: {}, quiz: {}, read: {}, wrong: {}, wrongCards: {}, settings: { newPerDay: 30 }, log: {} }); save(); }
   };
   window.SRS = SRS;
 })();

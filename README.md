@@ -43,6 +43,8 @@ content/anatomie/muskeltabellen.js  erzeugt aus der Numbers-Datei (tools/parse_n
 content/anatomie/karteikarten.js    erzeugt aus den Goodnotes-Karteikarten (tools/gen_karteikarten.py)
 content/anatomie/zusammenhaenge-*.js  funktionelle Zusammenhänge mit Grafiken
 content/anatomie/vertiefung-*.js    zusätzliche Fragen/Karten zu bestehenden Themen (PHYSIO.extend)
+js/muskelmann-data.js  Muskelmann-Ansichten (tools/gen_muskelmann.py → auch content/anatomie/muskelmann-karten.js; Bilder werden aus js/mm-svg.js gezeichnet)
+img/kk/               Bilder deiner Goodnotes-Bildkarten (tools/gen_bildkarten.py) – Repo privat halten!
 img/                  eigene SVG-Schemata (Plexus, Antagonisten-Tafeln; tools/gen_funktionsgruppen_svg.py); im Lerntext: ![Bildunterschrift](img/datei.svg)
 ```
 

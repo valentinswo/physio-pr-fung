@@ -29,6 +29,7 @@
   function scopeTopics(scope) {
     if (!scope || scope === 'alle') return P.topics;
     if (scope.startsWith('fach:')) { const [, sid, lpe] = scope.split(':'); return P.topics_(sid, lpe ? +lpe : null); }
+    if (scope.startsWith('klausur:')) { const a = (P.areas || []).find(x => x.id === scope.slice(8)); return a ? a.rows.flatMap(r => r.subjects).filter(id => (subjectOf(id).exam || []).includes('schriftlich')).flatMap(id => P.topics_(id)) : []; }
     if (scope.startsWith('gruppe:')) { const g = scope.slice(7); return P.topics.filter(t => (subjectOf(t.subject) || {}).group === g); }
     const t = topicOf(scope); return t ? [t] : [];
   }
@@ -38,6 +39,7 @@
       const [, sid, lpe] = scope.split(':'); const s = subjectOf(sid);
       return s.title + (lpe ? ' · LPE ' + lpe : '');
     }
+    if (scope.startsWith('klausur:')) { const a = (P.areas || []).find(x => x.id === scope.slice(8)); return 'Klausur ' + (a ? a.title : ''); }
     if (scope.startsWith('gruppe:')) return GROUP_LABEL[scope.slice(7)] || scope.slice(7);
     const t = topicOf(scope); return t ? t.title : '';
   }
@@ -50,6 +52,13 @@
     return Math.round((read * 0.15 + cardPct * 0.55 + quizPct * 0.30) * 100);
   }
   function dueCount(topics) { return cardsOf(topics).filter(c => !SRS.isNew(c.id) && SRS.isDue(c.id)).length; }
+  /* Kartenvorderseite in Listen: Bildkarten als kleines Vorschaubild */
+  function qPreview(q) {
+    const mm = q.match(/^!\[([^\]]*)\]\(mm:([\w-]+)\/([\w-]+)\)/);
+    if (mm && window.mmSvg) return `<span class="thumb">${window.mmSvg(mm[2], mm[3])}</span> ${mdInline(mm[1])}`;
+    const m = q.match(/^!\[([^\]]*)\]\((img\/[\w\/.-]+)\)\s*([\s\S]*)$/);
+    return m ? `<img class="thumb" src="${m[2]}" alt="" loading="lazy"> ${mdInline(m[3] || m[1])}` : mdInline(q);
+  }
   function bar(pct) { return `<div class="bar"><span style="width:${pct}%"></span></div>`; }
 
   /* ---------- Router ---------- */
@@ -70,14 +79,15 @@
         window.scrollTo(0, 0);
         document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('active', a.dataset.tab === tabFor(path)));
         $('#backBtn').hidden = path === '/';
+        document.body.dataset.page = path === '/' ? 'home' : path.split('/')[1];
         return;
       }
     }
     location.hash = '#/';
   }
   function tabFor(p) {
-    if (p.startsWith('/wiederholen') || p.startsWith('/karten')) return 'review';
-    if (p.startsWith('/pruefung') || p.startsWith('/quiz') || p.startsWith('/muendlich')) return 'exam';
+    if (p.startsWith('/fehler') || p.startsWith('/karten/fehler') || p.startsWith('/quiz/fehler')) return 'fehler';
+    if (p.startsWith('/klausur') || p.startsWith('/pruefung') || p.startsWith('/quiz') || p.startsWith('/muendlich')) return 'klausur';
     if (p.startsWith('/einstellungen')) return 'settings';
     return 'home';
   }
@@ -86,40 +96,83 @@
   $('#searchBtn').addEventListener('click', () => location.hash = '#/suche');
 
   /* ---------- Start ---------- */
-  route(/^\/$/, () => {
+  const ART = { 'schriftlich': 'Schriftlich', 'mündlich': 'Mündlich', 'praktisch': 'Praktisch' };
+  const rowTopics = r => r.subjects.flatMap(id => P.topics_(id));
+  const rowTitle = r => r.title || (subjectOf(r.subjects[0]) || {}).title || r.id;
+  const rowHref = r => r.subjects.length > 1 ? `#/bereich/${r.id}` : `#/fach/${r.subjects[0]}`;
+  function rowExams(r) { const e = new Set(); r.subjects.forEach(id => ((subjectOf(id) || {}).exam || []).forEach(x => e.add(x))); return [...e]; }
+  function wrongCount() { return Object.keys(SRS.state.wrongCards).length + Object.keys(SRS.state.wrong).length; }
+  function areaRow(r) {
+    const ts = rowTopics(r); const nq = quizOf(ts).length + cardsOf(ts).length;
+    const pct = ts.length ? Math.round(ts.reduce((a, t) => a + topicProgress(t), 0) / ts.length) : 0;
+    const d = ts.length ? dueCount(ts) : 0;
+    const sub = r.sub || (r.subjects.length === 1 && subjectOf(r.subjects[0]).lpe.length > 1 ? subjectOf(r.subjects[0]).lpe.map(l => l.title).join(' · ') : '');
+    return `<a class="xrow ${ts.length ? '' : 'leer'}" href="${rowHref(r)}">
+      <div class="xrow-head"><span class="xrow-title">${h(rowTitle(r))}</span><span class="xrow-count">${ts.length ? nq + ' Fragen' : 'Aufzeichnungen folgen'}</span></div>
+      ${sub ? `<div class="xrow-sub">${h(sub)}</div>` : ''}
+      <div class="xrow-meta">${rowExams(r).map(e => `<i class="tag tag-${e}">${ART[e]}</i>`).join('')}${d ? `<span class="due">${d} fällig</span>` : ''}</div>
+      ${ts.length ? bar(pct) : ''}</a>`;
+  }
+  route(/^\/$/, (_, params) => {
     const due = dueCount(P.topics);
-    const total = cardsOf(P.topics).length;
-    const learned = cardsOf(P.topics).filter(c => !SRS.isNew(c.id)).length;
-    const streak = SRS.streak();
+    const wrongN = wrongCount();
+    const areas = P.areas || [];
+    let cur = params.get('bereich') || localStorage.getItem('physio-bereich') || 'anaphy';
+    if (!areas.some(a => a.id === cur)) cur = areas[0] && areas[0].id;
+    const area = areas.find(a => a.id === cur);
     view.innerHTML = `
-      <section class="hero">
-        <h1>Hallo! 👋</h1>
-        <p>Dein Lernstand für die staatliche Prüfung Physiotherapie in Sachsen.</p>
-        <div class="stats">
-          <div><b>${due}</b><span>fällig</span></div>
-          <div><b>${learned}/${total}</b><span>Karten gelernt</span></div>
-          <div><b>${streak}</b><span>Tage Serie</span></div>
-        </div>
-        <div class="row">
-          <a class="btn primary" href="#/wiederholen">${due ? due + ' Karten wiederholen' : 'Neue Karten lernen'}</a>
-          <a class="btn" href="#/pruefung">Prüfung üben</a>
-        </div>
+      <section class="masthead">
+        <p class="eyebrow">Abschlussprüfung Physiotherapie · Sachsen</p>
+        <h1 class="display">Vom Ursprung<br><em>zum Ansatz.</em></h1>
+        <p class="status"><a href="#/wiederholen">${due ? due + ' Karten heute fällig' : 'Heute nichts fällig'}</a> · <a href="#/fehler">${wrongN ? 'Fehlerstapel: ' + wrongN : 'Fehlerstapel leer'}</a>${SRS.streak() ? ' · ' + SRS.streak() + ' Tage Serie' : ''}</p>
       </section>
-      <h2 class="section-title">Fächer</h2>
-      <div class="grid">
-        ${P.subjects.map(s => {
-          const ts = P.topics_(s.id);
-          const pct = ts.length ? Math.round(ts.reduce((a, t) => a + topicProgress(t), 0) / ts.length) : 0;
-          return `<a class="tile ${ts.length ? '' : 'empty'}" href="#/fach/${s.id}">
-            <div class="tile-icon">${s.icon}</div>
-            <div class="tile-body">
-              <strong>${h(s.title)}</strong>
-              <small>${ts.length ? ts.length + ' Themen' : 'Inhalte folgen'} ${s.exam.map(e => `<i class="pill pill-${e}">${EXAM_LABEL[e]}</i>`).join('')}</small>
-              ${ts.length ? bar(pct) : ''}
-            </div></a>`;
-        }).join('')}
+      <nav class="seg" role="tablist">${areas.map(a => `<a role="tab" href="#/?bereich=${a.id}" class="${a.id === cur ? 'active' : ''}" aria-selected="${a.id === cur}">${h(a.tab)}</a>`).join('')}</nav>
+      ${area ? `<section class="area">
+        <header class="area-head"><h2 class="serif">${h(area.title)}</h2>
+          <ul class="exam-forms">${area.exams.map(e => `<li><i class="tag tag-${e.art}">${ART[e.art]}</i> ${h(e.text)} <span class="muted">${h(e.ref)}</span></li>`).join('')}</ul></header>
+        <div class="xrows">${area.rows.map(areaRow).join('')}</div>
+      </section>` : ''}
+      <div class="quick">
+        <a class="btn primary" href="#/wiederholen">${due ? due + ' Karten wiederholen' : 'Neue Karten lernen'}</a>
+        <a class="btn" href="#/klausur">Klausur schreiben</a>
+        ${cur === 'anaphy' ? '<a class="btn" href="#/muskelmann">Muskelmann</a>' : ''}
+      </div>`;
+    if (area) try { localStorage.setItem('physio-bereich', cur); } catch (e) {}
+  });
+
+  /* ---------- Sammelseite (z. B. Anatomie mit 4 Fächern) ---------- */
+  route(/^\/bereich\/([\w-]+)$/, ([rid]) => {
+    const r = (P.areas || []).flatMap(a => a.rows).find(x => x.id === rid);
+    if (!r) return (location.hash = '#/');
+    const ts = rowTopics(r);
+    view.innerHTML = `<p class="eyebrow">Prüfungsfach</p><h1 class="serif">${h(rowTitle(r))}</h1>
+      ${r.sub ? `<p class="muted">${h(r.sub)}</p>` : ''}
+      <div class="row wrap">
+        <a class="btn primary" href="#/karten/${r.group ? 'gruppe:' + r.group : 'fach:' + r.subjects[0]}">Karteikarten</a>
+        <a class="btn" href="#/quiz/${r.group ? 'gruppe:' + r.group : 'fach:' + r.subjects[0]}">Quiz</a>
+        ${r.group ? `<a class="btn" href="#/muendlich/gruppe:${r.group}?n=3&min=30">Mündliche Simulation</a>` : ''}
+        ${r.group === 'anatomie' ? '<a class="btn" href="#/muskelmann">Muskelmann</a>' : ''}
       </div>
-      <p class="legend"><i class="pill pill-schriftlich">S</i> schriftlich · <i class="pill pill-mündlich">M</i> mündlich · <i class="pill pill-praktisch">P</i> praktisch (PhysTh-APrV)</p>`;
+      <div class="xrows">${r.subjects.map(id => areaRow({ id, subjects: [id] })).join('')}</div>
+      <p class="muted small">${ts.length} Themen · ${cardsOf(ts).length} Karten · ${quizOf(ts).length} Quizfragen</p>`;
+  });
+
+  /* ---------- Fehlerstapel ---------- */
+  route(/^\/fehler$/, () => {
+    const cards = cardsOf(P.topics).filter(c => SRS.state.wrongCards[c.id]);
+    const qs = quizOf(P.topics).concat(oralOf(P.topics)).filter(q => SRS.state.wrong[q.id]);
+    const bySub = {};
+    cards.forEach(c => (bySub[c.topic.subject] = bySub[c.topic.subject] || { c: 0, q: 0 }).c++);
+    qs.forEach(q => (bySub[q.topic.subject] = bySub[q.topic.subject] || { c: 0, q: 0 }).q++);
+    view.innerHTML = `<p class="eyebrow">Fehlerstapel</p><h1 class="serif">Was noch hakt.</h1>
+      <p class="muted">Karten, die du mit „Nochmal“ bewertet hast, und falsch beantwortete Quiz- bzw. Prüfungsfragen. Sie verschwinden, sobald du sie richtig beantwortest bzw. mit „Gut“ oder „Leicht“ bewertest.</p>
+      <div class="xrows">
+        <a class="xrow ${cards.length ? '' : 'leer'}" href="#/karten/fehler"><div class="xrow-head"><span class="xrow-title">Fehlerkarten</span><span class="xrow-count">${cards.length}</span></div><div class="xrow-sub">Karteikarten mit „Nochmal“</div></a>
+        <a class="xrow ${qs.length ? '' : 'leer'}" href="#/quiz/fehler"><div class="xrow-head"><span class="xrow-title">Fehlerfragen</span><span class="xrow-count">${qs.length}</span></div><div class="xrow-sub">Quizfragen, die zuletzt falsch waren</div></a>
+      </div>
+      ${Object.keys(bySub).length ? `<h2 class="label">Nach Fach</h2><ul class="plain">${Object.entries(bySub).map(([sid, v]) => `<li><span>${h(subjectOf(sid).title)}</span><span class="muted">${v.c} Karten · ${v.q} Fragen</span></li>`).join('')}</ul>` : '<p class="empty-note">Der Fehlerstapel ist leer. Gute Arbeit!</p>'}
+      ${cards.length ? `<h2 class="label">Fehlerkarten</h2><ul class="card-list">${cards.map(c => `<li><details><summary>${qPreview(c.q)} <small class="muted">· ${h(c.topic.title)}</small></summary><div class="prose">${md(c.a)}</div><button class="btn small" data-drop="${c.id}">Aus dem Stapel nehmen</button></details></li>`).join('')}</ul>` : ''}`;
+    view.querySelectorAll('[data-drop]').forEach(b => b.onclick = () => { SRS.dropWrong(b.dataset.drop); b.closest('li').remove(); });
   });
 
   /* ---------- Fach ---------- */
@@ -128,17 +181,19 @@
     if (!s) return (location.hash = '#/');
     const ts = P.topics_(sid);
     if (!ts.length) {
-      view.innerHTML = `<h1>${s.icon} ${h(s.title)}</h1><div class="card-box"><p>Für dieses Fach sind noch keine Inhalte eingepflegt. Sobald du den passenden Lernordner schickst, kommt er per Pull Request hier rein.</p><p class="muted">Lehrplan Sachsen: ${s.hours} Unterrichtsstunden · Prüfung: ${s.exam.join(', ') || '— (nicht gesondert geprüft)'}</p></div>`;
+      view.innerHTML = `<p class="eyebrow">${s.exam.map(e => ART[e]).join(' · ') || 'Unterrichtsfach'}</p><h1>${h(s.title)}</h1><p class="empty-note">Aufzeichnungen folgen.</p><div class="card-box"><p>Sobald du die Unterlagen zu diesem Fach schickst, kommen sie hier als Lerntexte, Karteikarten, Quiz und Prüfungsfragen rein.</p><p class="muted">Lehrplan Sachsen: ${s.hours} Unterrichtsstunden · Prüfung: ${s.exam.join(', ') || '— (nicht gesondert geprüft)'}</p></div>`;
       return;
     }
     const groups = s.lpe.length ? s.lpe : [{ nr: null, title: 'Themen' }];
     view.innerHTML = `
-      <h1>${s.icon} ${h(s.title)}</h1>
+      <p class="eyebrow">${s.exam.map(e => ART[e]).join(' · ')}</p>
+      <h1>${h(s.title)}</h1>
       ${s.info ? `<p class="muted">${h(s.info)}</p>` : ''}
       <div class="row wrap">
         <a class="btn primary" href="#/karten/fach:${sid}">Karteikarten</a>
         <a class="btn" href="#/quiz/fach:${sid}">Quiz</a>
         <a class="btn" href="#/muendlich/fach:${sid}">Mündlich üben</a>
+        ${sid === 'ana-bewegung' ? '<a class="btn" href="#/muskelmann">Muskelmann</a>' : ''}
         ${s.group ? `<a class="btn" href="#/muendlich/gruppe:${s.group}?n=3&min=30">Simulation ${h(GROUP_LABEL[s.group] || s.group)}</a>` : ''}
       </div>
       ${groups.map(g => {
@@ -198,7 +253,7 @@
     } else if (tab === 'karten') {
       body.innerHTML = `<div class="row"><a class="btn primary" href="#/karten/${t.id}">Lernsitzung starten</a><a class="btn" href="#/karten/${t.id}?alle=1">Alle durchgehen</a></div>
         <ul class="card-list">${t.cards.map(([q, a]) => { const id = SRS.cardId(t.id, q); const st = SRS.get(id);
-          return `<li><details><summary>${mdInline(q)} ${st ? `<small class="muted">· nächste in ${fmtDue(st.due)}</small>` : '<small class="new">neu</small>'}</summary><div class="prose">${md(a)}</div></details></li>`; }).join('')}</ul>`;
+          return `<li><details><summary>${qPreview(q)} ${st ? `<small class="muted">· nächste in ${fmtDue(st.due)}</small>` : '<small class="new">neu</small>'}</summary><div class="prose">${md(a)}</div></details></li>`; }).join('')}</ul>`;
     } else if (tab === 'quiz') {
       const qz = SRS.state.quiz[t.id];
       body.innerHTML = `<div class="card-box"><p>${t.quiz.length} Multiple-Choice-Fragen zu diesem Thema.${qz ? ` Bestes Ergebnis: <b>${Math.round(qz.best * 100)} %</b> (${qz.attempts}×).` : ''}</p>
@@ -217,23 +272,25 @@
   }
 
   /* ---------- Karteikarten-Sitzung ---------- */
-  route(/^\/karten\/(.+)$/, ([scope], params) => runCards(scopeTopics(scope), scopeLabel(scope), params.get('alle') === '1'));
+  route(/^\/karten\/(.+)$/, ([scope], params) => scope === 'fehler'
+    ? runCards(P.topics, 'Fehlerkarten', true, c => SRS.state.wrongCards[c.id])
+    : runCards(scopeTopics(scope), scopeLabel(scope), params.get('alle') === '1'));
   route(/^\/wiederholen$/, () => {
     const all = cardsOf(P.topics);
     const due = all.filter(c => !SRS.isNew(c.id) && SRS.isDue(c.id)).length;
     const wrongN = Object.keys(SRS.state.wrong).length;
-    view.innerHTML = `<h1>Wiederholen</h1>
+    view.innerHTML = `<p class="eyebrow">Spaced Repetition</p><h1>Wiederholen</h1>
       <div class="card-box"><p><b>${due}</b> Karten sind fällig, <b>${all.filter(c => SRS.isNew(c.id)).length}</b> noch neu. Heute schon ${SRS.reviewedToday()} Wiederholungen.</p>
       <a class="btn primary" href="#/karten/alle">Lernsitzung starten</a></div>
       <div class="card-box"><p><b>${wrongN}</b> Quizfragen hast du zuletzt falsch beantwortet.</p>
       <a class="btn ${wrongN ? '' : 'disabled'}" href="#/quiz/fehler">Fehlerfragen üben</a></div>
       <h2 class="section-title">Nach Fach</h2>
       <ul class="topic-list">${P.subjects.filter(s => P.topics_(s.id).length).map(s => {
-        const ts = P.topics_(s.id); return `<li><a href="#/karten/fach:${s.id}"><span class="t-title">${s.icon} ${h(s.title)}</span><span class="t-meta">${dueCount(ts)} fällig · ${cardsOf(ts).length} Karten</span></a></li>`; }).join('')}</ul>`;
+        const ts = P.topics_(s.id); return `<li><a href="#/karten/fach:${s.id}"><span class="t-title">${h(s.title)}</span><span class="t-meta">${dueCount(ts)} fällig · ${cardsOf(ts).length} Karten</span></a></li>`; }).join('')}</ul>`;
   });
 
-  function runCards(topics, label, all) {
-    const cards = cardsOf(topics);
+  function runCards(topics, label, all, filter) {
+    const cards = filter ? cardsOf(topics).filter(filter) : cardsOf(topics);
     const due = cards.filter(c => !SRS.isNew(c.id) && SRS.isDue(c.id));
     const fresh = cards.filter(c => SRS.isNew(c.id));
     let queue = all ? shuffle(cards) : shuffle(due).concat(fresh.slice(0, SRS.state.settings.newPerDay || 30));
@@ -287,6 +344,7 @@
     let pool, label;
     if (scope === 'fehler') {
       const all = quizOf(P.topics); pool = all.filter(q => SRS.state.wrong[q.id]); label = 'Fehlerfragen';
+      if (!pool.length) { view.innerHTML = '<h1 class="serif">Fehlerfragen</h1><p class="empty-note">Keine falsch beantworteten Fragen – der Stapel ist leer.</p>'; return; }
     } else { pool = quizOf(scopeTopics(scope)); label = scopeLabel(scope); }
     const n = +(params.get('n') || (pool.length > 20 ? 20 : pool.length));
     runQuiz(shuffle(pool).slice(0, n), label, scope, +(params.get('min') || 0));
@@ -337,7 +395,7 @@
       const note = pct >= 93.75 ? '1 (sehr gut)' : pct >= 82.5 ? '2 (gut)' : pct >= 70 ? '3 (befriedigend)' : pct >= 51.25 ? '4 (ausreichend)' : pct >= 31.25 ? '5 (mangelhaft)' : '6 (ungenügend)';
       view.innerHTML = `<h1>Ergebnis</h1>
         <div class="card-box result"><b class="big">${pct} %</b><p>${correct} von ${qs.length} richtig · Orientierungsnote ${note}</p></div>
-        ${wrong.length ? `<h2 class="section-title">Nochmal anschauen</h2><ul class="card-list">${wrong.map(q => `<li><details><summary>${mdInline(q.q)}</summary><div class="prose"><p><b>Richtig:</b> ${mdInline(q.o[q.a])}</p>${q.e ? md(q.e) : ''}<p><a href="#/thema/${q.topic.id}">→ ${h(q.topic.title)}</a></p></div></details></li>`).join('')}</ul>` : ''}
+        ${wrong.length ? `<h2 class="section-title">Nochmal anschauen</h2><ul class="card-list">${wrong.map(q => `<li><details><summary>${qPreview(q.q)}</summary><div class="prose"><p><b>Richtig:</b> ${mdInline(q.o[q.a])}</p>${q.e ? md(q.e) : ''}<p><a href="#/thema/${q.topic.id}">→ ${h(q.topic.title)}</a></p></div></details></li>`).join('')}</ul>` : ''}
         <div class="row"><a class="btn primary" href="#/quiz/${scope}">Neues Quiz</a><a class="btn" href="#/">Start</a></div>
         <p class="muted small">Die Orientierungsnote nutzt eine übliche Prozentstaffel und ist keine offizielle Bewertung.</p>`;
     }
@@ -360,7 +418,7 @@
       if (i >= picked.length) {
         if (timer) clearInterval(timer);
         view.innerHTML = `<h1>Mündliche Simulation beendet</h1><div class="card-box result"><b class="big">${ok}/${picked.length}</b><p>Fragen nach eigener Einschätzung sicher beantwortet.</p></div>
-          <div class="row"><a class="btn primary" href="#/muendlich/${scope}?n=${n}${minutes ? '&min=' + minutes : ''}">Neue Runde</a><a class="btn" href="#/pruefung">Zurück</a></div>`;
+          <div class="row"><a class="btn primary" href="#/muendlich/${scope}?n=${n}${minutes ? '&min=' + minutes : ''}">Neue Runde</a><a class="btn" href="#/klausur">Zurück</a></div>`;
         return;
       }
       const o = picked[i];
@@ -379,45 +437,100 @@
     show();
   });
 
-  /* ---------- Prüfung (Übersicht) ---------- */
-  route(/^\/pruefung$/, () => {
-    const subs = P.subjects.filter(s => P.topics_(s.id).length);
-    view.innerHTML = `<h1>Prüfung üben</h1>
-      <div class="card-box exam-info">
-        <h3>So läuft die staatliche Prüfung (PhysTh-APrV)</h3>
-        <ul>
-          <li><b>Schriftlich</b> (4 Aufsichtsarbeiten): BGS + Psychologie/Pädagogik/Soziologie · Physik/Biomechanik, Trainings- und Bewegungslehre · Prävention/Reha + Methodische Anwendung · Spezielle Krankheitslehre</li>
-          <li><b>Mündlich</b>: Anatomie (≤ 30 min), Physiologie (≤ 15 min), Spezielle Krankheitslehre (≤ 30 min) – je zwei Fachprüfer</li>
-          <li><b>Praktisch</b>: KG-Techniken & Bewegungserziehung · Massage, Elektro, Hydro · Methodische Anwendung am Patienten</li>
-        </ul>
-        <p class="muted small">Jedes Fach muss mindestens „ausreichend“ sein.</p>
-      </div>
-      ${(() => {
-        const ts = scopeTopics('gruppe:anatomie'); if (!ts.length) return '';
-        const nq = quizOf(ts).length, no = oralOf(ts).length;
-        return `<section class="card-box">
-          <h3>🦴🧠 Anatomie gesamt – mündliche Prüfung</h3>
-          <p class="muted small">In der staatlichen Prüfung ist Anatomie <b>ein</b> mündliches Fach: Fragen können aus allen vier Anatomiefächern kommen.</p>
-          <div class="row wrap">
-            <a class="btn primary" href="#/muendlich/gruppe:anatomie?n=3&min=30">Mündliche Simulation (3 Fragen · 30 min)</a>
-            <a class="btn" href="#/quiz/gruppe:anatomie?n=${Math.min(40, nq)}&min=45">Quiz ${Math.min(40, nq)} Fragen · 45 min</a>
-          </div>
-          <p class="muted small">${no} mündliche Prüfungsfragen · ${nq} MC-Fragen</p>
-        </section>`;
-      })()}
-      ${subs.map(s => {
-        const ts = P.topics_(s.id); const nq = quizOf(ts).length; const no = oralOf(ts).length;
-        return `<section class="card-box">
-          <h3>${s.icon} ${h(s.title)}</h3>
-          <div class="row wrap">
-            <a class="btn primary" href="#/muendlich/fach:${s.id}?n=3&min=30">Mündliche Simulation (3 Fragen · 30 min)</a>
-            <a class="btn" href="#/quiz/fach:${s.id}?n=${Math.min(40, nq)}&min=45">Quiz ${Math.min(40, nq)} Fragen · 45 min</a>
-            <a class="btn" href="#/quiz/fach:${s.id}?n=${nq}">Alle ${nq} Fragen</a>
-          </div>
-          <p class="muted small">${no} mündliche Prüfungsfragen · ${nq} MC-Fragen</p>
-          <details><summary>Nach LPE üben</summary><div class="row wrap">${s.lpe.map(l => `<a class="btn small" href="#/muendlich/fach:${s.id}:${l.nr}?n=2">Mündlich LPE ${l.nr}</a><a class="btn small" href="#/quiz/fach:${s.id}:${l.nr}">Quiz LPE ${l.nr}</a>`).join('')}</div></details>
-        </section>`;
-      }).join('')}`;
+  /* ---------- Klausur ---------- */
+  route(/^\/pruefung$/, () => { location.replace('#/klausur'); });
+  route(/^\/klausur$/, () => {
+    const areas = P.areas || [];
+    const block = a => {
+      const subs = a.rows.flatMap(r => r.subjects);
+      const items = a.exams.map(e => {
+        let pool, href, desc;
+        if (e.art === 'schriftlich') {
+          const ts = subs.filter(id => (subjectOf(id).exam || []).includes('schriftlich')).flatMap(id => P.topics_(id));
+          const min = +(e.text.match(/(\d+)\s*min/) || [0, 45])[1];
+          const n = Math.min(quizOf(ts).length, Math.round(min * 0.6));
+          pool = n; href = `#/quiz/${ts.length ? 'klausur:' + a.id : ''}?n=${n}&min=${min}`; desc = `${n} MC-Fragen · ${min} min`;
+        } else {
+          const rows = a.rows.filter(r => r.subjects.some(id => (subjectOf(id).exam || []).includes(e.art)));
+          return rows.map(r => {
+            const ts = rowTopics(r); const no = oralOf(ts).length;
+            const min = r.group ? 30 : r.subjects[0] === 'physiologie' ? 15 : 30;
+            const n = r.subjects[0] === 'physiologie' ? 2 : 3;
+            const scope = r.group ? 'gruppe:' + r.group : 'fach:' + r.subjects[0];
+            return line(`${ART[e.art]} · ${rowTitle(r)}`, no ? `${n} Fragen · ${min} min · aus ${no} Prüfungsfragen` : 'Aufzeichnungen folgen', no ? `#/muendlich/${scope}?n=${n}&min=${min}` : '');
+          }).join('');
+        }
+        return line(`${ART[e.art]} · ${e.text.split(' · ')[0]}`, pool ? desc : 'Aufzeichnungen folgen', pool ? href : '');
+      }).join('');
+      return `<section class="kblock"><h2 class="serif">${h(a.title)}</h2>${items}</section>`;
+    };
+    const line = (t, d, href) => href
+      ? `<a class="xrow" href="${href}"><div class="xrow-head"><span class="xrow-title small">${h(t)}</span><span class="xrow-count">Start ›</span></div><div class="xrow-sub">${h(d)}</div></a>`
+      : `<div class="xrow leer"><div class="xrow-head"><span class="xrow-title small">${h(t)}</span><span class="xrow-count">${h(d)}</span></div></div>`;
+    view.innerHTML = `<p class="eyebrow">Klausur · auf Zeit</p><h1 class="serif">Prüfung simulieren.</h1>
+      <p class="muted">Schriftlich: Multiple Choice unter Zeitdruck mit Orientierungsnote. Mündlich/praktisch: Prüfungsfragen laut beantworten, dann mit der Musterantwort vergleichen. Jedes Fach muss mindestens „ausreichend“ sein.</p>
+      ${areas.map(block).join('')}`;
+  });
+
+  /* ---------- Muskelmann ---------- */
+  route(/^\/muskelmann$/, (_, params) => {
+    const MM = window.MUSKELMANN; if (!MM) return (view.innerHTML = '<p class="muted">Muskelmann nicht geladen.</p>');
+    const v = MM.views.find(x => x.id === params.get('v')) || MM.views[0];
+    const mode = params.get('m') || 'erkunden';
+    const names = [...new Set(v.shapes.map(s => s[0]))];
+    const link = (vid, m) => `#/muskelmann?v=${vid}&m=${m}`;
+    const groups = [...new Set(MM.views.map(x => x.group))];
+    view.innerHTML = `<p class="eyebrow">Muskelmann · ${names.length} Muskeln in dieser Ansicht</p><h1>${h(v.title)}</h1>
+      ${groups.map(g => `<p class="label">${h(g)}</p><nav class="seg">${MM.views.filter(x => x.group === g).map(x => `<a href="${link(x.id, mode)}" class="${x.id === v.id ? 'active' : ''}">${h(x.title.replace(/^Gesamt · /, ''))}</a>`).join('')}</nav>`).join('')}
+      <div class="tabs">${[['erkunden', 'Erkunden'], ['finden', 'Finden'], ['benennen', 'Benennen']].map(([k, l]) => `<a class="${k === mode ? 'active' : ''}" href="${link(v.id, k)}">${l}</a>`).join('')}</div>
+      <div class="mm-wrap">
+        <div class="mm-fig"><svg viewBox="0 0 ${v.w} ${v.h}" role="img" aria-label="${h(v.title)}">
+          ${v.outline.map(d => `<path class="mm-skin" d="${d}"/>`).join('')}
+          ${v.shapes.map(([n, d]) => `<path class="mm-m" data-n="${h(n)}" d="${d}" fill-rule="evenodd"><title>${h(n)}</title></path>`).join('')}
+        </svg></div>
+        <aside class="mm-panel" id="mmPanel"></aside>
+      </div>`;
+    const panel = $('#mmPanel');
+    const paths = [...view.querySelectorAll('.mm-m')];
+    const mark = (n, cls) => paths.forEach(p => p.classList.toggle(cls, p.dataset.n === n));
+    const clear = () => paths.forEach(p => p.classList.remove('sel', 'ok', 'bad', 'ask'));
+    const infoHtml = n => `<h2 class="serif">${h(n)}</h2><div class="prose">${MM.info[v.id + '|' + n] ? md(MM.info[v.id + '|' + n]) : '<p class="muted">Keine Daten.</p>'}</div>`;
+    if (mode === 'erkunden') {
+      panel.innerHTML = `<p class="empty-note">Tippe auf einen Muskel.</p><ul class="mm-list">${names.slice().sort().map(n => `<li><a href="#" data-n="${h(n)}">${h(n)}</a></li>`).join('')}</ul>`;
+      const show = n => { clear(); mark(n, 'sel'); panel.innerHTML = infoHtml(n) + `<button class="btn small" id="mmBack">Alle Muskeln</button>`; $('#mmBack').onclick = () => render(); };
+      paths.forEach(p => p.onclick = () => show(p.dataset.n));
+      panel.querySelectorAll('[data-n]').forEach(a => a.onclick = e => { e.preventDefault(); show(a.dataset.n); });
+    } else if (mode === 'finden') {
+      let order = shuffle(names), i = 0, right = 0, locked = false;
+      const ask = () => {
+        clear(); locked = false;
+        if (i >= order.length) { panel.innerHTML = `<p class="big">${right}/${order.length}</p><p>richtig gefunden.</p><a class="btn primary" href="${link(v.id, 'finden')}" onclick="setTimeout(()=>dispatchEvent(new HashChangeEvent('hashchange')),0)">Nochmal</a>`; return; }
+        panel.innerHTML = `<p class="label">Tippe auf</p><h2 class="serif">${h(order[i])}</h2><p class="muted small">${i + 1} von ${order.length} · ${right} richtig</p>`;
+      };
+      paths.forEach(p => p.onclick = () => {
+        if (locked || i >= order.length) return; locked = true;
+        const ok = p.dataset.n === order[i]; if (ok) right++;
+        mark(order[i], 'ok'); if (!ok) mark(p.dataset.n, 'bad');
+        panel.innerHTML = `<p class="${ok ? 'ok-t' : 'bad-t'}">${ok ? '✓ Richtig' : '✗ Das war ' + h(p.dataset.n)}</p>` + infoHtml(order[i]) + `<button class="btn primary wide" id="mmNext">Weiter</button>`;
+        $('#mmNext').onclick = () => { i++; ask(); };
+      });
+      ask();
+    } else {
+      const ids = n => SRS.cardId('ana-mm-bildkarten', MM.card[v.id + '|' + n] || n);
+      const due = names.filter(n => SRS.isDue(ids(n)));
+      let order = shuffle(due.length ? due : names), i = 0;
+      const ask = () => {
+        clear();
+        if (i >= order.length) { panel.innerHTML = `<p class="empty-note">Alle Muskeln dieser Ansicht durch.</p><a class="btn" href="${link(v.id, 'erkunden')}">Erkunden</a>`; return; }
+        const n = order[i]; mark(n, 'ask');
+        panel.innerHTML = `<p class="label">Welcher Muskel ist markiert?</p><p class="muted small">Nenne Name, Innervation, Ursprung, Ansatz und Funktion – dann aufdecken. (${i + 1}/${order.length})</p><button class="btn primary wide" id="mmRev">Lösung zeigen</button>`;
+        $('#mmRev').onclick = () => {
+          panel.innerHTML = infoHtml(n) + `<div class="grades"><button data-g="0" class="g0">Nochmal</button><button data-g="1" class="g1">Schwer</button><button data-g="2" class="g2">Gut</button><button data-g="3" class="g3">Leicht</button></div>`;
+          panel.querySelectorAll('.grades button').forEach(b => b.onclick = () => { SRS.grade(ids(n), +b.dataset.g); if (+b.dataset.g === 0) order.push(n); i++; ask(); });
+        };
+      };
+      ask();
+    }
   });
 
   /* ---------- Suche ---------- */
