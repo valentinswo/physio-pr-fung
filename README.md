@@ -44,6 +44,8 @@ content/anatomie/karteikarten.js    erzeugt aus den Goodnotes-Karteikarten (tool
 content/anatomie/zusammenhaenge-*.js  funktionelle Zusammenhänge mit Grafiken
 content/anatomie/vertiefung-*.js    zusätzliche Fragen/Karten zu bestehenden Themen (PHYSIO.extend)
 js/muskelmann-data.js  Muskelmann-Ansichten (tools/gen_muskelmann.py → auch content/anatomie/muskelmann-karten.js; Bilder werden aus js/mm-svg.js gezeichnet)
+js/themenkarten.js    baut Themen-Karten (vorne Thema, hinten Stichpunkte) aus den Lerntexten; alte Q&A-Karten als Detailkarten (Einstellung)
+content/physiologie/fliessschemata.js  Fließschemata (:::flow … :::) mit Abbildungen aus img/phy/
 img/kk/               Bilder deiner Goodnotes-Bildkarten (tools/gen_bildkarten.py) – Repo privat halten!
 img/                  eigene SVG-Schemata (Plexus, Antagonisten-Tafeln; tools/gen_funktionsgruppen_svg.py); im Lerntext: ![Bildunterschrift](img/datei.svg)
 ```

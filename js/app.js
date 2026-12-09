@@ -248,6 +248,7 @@
           <a class="btn" href="#/quiz/${t.id}">Quiz starten</a>
         </div>
         <div class="pager">${prev ? `<a href="#/thema/${prev.id}">‹ ${h(prev.title)}</a>` : '<span></span>'}${next ? `<a href="#/thema/${next.id}">${h(next.title)} ›</a>` : ''}</div>`;
+      window.initFlows && initFlows(body);
       $('#readBtn').onclick = e => { SRS.markRead(t.id); e.target.textContent = '✓ Gelesen'; e.target.classList.remove('primary'); };
       body.querySelectorAll('[data-jump]').forEach(a => a.onclick = ev => { ev.preventDefault(); const el = document.getElementById(a.dataset.jump); if (el) el.scrollIntoView({ behavior: 'smooth' }); });
     } else if (tab === 'karten') {
@@ -561,6 +562,9 @@
     view.innerHTML = `<h1>Mehr</h1>
       <section class="card-box"><h3>Neue Karten pro Sitzung</h3>
         <input type="number" id="npd" min="5" max="200" value="${SRS.state.settings.newPerDay || 30}"></section>
+      <section class="card-box"><h3>Karteikarten-Format</h3>
+        <label class="row"><input type="checkbox" id="detail" ${SRS.state.settings.detailCards ? 'checked' : ''}> Zusätzlich die Detailfragen lernen</label>
+        <p class="muted small">Standard: vorne nur das Thema, hinten die Stichpunkte. Mit Häkchen kommen die bisherigen Frage-Antwort-Karten dazu. Deine eigenen Goodnotes-Karten und die Muskelkarten bleiben immer gleich.</p></section>
       <section class="card-box"><h3>Fortschritt sichern</h3>
         <p class="muted small">Dein Fortschritt liegt nur in diesem Browser. Exportiere ihn, um ihn auf ein anderes Gerät zu übertragen.</p>
         <div class="row wrap"><button class="btn" id="exp">Exportieren</button><button class="btn" id="cpy">Kopieren</button><label class="btn">Importieren<input type="file" id="imp" accept="application/json" hidden></label><button class="btn danger" id="rst">Zurücksetzen</button></div><p class="muted small" id="msg" role="status"></p></section>
@@ -568,6 +572,7 @@
         <p>Inhalte nach dem <b>Lehrplan für die Berufsfachschule Physiotherapeut/Physiotherapeutin, Freistaat Sachsen (2005/2020)</b> und der <b>PhysTh-APrV</b>, abgeglichen mit deinen Unterrichtsunterlagen.</p>
         <p class="muted small">${P.topics.length} Themen · ${cardsOf(P.topics).length} Karteikarten · ${quizOf(P.topics).length} Quizfragen · ${oralOf(P.topics).length} mündliche Fragen</p>
         <p class="muted small">Lernhilfe ohne Gewähr – im Zweifel gelten Unterricht und Lehrbuch.</p></section>`;
+    $('#detail').onchange = e => { SRS.state.settings.detailCards = e.target.checked; SRS.save(); location.reload(); };
     $('#npd').onchange = e => { SRS.state.settings.newPerDay = Math.max(5, +e.target.value || 30); SRS.save(); };
     $('#exp').onclick = () => {
       const a = document.createElement('a');
