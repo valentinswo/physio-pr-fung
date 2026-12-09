@@ -99,11 +99,11 @@ PHYSIO.extend('ana-zytologie', {
     ['Test Ana 2: Funktion der Zentriolen?', 'Bildung des Spindelapparats bei der Zellteilung']
   ],
   quiz: [
-    { q: 'Welcher Zellkontakt ermöglicht die elektrische Erregungsweiterleitung zwischen Herzmuskelzellen?', o: ['Tight junction', 'Gap junction', 'Desmosom', 'Hemidesmosom'], a: 1 },
-    { q: 'Welche Struktur ist unbeweglich und dient als Mechanorezeptor?', o: ['Kinozilien', 'Mikrovilli', 'Stereozilien', 'Geißeln'], a: 2 },
-    { q: 'Was bedeutet „degenerierter“ genetischer Code?', o: ['Er ist fehlerhaft', 'Mehrere Tripletts codieren dieselbe Aminosäure', 'Er gilt nur beim Menschen', 'Er überlappt'], a: 1 },
-    { q: 'Wo werden Lysosomen gebildet?', o: ['raues ER', 'Golgi-Apparat', 'Nucleolus', 'Mitochondrium'], a: 1 },
-    { q: 'Welche Phase nimmt den größten Teil des Zellzyklus ein?', o: ['Prophase', 'Metaphase', 'Interphase', 'Telophase'], a: 2 },
+    { q: 'Welcher Zellkontakt ermöglicht die elektrische Erregungsweiterleitung zwischen Herzmuskelzellen?', o: ['Gap junction', 'Tight junction', 'Desmosom', 'Hemidesmosom'], a: 0 },
+    { q: 'Welche Struktur ist unbeweglich und dient als Mechanorezeptor?', o: ['Kinozilien', 'Stereozilien', 'Mikrovilli', 'Geißeln'], a: 1 },
+    { q: 'Was bedeutet „degenerierter“ genetischer Code?', o: ['Er ist fehlerhaft', 'Er gilt nur beim Menschen', 'Mehrere Tripletts codieren dieselbe Aminosäure', 'Er überlappt'], a: 2 },
+    { q: 'Wo werden Lysosomen gebildet?', o: ['raues ER', 'Nucleolus', 'Mitochondrium', 'Golgi-Apparat'], a: 3 },
+    { q: 'Welche Phase nimmt den größten Teil des Zellzyklus ein?', o: ['Interphase', 'Prophase', 'Metaphase', 'Telophase'], a: 0 },
     { q: 'Was entsteht am Ende der Meiose?', o: ['2 diploide Zellen', '4 haploide Keimzellen', '2 haploide Körperzellen', '4 diploide Zellen'], a: 1 }
   ],
   oral: [
@@ -173,13 +173,13 @@ PHYSIO.topic({
     ['Wo entsteht in der Atmungskette Wasser?', 'an Komplex IV (Cytochrom-c-Oxidase): ½ O₂ + 2 H⁺ + 2 e⁻ → H₂O']
   ],
   quiz: [
-    { q: 'Wo findet die Transkription statt?', o: ['Ribosom', 'Zellkern', 'Golgi-Apparat', 'Mitochondrium'], a: 1 },
-    { q: 'Welche Base ersetzt in der RNA das Thymin?', o: ['Adenin', 'Uracil', 'Cytosin', 'Guanin'], a: 1 },
-    { q: 'Was wird beim Spleißen entfernt?', o: ['Exons', 'Introns', 'Codons', 'Anticodons'], a: 1 },
-    { q: 'Wie viel ATP liefert die Atmungskette laut Unterricht pro Glukose?', o: ['2', '4', '34', '38'], a: 2 },
-    { q: 'Welcher Schritt läuft im Zytoplasma ab?', o: ['Citratzyklus', 'Glykolyse', 'Atmungskette', 'oxidative Decarboxylierung'], a: 1 },
-    { q: 'Welches Molekül tritt in den Citratzyklus ein?', o: ['Glukose', 'Pyruvat', 'Acetyl-CoA', 'Laktat'], a: 2 },
-    { q: 'Was treibt die ATP-Synthase an?', o: ['Glukosegradient', 'Protonengradient', 'Natriumgradient', 'Calcium'], a: 1 }
+    { q: 'Wo findet die Transkription statt?', o: ['Ribosom', 'Golgi-Apparat', 'Zellkern', 'Mitochondrium'], a: 2 },
+    { q: 'Welche Base ersetzt in der RNA das Thymin?', o: ['Adenin', 'Cytosin', 'Guanin', 'Uracil'], a: 3 },
+    { q: 'Was wird beim Spleißen entfernt?', o: ['Introns', 'Exons', 'Codons', 'Anticodons'], a: 0 },
+    { q: 'Wie viel ATP liefert die Atmungskette laut Unterricht pro Glukose?', o: ['2', '34', '4', '38'], a: 1 },
+    { q: 'Welcher Schritt läuft im Zytoplasma ab?', o: ['Citratzyklus', 'Atmungskette', 'Glykolyse', 'oxidative Decarboxylierung'], a: 2 },
+    { q: 'Welches Molekül tritt in den Citratzyklus ein?', o: ['Glukose', 'Pyruvat', 'Laktat', 'Acetyl-CoA'], a: 3 },
+    { q: 'Was treibt die ATP-Synthase an?', o: ['Protonengradient', 'Glukosegradient', 'Natriumgradient', 'Calcium'], a: 0 }
   ],
   oral: [
     { q: 'Erläutern Sie den Ablauf der Proteinbiosynthese!', a: 'Transkription im Kern (Initiation Promotor/TATA-Box, Elongation am codogenen Strang, Termination) → Processing (Introns raus, Capping, Poly-A) → Translation am Ribosom (Initiation AUG/Methionin, Elongation A-/P-/E-Stelle, Peptidbindung, Termination Stoppcodon) → Faltung · Bezug: raues ER, Golgi, Exozytose.' },
@@ -274,12 +274,12 @@ PHYSIO.extend('ana-histo-epithel-binde', {
     ['Remodellierung – Definition und Aufgabe?', 'lebenslanger Knochenumbau durch Osteoklasten (aus Monozyten) und Osteoblasten → Anpassung an Wachstum, Belastung, Reparatur']
   ],
   quiz: [
-    { q: 'Welches Kollagen findet man in der Basalmembran?', o: ['Typ I', 'Typ II', 'Typ III', 'Typ IV'], a: 3 },
-    { q: 'Welche Aussage zum Perichondrium stimmt?', o: ['Es überzieht den Gelenkknorpel', 'Es fehlt am Gelenkknorpel', 'Es ist ein Teil des Periosts', 'Es kommt nur im Faserknorpel vor'], a: 1 },
-    { q: 'Was ist ein Beispiel für eine endokrine Drüse?', o: ['Talgdrüse', 'Schweißdrüse', 'Schilddrüse', 'Speicheldrüse'], a: 2 },
-    { q: 'Was gehört NICHT zu den Funktionen des Epithels laut Unterricht?', o: ['mechanischer Schutz', 'Stoffaufnahme/-abgabe', 'Reizaufnahme', 'Kontraktion'], a: 3 },
+    { q: 'Welches Kollagen findet man in der Basalmembran?', o: ['Typ I', 'Typ IV', 'Typ II', 'Typ III'], a: 1 },
+    { q: 'Welche Aussage zum Perichondrium stimmt?', o: ['Es überzieht den Gelenkknorpel', 'Es ist ein Teil des Periosts', 'Es fehlt am Gelenkknorpel', 'Es kommt nur im Faserknorpel vor'], a: 2 },
+    { q: 'Was ist ein Beispiel für eine endokrine Drüse?', o: ['Talgdrüse', 'Schweißdrüse', 'Speicheldrüse', 'Schilddrüse'], a: 3 },
+    { q: 'Was gehört NICHT zu den Funktionen des Epithels laut Unterricht?', o: ['Kontraktion', 'mechanischer Schutz', 'Stoffaufnahme/-abgabe', 'Reizaufnahme'], a: 0 },
     { q: 'Wo kommt straffes geflechtartiges Bindegewebe vor?', o: ['Sehne', 'Sklera', 'Unterhaut', 'Lymphknoten'], a: 1 },
-    { q: 'Welches Fettgewebe dient vor allem der Wärmeproduktion?', o: ['weißes', 'braunes', 'Baufett', 'Speicherfett'], a: 1 }
+    { q: 'Welches Fettgewebe dient vor allem der Wärmeproduktion?', o: ['weißes', 'Baufett', 'braunes', 'Speicherfett'], a: 2 }
   ],
   oral: [
     { q: 'Leistungskontrolle: Beschreiben Sie den allgemeinen Aufbau der Binde- und Stützgewebe!', a: 'Herkunft Mesoderm/Mesenchym · Zellen: fixe (ortsständig, große Abstände, bilden die Matrix: Fibrozyten, Chondrozyten, Osteozyten, Adipozyten) und mobile (Abwehr: Makrophagen, Mastzellen, Leukozyten) · Interzellularsubstanz: Grundsubstanz (GAGs für Wasserbindung/Fluidität, Glykoproteine) + Fasern (kollagen: zugfest; elastisch: dehnbar; retikulär: Gerüst) · Funktionen: Stütze, Abwehr, Ernährung.' },
@@ -338,10 +338,10 @@ PHYSIO.extend('ana-histo-muskel-nerv', {
     ['Drei Funktionen der Neuroglia?', 'Isolierung der Axone (saltatorische Leitung), Ernährung/Stoffaustausch (Blut-Hirn-Schranke), Liquorbildung, Immunabwehr']
   ],
   quiz: [
-    { q: 'Zu welchem Typ glatter Muskulatur gehört der M. ciliaris?', o: ['Single-Unit', 'Multi-Unit', 'quergestreift', 'Herzmuskel'], a: 1 },
-    { q: 'Welche Zellen ermöglichen die Regeneration des Skelettmuskels?', o: ['Fibrozyten', 'Satellitenzellen', 'Schwann-Zellen', 'Kardiomyozyten'], a: 1 },
-    { q: 'Welches Protein ist für die Muskelelastizität entscheidend?', o: ['Aktin', 'Myosin', 'Titin', 'Troponin'], a: 2 },
-    { q: 'Welche Fasern bilden laut Unterricht die „tonische Muskulatur“?', o: ['fast-twitch', 'slow-twitch', 'Herzmuskelfasern', 'glatte Muskelfasern'], a: 1 }
+    { q: 'Zu welchem Typ glatter Muskulatur gehört der M. ciliaris?', o: ['Single-Unit', 'quergestreift', 'Herzmuskel', 'Multi-Unit'], a: 3 },
+    { q: 'Welche Zellen ermöglichen die Regeneration des Skelettmuskels?', o: ['Satellitenzellen', 'Fibrozyten', 'Schwann-Zellen', 'Kardiomyozyten'], a: 0 },
+    { q: 'Welches Protein ist für die Muskelelastizität entscheidend?', o: ['Aktin', 'Titin', 'Myosin', 'Troponin'], a: 1 },
+    { q: 'Welche Fasern bilden laut Unterricht die „tonische Muskulatur“?', o: ['fast-twitch', 'Herzmuskelfasern', 'slow-twitch', 'glatte Muskelfasern'], a: 2 }
   ],
   oral: [
     { q: 'Leistungskontrolle: Nennen und charakterisieren Sie die drei Formen von Muskelgewebe (Aufbau, Innervation, Kontraktion, Vorkommen)!', a: 'siehe Tabelle: glatt (zentrale Kerne, spindelförmig, VNS, langsam/ausdauernd, Hohlorgane) · Skelett (vielkernige Synzytien, somatisch willkürlich, schnell/kraftvoll, Bewegungsapparat) · Herz (Kardiomyozyten, verzweigt, gap junctions/Glanzstreifen, autonom, rhythmisch, Myokard).' },

@@ -81,12 +81,12 @@ Schutz des Gehirns und der Sinnesorgane, Ursprung/Ansatz von Kau-, Mimik- und Na
     ['Durch welchen Kanal zieht die A. carotis interna?', 'Canalis caroticus']
   ],
   quiz: [
-    { q: 'Durch welche Öffnung zieht der N. mandibularis?', o: ['Foramen rotundum', 'Foramen ovale', 'Foramen spinosum', 'Fissura orbitalis superior'], a: 1 },
-    { q: 'Welche Struktur zieht NICHT durch das Foramen jugulare?', o: ['N. vagus', 'N. glossopharyngeus', 'N. hypoglossus', 'V. jugularis interna'], a: 2 },
-    { q: 'Welcher Knochen gehört zum Neurocranium?', o: ['Maxilla', 'Os sphenoidale', 'Os zygomaticum', 'Vomer'], a: 1 },
-    { q: 'Was liegt in der hinteren Schädelgrube?', o: ['Frontallappen', 'Hypophyse', 'Kleinhirn', 'Bulbus olfactorius'], a: 2 },
+    { q: 'Durch welche Öffnung zieht der N. mandibularis?', o: ['Foramen ovale', 'Foramen rotundum', 'Foramen spinosum', 'Fissura orbitalis superior'], a: 0 },
+    { q: 'Welche Struktur zieht NICHT durch das Foramen jugulare?', o: ['N. vagus', 'N. hypoglossus', 'N. glossopharyngeus', 'V. jugularis interna'], a: 1 },
+    { q: 'Welcher Knochen gehört zum Neurocranium?', o: ['Maxilla', 'Os zygomaticum', 'Os sphenoidale', 'Vomer'], a: 2 },
+    { q: 'Was liegt in der hinteren Schädelgrube?', o: ['Frontallappen', 'Hypophyse', 'Bulbus olfactorius', 'Kleinhirn'], a: 3 },
     { q: 'Die Pfeilnaht (Sutura sagittalis) liegt zwischen …', o: ['Os frontale und Ossa parietalia', 'den beiden Ossa parietalia', 'Ossa parietalia und Os occipitale', 'Os temporale und Os parietale'], a: 1 },
-    { q: 'Durch das Foramen spinosum zieht …', o: ['A. carotis interna', 'A. meningea media', 'N. maxillaris', 'A. vertebralis'], a: 1 }
+    { q: 'Durch das Foramen spinosum zieht …', o: ['A. meningea media', 'A. carotis interna', 'N. maxillaris', 'A. vertebralis'], a: 0 }
   ],
   oral: [
     { q: 'Demonstrieren Sie die Knochen des Schädels und zeigen und benennen Sie die wichtigsten Öffnungen mit durchtretenden Strukturen!', a: 'Funktionen · Neuro- vs. Viscerocranium mit allen Knochen · Nähte/Fontanellen · drei Schädelgruben mit Inhalt · Öffnungen von vorn nach hinten: Lamina cribrosa (I), Canalis opticus (II), Fissura orbitalis sup. (III, IV, V1, VI), F. rotundum (V2), F. ovale (V3), F. spinosum (A. meningea media), Canalis caroticus, Meatus acusticus int. (VII, VIII), F. jugulare (IX–XI, V. jug. int.), Canalis n. hypoglossi (XII), F. magnum.' }
@@ -175,10 +175,10 @@ PHYSIO.topic({
   quiz: [
     { q: 'Welcher Nerv innerviert den M. buccinator?', o: ['N. trigeminus', 'N. facialis', 'N. hypoglossus', 'N. glossopharyngeus'], a: 1 },
     { q: 'Welcher Muskel leitet die Mundöffnung ein?', o: ['M. masseter', 'M. temporalis', 'M. pterygoideus lateralis', 'M. pterygoideus medialis'], a: 2 },
-    { q: 'Bei einer zentralen Fazialisparese ist …', o: ['die Stirnmuskulatur erhalten', 'der Lidschluss unmöglich', 'die gleiche Seite betroffen', 'die Kaumuskulatur gelähmt'], a: 0 },
-    { q: 'Wo setzt der M. temporalis an?', o: ['Angulus mandibulae', 'Proc. condylaris', 'Proc. coronoideus', 'Arcus zygomaticus'], a: 2 },
+    { q: 'Bei einer zentralen Fazialisparese ist …', o: ['der Lidschluss unmöglich', 'die gleiche Seite betroffen', 'die Kaumuskulatur gelähmt', 'die Stirnmuskulatur erhalten'], a: 3 },
+    { q: 'Wo setzt der M. temporalis an?', o: ['Proc. coronoideus', 'Angulus mandibulae', 'Proc. condylaris', 'Arcus zygomaticus'], a: 0 },
     { q: 'Welcher Muskel zieht den Mundwinkel nach oben-außen?', o: ['M. depressor anguli oris', 'M. zygomaticus major', 'M. mentalis', 'M. orbicularis oris'], a: 1 },
-    { q: 'Was teilt das Kiefergelenk in zwei Kammern?', o: ['Meniscus', 'Discus articularis', 'Labrum', 'Lig. laterale'], a: 1 }
+    { q: 'Was teilt das Kiefergelenk in zwei Kammern?', o: ['Meniscus', 'Labrum', 'Discus articularis', 'Lig. laterale'], a: 2 }
   ],
   oral: [
     { q: 'Demonstrieren Sie die mimische Muskulatur! Nennen Sie Funktion und Innervation der Muskeln!', a: 'Prinzip Hautmuskeln, N. facialis (Äste) · Schädeldach (Occipitofrontalis, Corrugator, Procerus), Auge (Orbicularis oculi), Nase (Nasalis, Levator labii sup. alaeque nasi), Mund (Orbicularis oris, Buccinator, Zygomatici, Risorius, Levatoren/Depressoren, Mentalis), Ohr, Platysma – je mit Ausdruck · zentrale vs. periphere Parese.' },
@@ -268,11 +268,11 @@ PHYSIO.topic({
     ['Horner-Syndrom?', 'Läsion Halssympathikus: Ptosis, Miosis, Enophthalmus']
   ],
   quiz: [
-    { q: 'Welcher Nerv innerviert die infrahyoidalen Muskeln?', o: ['N. facialis', 'Ansa cervicalis', 'N. trigeminus', 'N. vagus'], a: 1 },
+    { q: 'Welcher Nerv innerviert die infrahyoidalen Muskeln?', o: ['N. facialis', 'N. trigeminus', 'N. vagus', 'Ansa cervicalis'], a: 3 },
     { q: 'Der N. phrenicus verläuft auf dem …', o: ['M. scalenus anterior', 'M. scalenus posterior', 'M. sternocleidomastoideus', 'M. longus colli'], a: 0 },
     { q: 'Welche Arterie gibt am Hals keine Äste ab?', o: ['A. carotis externa', 'A. carotis interna', 'A. subclavia', 'A. thyroidea superior'], a: 1 },
-    { q: 'Was liegt NICHT in der Vagina carotica?', o: ['A. carotis communis', 'V. jugularis interna', 'N. vagus', 'N. phrenicus'], a: 3 },
-    { q: 'Welcher Muskel ist zweibäuchig?', o: ['M. sternohyoideus', 'M. omohyoideus', 'M. thyrohyoideus', 'M. mylohyoideus'], a: 1 }
+    { q: 'Was liegt NICHT in der Vagina carotica?', o: ['A. carotis communis', 'V. jugularis interna', 'N. phrenicus', 'N. vagus'], a: 2 },
+    { q: 'Welcher Muskel ist zweibäuchig?', o: ['M. sternohyoideus', 'M. thyrohyoideus', 'M. mylohyoideus', 'M. omohyoideus'], a: 3 }
   ],
   oral: [
     { q: 'Erläutern Sie das Zusammenspiel der Muskelgruppen an Kopf und Hals für Haltung und Bewegung!', a: 'Kopf als zweiarmiger Hebel → Nackenmuskeln tonisch · ventrale Kette: Kaumuskeln fixieren Kiefer, supra-/infrahyoidale Muskeln + tiefe Halsflexoren flektieren · Skaleni/SCM · Vorkopfhaltung mit Dysbalance · Bezug Kiefergelenk/CMD · Augen-/Gleichgewichtsreflexe.' },

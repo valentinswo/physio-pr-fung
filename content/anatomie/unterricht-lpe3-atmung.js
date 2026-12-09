@@ -88,13 +88,13 @@ Trachea → Bifurcatio → **Bronchi principales** (rechts kürzer, steiler, wen
     ['Wirkung von Sympathikus und Parasympathikus auf die Bronchien?', 'Sympathikus: Bronchodilatation · Parasympathikus: Bronchokonstriktion + Schleim ↑']
   ],
   quiz: [
-    { q: 'In welchen Nasengang münden die Nasennebenhöhlen?', o: ['oberen', 'mittleren', 'unteren', 'in den Nasopharynx'], a: 1 },
+    { q: 'In welchen Nasengang münden die Nasennebenhöhlen?', o: ['mittleren', 'oberen', 'unteren', 'in den Nasopharynx'], a: 0 },
     { q: 'Wie viele Segmente hat die linke Lunge?', o: ['8', '9', '10', '11'], a: 1 },
-    { q: 'Welche Zellen bilden Surfactant?', o: ['Pneumozyten Typ I', 'Pneumozyten Typ II', 'Alveolarmakrophagen', 'Becherzellen'], a: 1 },
-    { q: 'Welche Struktur ist schmerzempfindlich?', o: ['Lungenparenchym', 'Pleura visceralis', 'Pleura parietalis', 'Alveolarepithel'], a: 2 },
+    { q: 'Welche Zellen bilden Surfactant?', o: ['Pneumozyten Typ I', 'Alveolarmakrophagen', 'Pneumozyten Typ II', 'Becherzellen'], a: 2 },
+    { q: 'Welche Struktur ist schmerzempfindlich?', o: ['Lungenparenchym', 'Pleura visceralis', 'Alveolarepithel', 'Pleura parietalis'], a: 3 },
     { q: 'Welcher Muskel reguliert die Querspannung der Trachea?', o: ['M. trachealis', 'M. cricothyroideus', 'M. scalenus', 'Platysma'], a: 0 },
     { q: 'Welcher Bronchiolus bildet das Ende des luftleitenden Teils?', o: ['Bronchiolus respiratorius', 'Bronchiolus terminalis', 'Ductus alveolaris', 'Segmentbronchus'], a: 1 },
-    { q: 'Wie weit senkt sich das Zwerchfell bei Kontraktion etwa?', o: ['1 cm', '5–6 cm', '12 cm', '20 cm'], a: 1 }
+    { q: 'Wie weit senkt sich das Zwerchfell bei Kontraktion etwa?', o: ['1 cm', '12 cm', '5–6 cm', '20 cm'], a: 2 }
   ],
   oral: [
     { q: 'Erläutern Sie den Aufbau der oberen Atemwege und ihre Aufgaben!', a: 'Grenze Epiglottis · Nase (Septum, Conchae/Meatus, Regio olfactoria oben, NNH-Mündung mittlerer, Tränennasengang unterer Gang, Choanen) · Funktionen reinigen/erwärmen/anfeuchten, Resonanz, Riechen · Nasennebenhöhlen (4, Gewicht, Resonanz) · Pharynx (3 Etagen, lymphatischer Rachenring).' },
@@ -201,15 +201,15 @@ Einflussfaktoren: Beweglichkeit von Rippen, WS und Lungengewebe, **Ausgangsstell
     ['Normaler Blut-pH?', '7,35–7,45']
   ],
   quiz: [
-    { q: 'Wie berechnet man die Vitalkapazität?', o: ['AZV + RV', 'AZV + IRV + ERV', 'ERV + RV', 'VK + RV'], a: 1 },
-    { q: 'Welcher Befund passt zur Obstruktion?', o: ['TK ↓, Sekundenkapazität normal', 'RV ↑, Sekundenkapazität ↓', 'VK ↓ proportional', 'Compliance ↓'], a: 1 },
-    { q: 'Was gehört NICHT zur Herxheimer-Trias?', o: ['Bronchospasmus', 'Dyskrinie', 'Schleimhautödem', 'Pleuraerguss'], a: 3 },
-    { q: 'Was ist der stärkste physiologische Atemreiz?', o: ['O₂-Mangel', 'CO₂-Anstieg', 'Kälte', 'Schmerz'], a: 1 },
-    { q: 'Was folgt aus einer Hyperventilation?', o: ['respiratorische Azidose', 'respiratorische Alkalose', 'metabolische Azidose', 'keine pH-Änderung'], a: 1 },
-    { q: 'Welche Phase des Hustens folgt auf die Inspiration?', o: ['Akzeleration', 'Exspiration', 'Kompression', 'Relaxation'], a: 2 },
-    { q: 'Wo ist die Atemströmung eher laminar?', o: ['Trachea', 'Hauptbronchien', 'Bronchiolen', 'Larynx'], a: 2 },
+    { q: 'Wie berechnet man die Vitalkapazität?', o: ['AZV + RV', 'ERV + RV', 'VK + RV', 'AZV + IRV + ERV'], a: 3 },
+    { q: 'Welcher Befund passt zur Obstruktion?', o: ['RV ↑, Sekundenkapazität ↓', 'TK ↓, Sekundenkapazität normal', 'VK ↓ proportional', 'Compliance ↓'], a: 0 },
+    { q: 'Was gehört NICHT zur Herxheimer-Trias?', o: ['Bronchospasmus', 'Pleuraerguss', 'Dyskrinie', 'Schleimhautödem'], a: 1 },
+    { q: 'Was ist der stärkste physiologische Atemreiz?', o: ['O₂-Mangel', 'Kälte', 'CO₂-Anstieg', 'Schmerz'], a: 2 },
+    { q: 'Was folgt aus einer Hyperventilation?', o: ['respiratorische Azidose', 'metabolische Azidose', 'keine pH-Änderung', 'respiratorische Alkalose'], a: 3 },
+    { q: 'Welche Phase des Hustens folgt auf die Inspiration?', o: ['Kompression', 'Akzeleration', 'Exspiration', 'Relaxation'], a: 0 },
+    { q: 'Wo ist die Atemströmung eher laminar?', o: ['Trachea', 'Bronchiolen', 'Hauptbronchien', 'Larynx'], a: 1 },
     { q: 'Wie groß ist die O₂-Partialdruckdifferenz zwischen Alveole und venösem Blut?', o: ['6 mmHg', '40 mmHg', '60 mmHg', '100 mmHg'], a: 2 },
-    { q: 'Welche Gruppe des Atemzentrums wird erst bei Belastung aktiv?', o: ['dorsale respiratorische Gruppe', 'ventrale respiratorische Gruppe', 'pneumotaktisches Zentrum', 'Glomus caroticum'], a: 1 }
+    { q: 'Welche Gruppe des Atemzentrums wird erst bei Belastung aktiv?', o: ['dorsale respiratorische Gruppe', 'pneumotaktisches Zentrum', 'Glomus caroticum', 'ventrale respiratorische Gruppe'], a: 3 }
   ],
   oral: [
     { q: 'Erläutern Sie die Atemmechanik bei Ruhe- und forcierter Atmung!', a: 'Inspiration aktiv: Zwerchfell (5–6 cm, Longitudinalachse), Intercostales externi (Rippenhebung, sagittal/transversal), Scaleni · Exspiration passiv durch Retraktionskraft; forciert Bauchmuskeln + Intercostales interni · Pleuraadhäsion · Atemhilfsmuskeln bei Belastung, Umkehr Punctum fixum/mobile (Kutschersitz).' },

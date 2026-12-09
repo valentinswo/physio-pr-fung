@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1090 600" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <title>Plexus brachialis – Schema (Wurzeln, Trunci, Fasciculi, Endäste)</title>
+  <rect width="1090" height="600" fill="#fff"/>
+  <text x="20" y="30" font-size="20" font-weight="bold" fill="#1c2321">Plexus brachialis (C5–Th1) – Schema</text>
+  <g font-size="12" fill="#5f6b67">
+    <text x="40" y="58">Wurzeln (Rr. ventrales)</text>
+    <text x="200" y="58">Trunci</text>
+    <text x="440" y="58">Fasciculi (um die A. axillaris)</text>
+    <text x="660" y="58">Endäste · wichtigste Muskeln</text>
+  </g>
+  <!-- Wurzeln → Trunci -->
+  <g stroke="#8a9590" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M90 90 L250 125"/><path d="M90 150 L250 125"/>
+    <path d="M90 210 L250 210"/>
+    <path d="M90 270 L250 295"/><path d="M90 330 L250 295"/>
+  </g>
+  <!-- Trunci → Fasciculi (anteriore Divisionen durchgezogen, posteriore gestrichelt) -->
+  <g stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M300 125 C380 125 420 120 480 120" stroke="#2f8f5b"/>
+    <path d="M300 210 C380 200 420 130 480 122" stroke="#2f8f5b"/>
+    <path d="M300 295 C380 300 420 315 480 315" stroke="#2f6fb3"/>
+    <path d="M300 125 C380 160 420 215 480 218" stroke="#8a4fb0" stroke-dasharray="8 5"/>
+    <path d="M300 210 C380 214 420 217 480 218" stroke="#8a4fb0" stroke-dasharray="8 5"/>
+    <path d="M300 295 C380 260 420 222 480 220" stroke="#8a4fb0" stroke-dasharray="8 5"/>
+  </g>
+  <!-- Fasciculi → Endäste -->
+  <g stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M590 120 C620 110 630 95 660 95" stroke="#2f8f5b"/>
+    <path d="M590 122 C620 160 630 330 660 345" stroke="#2f8f5b"/>
+    <path d="M590 315 C620 320 630 340 660 345" stroke="#2f6fb3"/>
+    <path d="M590 317 C620 350 630 445 660 455" stroke="#2f6fb3"/>
+    <path d="M590 218 C620 200 630 175 660 175" stroke="#8a4fb0"/>
+    <path d="M590 220 C620 230 630 255 660 260" stroke="#8a4fb0"/>
+  </g>
+  <!-- Wurzeln -->
+  <g font-weight="bold" fill="#1c2321">
+    <circle cx="70" cy="90" r="20" fill="#eef2f0" stroke="#8a9590"/><text x="58" y="95">C5</text>
+    <circle cx="70" cy="150" r="20" fill="#eef2f0" stroke="#8a9590"/><text x="58" y="155">C6</text>
+    <circle cx="70" cy="210" r="20" fill="#eef2f0" stroke="#8a9590"/><text x="58" y="215">C7</text>
+    <circle cx="70" cy="270" r="20" fill="#eef2f0" stroke="#8a9590"/><text x="58" y="275">C8</text>
+    <circle cx="70" cy="330" r="20" fill="#eef2f0" stroke="#8a9590"/><text x="56" y="335">Th1</text>
+  </g>
+  <!-- Trunci -->
+  <g fill="#eef2f0" stroke="#8a9590">
+    <rect x="240" y="108" width="62" height="34" rx="8"/><rect x="240" y="193" width="62" height="34" rx="8"/><rect x="240" y="278" width="62" height="34" rx="8"/>
+  </g>
+  <g font-size="12" fill="#1c2321"><text x="249" y="129">T. sup.</text><text x="248" y="214">T. med.</text><text x="250" y="299">T. inf.</text></g>
+  <!-- Fasciculi -->
+  <rect x="480" y="102" width="110" height="36" rx="8" fill="#e3f3ea" stroke="#2f8f5b"/><text x="490" y="125" fill="#1d5c3a" font-weight="bold">Fasc. lateralis</text>
+  <rect x="480" y="200" width="110" height="36" rx="8" fill="#f1e8f7" stroke="#8a4fb0"/><text x="486" y="223" fill="#5b2f78" font-weight="bold">Fasc. posterior</text>
+  <rect x="480" y="298" width="110" height="36" rx="8" fill="#e3edf8" stroke="#2f6fb3"/><text x="488" y="321" fill="#1d4a7a" font-weight="bold">Fasc. medialis</text>
+  <!-- Endäste -->
+  <g font-weight="bold">
+    <text x="666" y="92" fill="#1d5c3a">N. musculocutaneus (C5–C7)</text>
+    <text x="666" y="172" fill="#5b2f78">N. axillaris (C5–C6)</text>
+    <text x="666" y="257" fill="#5b2f78">N. radialis (C5–Th1)</text>
+    <text x="666" y="342" fill="#1d4a7a">N. medianus (C6–Th1) – „Medianusgabel“</text>
+    <text x="666" y="452" fill="#1d4a7a">N. ulnaris (C8–Th1)</text>
+  </g>
+  <g font-size="12" fill="#3b4542">
+    <text x="666" y="110">M. coracobrachialis, M. biceps brachii, M. brachialis</text>
+    <text x="666" y="125">→ Ellenbogenflexion, Supination</text>
+    <text x="666" y="190">M. deltoideus, M. teres minor → Abduktion</text>
+    <text x="666" y="275">alle Extensoren an Oberarm + Unterarm: M. triceps,</text>
+    <text x="666" y="290">M. anconeus, M. brachioradialis, Mm. extensores, M. supinator</text>
+    <text x="666" y="305">Läsion: „Fallhand“</text>
+    <text x="666" y="360">fast alle ventralen Unterarmmuskeln (außer M. flexor carpi</text>
+    <text x="666" y="375">ulnaris + ulnarer Teil M. flexor dig. profundus), Thenar</text>
+    <text x="666" y="390">(außer M. adductor pollicis), Mm. lumbricales I–II</text>
+    <text x="666" y="405">Läsion: „Schwurhand“, Affenhand</text>
+    <text x="666" y="470">M. flexor carpi ulnaris, ulnarer Teil M. flexor dig. prof.,</text>
+    <text x="666" y="485">Hypothenar, Mm. interossei, Mm. lumbricales III–IV,</text>
+    <text x="666" y="500">M. adductor pollicis · Läsion: „Krallenhand“</text>
+  </g>
+  <!-- Pars supraclavicularis -->
+  <rect x="20" y="410" width="575" height="170" rx="10" fill="#f7f8f6" stroke="#cfd6d2"/>
+  <text x="34" y="434" font-weight="bold" fill="#1c2321">Pars supraclavicularis (direkte Äste aus Wurzeln/Trunci)</text>
+  <g font-size="12.5" fill="#3b4542">
+    <text x="34" y="456">• N. dorsalis scapulae (C5) → Mm. rhomboidei, M. levator scapulae</text>
+    <text x="34" y="476">• N. thoracicus longus (C5–C7) → M. serratus anterior (Läsion: Scapula alata)</text>
+    <text x="34" y="496">• N. suprascapularis (Truncus sup.) → M. supraspinatus, M. infraspinatus</text>
+    <text x="34" y="516">• N. subclavius → M. subclavius</text>
+    <text x="34" y="540" font-weight="bold" fill="#1c2321">Pars infraclavicularis (kurze Äste der Fasciculi)</text>
+    <text x="34" y="560">• Nn. pectorales lat./med. → M. pectoralis major + minor  • N. thoracodorsalis → M. latissimus dorsi</text>
+    <text x="34" y="577">• Nn. subscapulares → M. subscapularis, M. teres major  (aus dem Fasc. posterior)</text>
+  </g>
+  <g font-size="11.5" fill="#5f6b67">
+    <text x="670" y="540">durchgezogen = anteriore Divisionen (Flexoren)</text>
+    <text x="670" y="557">gestrichelt = posteriore Divisionen (Extensoren)</text>
+    <text x="670" y="584">Eigene Schemazeichnung, vereinfacht</text>
+  </g>
+</svg>

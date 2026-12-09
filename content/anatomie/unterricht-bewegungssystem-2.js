@@ -75,10 +75,10 @@ Koordinierte Bewegung von Humerus und Scapula im Verhältnis **2 : 1** (zwei Dri
     ['Scapulohumeraler Rhythmus?', 'Humerus : Scapula = 2 : 1 (bei 90° Abd 60° Humerus + 30° Scapula)']
   ],
   quiz: [
-    { q: 'Welches Band hemmt im SCG die Depression?', o: ['Lig. costoclaviculare', 'Lig. interclaviculare', 'Lig. sternoclaviculare anterius', 'Lig. conoideum'], a: 1 },
+    { q: 'Welches Band hemmt im SCG die Depression?', o: ['Lig. interclaviculare', 'Lig. costoclaviculare', 'Lig. sternoclaviculare anterius', 'Lig. conoideum'], a: 0 },
     { q: 'Was beschreibt das Klaviertastenphänomen?', o: ['Instabilität im SCG', 'hochstehende Clavicula nach ACG-Sprengung', 'Scapula alata', 'Bicepssehnenluxation'], a: 1 },
-    { q: 'In welchem Verhältnis bewegen sich Humerus und Scapula?', o: ['1 : 1', '2 : 1', '3 : 1', '1 : 2'], a: 1 },
-    { q: 'Welche Sehne verläuft intrakapsulär im Schultergelenk?', o: ['Supraspinatus', 'lange Bicepssehne', 'Subscapularis', 'lange Tricepssehne'], a: 1 }
+    { q: 'In welchem Verhältnis bewegen sich Humerus und Scapula?', o: ['1 : 1', '3 : 1', '2 : 1', '1 : 2'], a: 2 },
+    { q: 'Welche Sehne verläuft intrakapsulär im Schultergelenk?', o: ['Supraspinatus', 'Subscapularis', 'lange Tricepssehne', 'lange Bicepssehne'], a: 3 }
   ],
   oral: [
     { q: 'Erläutern Sie den Aufbau des Schultergürtels und die Bewegungen der Scapula!', a: 'offener Ring, 4 Knochen, SCG (A–D, Discus, Bänder mit Hemmung, ROM 40/0/10, 30/0/25), ACG (Bänder, Coracoclaviculare, Schulterdach), Gleiträume, Scapulasetting (30°, 60°), Pro-/Retraktion, Elevation/Depression, Ventral-/Dorsalrotation, Muskelschlingen, scapulohumeraler Rhythmus.' },
@@ -136,9 +136,9 @@ PHYSIO.extend('ana-oe-muskeln-schultergelenk', {
     ['Aktive Längssicherung beim Lastentragen?', 'biceps, coracobrachialis, triceps caput longum, deltoideus, pectoralis major']
   ],
   quiz: [
-    { q: 'Welche WS-Bewegung begleitet die endgradige einseitige Abduktion?', o: ['ipsilaterale Lateralflexion', 'kontralaterale Lateralflexion', 'Flexion', 'Rotation zur Gegenseite'], a: 1 },
-    { q: 'Was stoppt die Innenrotation glenohumeral?', o: ['Tuberculum minus', 'Lig. coracoacromiale', 'Labrum', 'Recessus axillaris'], a: 0 },
-    { q: 'Welche Muskeln fixieren die Scapula bei kraftvoller Adduktion?', o: ['Mm. rhomboidei', 'M. serratus anterior', 'M. pectoralis minor', 'M. subclavius'], a: 0 }
+    { q: 'Welche WS-Bewegung begleitet die endgradige einseitige Abduktion?', o: ['kontralaterale Lateralflexion', 'ipsilaterale Lateralflexion', 'Flexion', 'Rotation zur Gegenseite'], a: 0 },
+    { q: 'Was stoppt die Innenrotation glenohumeral?', o: ['Lig. coracoacromiale', 'Tuberculum minus', 'Labrum', 'Recessus axillaris'], a: 1 },
+    { q: 'Welche Muskeln fixieren die Scapula bei kraftvoller Adduktion?', o: ['M. serratus anterior', 'M. pectoralis minor', 'Mm. rhomboidei', 'M. subclavius'], a: 2 }
   ],
   oral: [
     { q: 'Erläutern Sie den Ablauf der Abduktion des Arms mit beteiligter Muskulatur!', a: 'Phase 1 glenohumeral bis 90° (deltoideus pars acromialis, supraspinatus als Starter + Caudalgleiten, Rotatorenmanschette zentriert, Stopp Tuberculum majus) · Phase 2 Schultergürtel bis 150° (Ventralrotation: trapezius descendens/ascendens, serratus pars inferior; rhomboidei exzentrisch; scapulohumeraler Rhythmus 2:1) · Phase 3 WS (kontralateraler erector spinae) · Klinik: Painful Arc.' }
@@ -173,8 +173,8 @@ Mobilität und Stabilität · **Art. composita** aus drei Teilgelenken in einer 
     ['Epicondylitis medialis vs. lateralis?', 'medialis: Flexoren (Golferellenbogen) · lateralis: Extensoren (Tennisellenbogen)']
   ],
   quiz: [
-    { q: 'Welches Teilgelenk des Ellenbogens ist ein Zapfengelenk?', o: ['humeroulnar', 'humeroradial', 'radioulnar proximal', 'radioulnar distal'], a: 2 },
-    { q: 'Ab welcher Abweichung spricht man von Cubitus valgus?', o: ['> 5°', '> 10°', '> 15°', '> 25°'], a: 2 }
+    { q: 'Welches Teilgelenk des Ellenbogens ist ein Zapfengelenk?', o: ['humeroulnar', 'humeroradial', 'radioulnar distal', 'radioulnar proximal'], a: 3 },
+    { q: 'Ab welcher Abweichung spricht man von Cubitus valgus?', o: ['> 15°', '> 5°', '> 10°', '> 25°'], a: 0 }
   ],
   oral: [
     { q: 'Testat: Erläutern und demonstrieren Sie den funktionellen Aufbau des Ellenbogengelenks!', a: 'Art. composita: drei Teilgelenke mit Flächenformen und Gelenktyp · Kapsel (Ansätze, Recessus, Fettkörper) · Bänder (anulare, collaterale ulnare/radiale), Bursa olecrani · ROM · distales Radioulnargelenk · Muskeln mit Innervation · Cubitus varus/valgus, Epicondylitis.' }
@@ -216,8 +216,8 @@ Das **„Handgelenk“** ist eine funktionelle Einheit aus **Art. radiocarpalis*
   ],
   quiz: [
     { q: 'Welcher Knochen ist im Handgelenk am unsichersten eingebunden?', o: ['Capitatum', 'Lunatum', 'Hamatum', 'Trapezium'], a: 1 },
-    { q: 'Welches Band hemmt die Ulnarabduktion?', o: ['Lig. collaterale carpi ulnare', 'Lig. collaterale carpi radiale', 'Lig. carpi radiatum', 'Lig. pisohamatum'], a: 1 },
-    { q: 'Welches Gelenk ist das wichtigste der Greifhand?', o: ['MCP II', 'Daumensattelgelenk', 'distales Radioulnargelenk', 'PIP III'], a: 1 }
+    { q: 'Welches Band hemmt die Ulnarabduktion?', o: ['Lig. collaterale carpi ulnare', 'Lig. carpi radiatum', 'Lig. collaterale carpi radiale', 'Lig. pisohamatum'], a: 2 },
+    { q: 'Welches Gelenk ist das wichtigste der Greifhand?', o: ['MCP II', 'distales Radioulnargelenk', 'PIP III', 'Daumensattelgelenk'], a: 3 }
   ],
   oral: [
     { q: 'Erläutern Sie den funktionellen Aufbau des Handgelenks nach A–D!', a: 'funktionelle Einheit radiocarpal + mediocarpal · A: Radius mit Facies carpea (Neigung palmar/ulnar), Discus ulnocarpalis, proximale Reihe; mediocarpal S-förmig · B: Kapseln (palmar straff → Hohlhand) · C: Kollateralbänder (hemmen UA/RA), Ligg. radiocarpalia mit Lunatumbremse/Triquetrumzügel, intercarpale Bänder (Lig. carpi radiatum) → Carpusbogen · D: 2 Freiheitsgrade, ROM, Verteilung DE/PF 70 %, Carpusverformung.' }
@@ -246,8 +246,8 @@ PHYSIO.extend('ana-oe-muskeln-hand', {
     ['Folge einer FPL-Ruptur?', 'keine Beugung des Daumenendglieds – Spitzgriff gestört']
   ],
   quiz: [
-    { q: 'Welche Sehne liegt im 6. Sehnenfach?', o: ['extensor digiti minimi', 'extensor carpi ulnaris', 'extensor indicis', 'extensor pollicis longus'], a: 1 },
-    { q: 'Welcher Muskel strahlt in das Retinaculum flexorum ein?', o: ['M. palmaris longus', 'M. flexor carpi ulnaris', 'M. pronator teres', 'M. brachioradialis'], a: 0 }
+    { q: 'Welche Sehne liegt im 6. Sehnenfach?', o: ['extensor carpi ulnaris', 'extensor digiti minimi', 'extensor indicis', 'extensor pollicis longus'], a: 0 },
+    { q: 'Welcher Muskel strahlt in das Retinaculum flexorum ein?', o: ['M. flexor carpi ulnaris', 'M. palmaris longus', 'M. pronator teres', 'M. brachioradialis'], a: 1 }
   ],
   sources: 'Heft Anatomie-Bewegungssystem 4: Aufgaben zu Karpaltunnel, Sehnenfächern, peripheren Nervenläsionen, Fallbeispiel.'
 });
@@ -283,9 +283,9 @@ faserknorpelige Verbindung der Ossa coxae ventral: Facies symphysialis (hyalin) 
     ['Woraus besteht die Symphyse?', 'Facies symphysiales + Discus interpubicus (Faserknorpel), Lig. pubicum superius und inferius (arcuatum)']
   ],
   quiz: [
-    { q: 'Welche Bewegung macht das Promontorium bei der Nutation?', o: ['nach hinten-oben', 'nach vorn-unten', 'nach lateral', 'keine'], a: 1 },
+    { q: 'Welche Bewegung macht das Promontorium bei der Nutation?', o: ['nach hinten-oben', 'nach lateral', 'nach vorn-unten', 'keine'], a: 2 },
     { q: 'Welches Band ist KEINE Nutationsbremse?', o: ['Lig. sacrotuberale', 'Lig. sacrospinale', 'Lig. iliolumbale', 'Lig. inguinale'], a: 3 },
-    { q: 'Was bewirkt der Kopfaustritt am Beckenausgang?', o: ['Gegennutation', 'Nutation', 'Symphysenlockerung ohne ISG-Bewegung', 'Beckenretroversion'], a: 1 }
+    { q: 'Was bewirkt der Kopfaustritt am Beckenausgang?', o: ['Nutation', 'Gegennutation', 'Symphysenlockerung ohne ISG-Bewegung', 'Beckenretroversion'], a: 0 }
   ],
   oral: [
     { q: 'Erläutern Sie Aufbau und Bewegung des Iliosakralgelenks!', a: 'Beckenring (Stabilität) · A: Facies auriculares, Faserknorpel, verzahnt → Amphiarthrose · B: Kapsel dick/eng/straff · C: Ligg. sacroiliaca anteriora/posteriora/interossea, Nutationsbremsen (sacrotuberale, sacrospinale, iliolumbale) · D: Nutation/Gegennutation (Definition, Stand, Rückenlage, Geburt) · Symphyse.' }
@@ -326,7 +326,7 @@ PHYSIO.extend('ana-rumpf-wirbel', {
   quiz: [
     { q: 'Welcher Wirbel hat einen Dens?', o: ['Atlas', 'Axis', 'C7', 'Th1'], a: 1 },
     { q: 'In welchem Abschnitt stehen die Gelenkfacetten sagittal?', o: ['HWS', 'BWS', 'LWS', 'Kopfgelenke'], a: 2 },
-    { q: 'Welcher Wirbel heißt Vertebra prominens?', o: ['C1', 'C2', 'C7', 'L5'], a: 2 }
+    { q: 'Welcher Wirbel heißt Vertebra prominens?', o: ['C1', 'C2', 'L5', 'C7'], a: 3 }
   ],
   sources: 'Heft Anatomie-Bewegungssystem 4 und 5: Columna vertebralis, Grundbauplan, regionale Merkmale.'
 });
@@ -378,8 +378,8 @@ nur untere HWS, entwickeln sich erst nach der Geburt; knöcherne Führung für E
   ],
   quiz: [
     { q: 'Welches Band hemmt die Extension der WS?', o: ['Lig. longitudinale anterius', 'Lig. longitudinale posterius', 'Ligg. flava', 'Lig. supraspinale'], a: 0 },
-    { q: 'Wie viel der Last trägt der Nucleus pulposus?', o: ['25 %', '50 %', '75 %', '100 %'], a: 2 },
-    { q: 'Welche Bänder bestehen überwiegend aus Elastin?', o: ['Ligg. interspinalia', 'Ligg. flava', 'Lig. nuchae', 'Ligg. intertransversaria'], a: 1 }
+    { q: 'Wie viel der Last trägt der Nucleus pulposus?', o: ['25 %', '75 %', '50 %', '100 %'], a: 1 },
+    { q: 'Welche Bänder bestehen überwiegend aus Elastin?', o: ['Ligg. interspinalia', 'Lig. nuchae', 'Ligg. flava', 'Ligg. intertransversaria'], a: 2 }
   ],
   oral: [
     { q: 'Erläutern Sie Aufbau und Funktion der Bandscheibe und des Bewegungssegments!', a: 'Bewegungssegment-Definition und Bestandteile · Symphysis intervertebralis: Abschlussplatten, Anulus (Lamellen, Zug), Nucleus (Quellungsdruck), Lastverteilung 75/25, Druck→Zug, Flüssigkeitsverschiebung, Nucleuswanderung bei Flexion, Prolaps · Facettengelenke (Ausrichtung, Kapsel) · Bänder mit Hemmfunktion · gekoppelte Bewegungen.' }
@@ -413,8 +413,8 @@ PHYSIO.extend('ana-rumpf-obere-hws', {
     ['Rotation im unteren Kopfgelenk?', 'ca. 35° je Seite']
   ],
   quiz: [
-    { q: 'Welche Bewegung findet hauptsächlich im unteren Kopfgelenk statt?', o: ['Flexion', 'Extension', 'Rotation', 'Lateralflexion'], a: 2 },
-    { q: 'Welches Band liegt hinter dem Dens und hält ihn in der Fovea dentis?', o: ['Lig. apicis dentis', 'Lig. transversum atlantis', 'Lig. nuchae', 'Lig. longitudinale anterius'], a: 1 }
+    { q: 'Welche Bewegung findet hauptsächlich im unteren Kopfgelenk statt?', o: ['Flexion', 'Extension', 'Lateralflexion', 'Rotation'], a: 3 },
+    { q: 'Welches Band liegt hinter dem Dens und hält ihn in der Fovea dentis?', o: ['Lig. transversum atlantis', 'Lig. apicis dentis', 'Lig. nuchae', 'Lig. longitudinale anterius'], a: 0 }
   ],
   oral: [
     { q: 'Erläutern Sie den Aufbau der Kopfgelenke!', a: 'oberes KG (C0/C1): Condylen bikonvex/Massae bikonkav, Kapsel, Membranae atlantooccipitales, Ext/Flex 15/0/15 · unteres KG (C1/C2): mediana (Dens, Fovea dentis, Lig. transversum = Radgelenk) + laterales (plan), Bänder (cruciforme, tectoria, apicis dentis, alaria), Rotation 35° je Seite · Kopplung obere HWS gegensinnig.' }
@@ -459,7 +459,7 @@ viele kleine Einzelbewegungen, widerstandsfähig durch die Elastizität der Ripp
     ['Warum braucht Rippenknorpel Bewegung?', 'sonst Verlust der Elastizität durch Salz-/Kalkeinlagerungen']
   ],
   quiz: [
-    { q: 'Welche Rippe ist synchondrotisch mit dem Manubrium verbunden?', o: ['1.', '2.', '3.', '5.'], a: 0 },
+    { q: 'Welche Rippe ist synchondrotisch mit dem Manubrium verbunden?', o: ['2.', '1.', '3.', '5.'], a: 1 },
     { q: 'Wie bewegen sich die unteren Rippen bei der Inspiration?', o: ['Pumpenschwengel nach vorn', 'Eimerhenkel nach lateral', 'gar nicht', 'nach caudal'], a: 1 }
   ],
   oral: [
@@ -540,9 +540,9 @@ PHYSIO.extend('ana-kopf-schaedel', {
     ['Welche Schädelknochen sind unpaar?', 'Os frontale, occipitale, sphenoidale, ethmoidale, Vomer, Mandibula (+ Os hyoideum)']
   ],
   quiz: [
-    { q: 'Durch welche Öffnung tritt V3?', o: ['Foramen rotundum', 'Foramen ovale', 'Foramen spinosum', 'Foramen magnum'], a: 1 },
-    { q: 'Welcher Knochen enthält den Canalis caroticus?', o: ['Os sphenoidale', 'Os temporale', 'Os occipitale', 'Os ethmoidale'], a: 1 },
-    { q: 'Wo setzt der M. sternocleidomastoideus am Schädel an?', o: ['Proc. styloideus', 'Proc. mastoideus', 'Protuberantia occipitalis externa', 'Os zygomaticum'], a: 1 }
+    { q: 'Durch welche Öffnung tritt V3?', o: ['Foramen rotundum', 'Foramen spinosum', 'Foramen ovale', 'Foramen magnum'], a: 2 },
+    { q: 'Welcher Knochen enthält den Canalis caroticus?', o: ['Os sphenoidale', 'Os occipitale', 'Os ethmoidale', 'Os temporale'], a: 3 },
+    { q: 'Wo setzt der M. sternocleidomastoideus am Schädel an?', o: ['Proc. mastoideus', 'Proc. styloideus', 'Protuberantia occipitalis externa', 'Os zygomaticum'], a: 0 }
   ],
   oral: [
     { q: 'Demonstrieren Sie am Schädel die Knochen mit ihren wichtigsten Öffnungen!', a: 'Funktionen, Gliederung (Neuro-/Viscerocranium, Calvaria/Basis), Ossifikation, Nähte · Knochen mit Anzahl · Öffnungen: Foramen supraorbitale/infraorbitale/mentale (V1–V3), Canalis opticus, Fissura orbitalis superior, Foramen rotundum/ovale/spinosum, Porus acusticus internus, Foramen stylomastoideum, Foramen jugulare, Canalis caroticus, Foramen magnum, Canalis n. hypoglossi.' }
@@ -587,7 +587,7 @@ Innervation: **N. facialis (VII)** – dazu gehört neuroanatomisch der Tractus 
   ],
   quiz: [
     { q: 'Welcher Muskel wird vom N. trochlearis innerviert?', o: ['M. rectus lateralis', 'M. obliquus superior', 'M. obliquus inferior', 'M. rectus medialis'], a: 1 },
-    { q: 'Welcher Muskel stülpt die Unterlippe vor?', o: ['M. risorius', 'M. mentalis', 'M. procerus', 'M. buccinator'], a: 1 }
+    { q: 'Welcher Muskel stülpt die Unterlippe vor?', o: ['M. risorius', 'M. procerus', 'M. mentalis', 'M. buccinator'], a: 2 }
   ],
   sources: 'Heft Anatomie-Bewegungssystem 5: Arbeitsblatt mimische Muskulatur, Kaumuskulatur, äußere Augenmuskeln.'
 });

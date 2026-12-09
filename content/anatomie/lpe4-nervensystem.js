@@ -56,10 +56,10 @@ PHYSIO.topic({
     ['Abschnitte des Hirnstamms?', 'Mittelhirn, Pons, Medulla oblongata']
   ],
   quiz: [
-    { q: 'Was gehört NICHT zum Hirnstamm?', o: ['Mesencephalon', 'Pons', 'Medulla oblongata', 'Thalamus'], a: 3 },
+    { q: 'Was gehört NICHT zum Hirnstamm?', o: ['Thalamus', 'Mesencephalon', 'Pons', 'Medulla oblongata'], a: 0 },
     { q: 'Eine Ansammlung von Nervenzellkörpern im PNS heißt …', o: ['Kern', 'Ganglion', 'Tractus', 'Plexus'], a: 1 },
     { q: 'Wo liegt die weiße Substanz im Rückenmark?', o: ['innen', 'außen', 'nur im Vorderhorn', 'gar nicht'], a: 1 },
-    { q: 'Aus dem Telencephalon entsteht …', o: ['das Kleinhirn', 'das Großhirn', 'der Thalamus', 'die Medulla oblongata'], a: 1 }
+    { q: 'Aus dem Telencephalon entsteht …', o: ['das Kleinhirn', 'der Thalamus', 'das Großhirn', 'die Medulla oblongata'], a: 2 }
   ],
   oral: [
     { q: 'Geben Sie einen Überblick über die Gliederung des Nervensystems!', a: 'ZNS/PNS · somatisch/vegetativ · afferent/efferent · graue/weiße Substanz, Kern/Ganglion, Tractus/Nerv · Entwicklung Neuralrohr → Hirnbläschen · Gliederung Gehirn (Groß-, Zwischen-, Klein-, Hirnstamm).' }
@@ -128,12 +128,12 @@ PHYSIO.topic({
     ['Warnzeichen Cauda-equina-Syndrom?', 'Reithosenanästhesie, Blasen-/Mastdarmstörung, schlaffe Beinlähmung → Notfall']
   ],
   quiz: [
-    { q: 'Wo liegen die α-Motoneurone?', o: ['Hinterhorn', 'Vorderhorn', 'Seitenhorn', 'Spinalganglion'], a: 1 },
-    { q: 'Welcher Reflex prüft das Segment S1?', o: ['PSR', 'ASR', 'BSR', 'TSR'], a: 1 },
+    { q: 'Wo liegen die α-Motoneurone?', o: ['Hinterhorn', 'Seitenhorn', 'Spinalganglion', 'Vorderhorn'], a: 3 },
+    { q: 'Welcher Reflex prüft das Segment S1?', o: ['ASR', 'PSR', 'BSR', 'TSR'], a: 0 },
     { q: 'Wo liegen die Zellkörper der sensiblen Neurone?', o: ['Vorderhorn', 'Spinalganglion', 'Seitenhorn', 'Thalamus'], a: 1 },
-    { q: 'Was innerviert der R. anterior eines thorakalen Spinalnervs?', o: ['autochthone Rückenmuskeln', 'Interkostalmuskeln und Bauchwand', 'Zwerchfell', 'Hirnhäute'], a: 1 },
-    { q: 'Wo ist das Seitenhorn mit sympathischen Neuronen ausgebildet?', o: ['C1–C8', 'Th1–L2/3', 'S2–S4', 'überall'], a: 1 },
-    { q: 'Der Muskeldehnungsreflex ist …', o: ['polysynaptisch', 'monosynaptisch', 'ein Fremdreflex', 'nur pathologisch'], a: 1 }
+    { q: 'Was innerviert der R. anterior eines thorakalen Spinalnervs?', o: ['autochthone Rückenmuskeln', 'Zwerchfell', 'Interkostalmuskeln und Bauchwand', 'Hirnhäute'], a: 2 },
+    { q: 'Wo ist das Seitenhorn mit sympathischen Neuronen ausgebildet?', o: ['C1–C8', 'S2–S4', 'überall', 'Th1–L2/3'], a: 3 },
+    { q: 'Der Muskeldehnungsreflex ist …', o: ['monosynaptisch', 'polysynaptisch', 'ein Fremdreflex', 'nur pathologisch'], a: 0 }
   ],
   oral: [
     { q: 'Beschreiben Sie Lage und Aufbau des Rückenmarks und eines Spinalnervs!', a: 'Lage bis L1/2, Cauda equina, Intumeszenzen, Segmente vs. Wirbel · Querschnitt grau (Hörner mit Funktion) / weiß (Stränge mit Bahnen) · Spinalnerv: Wurzeln, Spinalganglion, Äste · Reflexbogen (PSR) · Querschnittsbilder.' }
@@ -206,10 +206,10 @@ PHYSIO.topic({
   ],
   quiz: [
     { q: 'Eine Läsion des linken Gyrus praecentralis führt zu …', o: ['Lähmung links', 'Lähmung rechts', 'Sehstörung', 'Ataxie links'], a: 1 },
-    { q: 'Welche Struktur ist bei Morbus Parkinson primär betroffen?', o: ['Kleinhirn', 'Substantia nigra', 'Thalamus', 'Hippocampus'], a: 1 },
-    { q: 'Wo liegt das Atemzentrum?', o: ['Hypothalamus', 'Medulla oblongata', 'Kleinhirn', 'Thalamus'], a: 1 },
+    { q: 'Welche Struktur ist bei Morbus Parkinson primär betroffen?', o: ['Kleinhirn', 'Thalamus', 'Substantia nigra', 'Hippocampus'], a: 2 },
+    { q: 'Wo liegt das Atemzentrum?', o: ['Hypothalamus', 'Kleinhirn', 'Thalamus', 'Medulla oblongata'], a: 3 },
     { q: 'Kleinhirnläsionen zeigen sich auf der …', o: ['gleichen Seite', 'Gegenseite', 'beiden Seiten immer gleich', 'nur im Gesicht'], a: 0 },
-    { q: 'Was ist typisch für eine Broca-Aphasie?', o: ['flüssiges, inhaltsleeres Sprechen', 'mühsames Sprechen bei erhaltenem Verständnis', 'Hörverlust', 'Leseunfähigkeit allein'], a: 1 },
+    { q: 'Was ist typisch für eine Broca-Aphasie?', o: ['mühsames Sprechen bei erhaltenem Verständnis', 'flüssiges, inhaltsleeres Sprechen', 'Hörverlust', 'Leseunfähigkeit allein'], a: 0 },
     { q: 'Welcher Hirnteil steuert die Körpertemperatur?', o: ['Thalamus', 'Hypothalamus', 'Kleinhirn', 'Pons'], a: 1 }
   ],
   oral: [
@@ -289,11 +289,11 @@ Oberflächliche und tiefe Hirnvenen → **Sinus durae matris** (Sinus sagittalis
   ],
   quiz: [
     { q: 'In welchem Raum zirkuliert der Liquor?', o: ['Epiduralraum', 'Subduralraum', 'Subarachnoidalraum', 'zwischen Pia und Hirn'], a: 2 },
-    { q: 'Ein Infarkt der A. cerebri anterior führt v. a. zu …', o: ['armbetonter Parese', 'beinbetonter Parese', 'Hemianopsie', 'Ataxie'], a: 1 },
-    { q: 'Wo wird Liquor gebildet?', o: ['Arachnoidalzotten', 'Plexus choroideus', 'Sinus sagittalis', 'Hypophyse'], a: 1 },
+    { q: 'Ein Infarkt der A. cerebri anterior führt v. a. zu …', o: ['armbetonter Parese', 'Hemianopsie', 'Ataxie', 'beinbetonter Parese'], a: 3 },
+    { q: 'Wo wird Liquor gebildet?', o: ['Plexus choroideus', 'Arachnoidalzotten', 'Sinus sagittalis', 'Hypophyse'], a: 0 },
     { q: 'Eine epidurale Blutung stammt meist aus der …', o: ['A. cerebri media', 'A. meningea media', 'V. jugularis', 'Brückenvene'], a: 1 },
     { q: 'Was verbindet der Aquaeductus mesencephali?', o: ['Seitenventrikel und III. Ventrikel', 'III. und IV. Ventrikel', 'IV. Ventrikel und Zentralkanal', 'beide Seitenventrikel'], a: 1 },
-    { q: 'Welche Arterien vereinigen sich zur A. basilaris?', o: ['Aa. carotides internae', 'Aa. vertebrales', 'Aa. cerebri posteriores', 'Aa. communicantes'], a: 1 }
+    { q: 'Welche Arterien vereinigen sich zur A. basilaris?', o: ['Aa. carotides internae', 'Aa. cerebri posteriores', 'Aa. vertebrales', 'Aa. communicantes'], a: 2 }
   ],
   oral: [
     { q: 'Beschreiben Sie die arterielle Versorgung des Gehirns und die Folgen eines Mediainfarkts!', a: 'Carotis-interna- und Vertebralis-Basilaris-Stromgebiet · Circulus arteriosus (Bestandteile, Umgehung, Aneurysmen) · ACA/MCA/PCA mit Gebieten · Mediainfarkt: kontralaterale arm-/gesichtsbetonte Hemiparese, Hemihypästhesie, Aphasie (dominant), Neglect · Physio: Bobath/Neurorehabilitation.' },
@@ -358,11 +358,11 @@ Motorische Bahnen außerhalb der Pyramidenbahn mit Ursprung in Hirnstammkernen (
     ['Romberg-Test positiv – Hinweis?', 'sensible Ataxie (Hinterstrang): Schwanken nimmt bei Augenschluss deutlich zu']
   ],
   quiz: [
-    { q: 'Wo kreuzt der Großteil der Pyramidenbahn?', o: ['Capsula interna', 'Pons', 'Medulla oblongata', 'auf Segmenthöhe im Rückenmark'], a: 2 },
-    { q: 'Welche Qualität leitet die Vorderseitenstrangbahn?', o: ['Vibration', 'Lagesinn', 'Schmerz und Temperatur', 'feine Berührung'], a: 2 },
+    { q: 'Wo kreuzt der Großteil der Pyramidenbahn?', o: ['Capsula interna', 'Pons', 'auf Segmenthöhe im Rückenmark', 'Medulla oblongata'], a: 3 },
+    { q: 'Welche Qualität leitet die Vorderseitenstrangbahn?', o: ['Schmerz und Temperatur', 'Vibration', 'Lagesinn', 'feine Berührung'], a: 0 },
     { q: 'Ein positives Babinski-Zeichen spricht für …', o: ['periphere Nervenläsion', 'Läsion des 1. Motoneurons', 'Kleinhirnläsion', 'Muskelerkrankung'], a: 1 },
-    { q: 'Welche Struktur ist für die Gedächtnisbildung zentral?', o: ['Amygdala', 'Hippocampus', 'Putamen', 'Vermis'], a: 1 },
-    { q: 'Was ist typisch für eine periphere Lähmung?', o: ['Spastik', 'gesteigerte Reflexe', 'Muskelatrophie und schlaffer Tonus', 'Babinski positiv'], a: 2 }
+    { q: 'Welche Struktur ist für die Gedächtnisbildung zentral?', o: ['Amygdala', 'Putamen', 'Hippocampus', 'Vermis'], a: 2 },
+    { q: 'Was ist typisch für eine periphere Lähmung?', o: ['Spastik', 'gesteigerte Reflexe', 'Babinski positiv', 'Muskelatrophie und schlaffer Tonus'], a: 3 }
   ],
   oral: [
     { q: 'Beschreiben Sie den Verlauf der Pyramidenbahn und vergleichen Sie zentrale und periphere Lähmung!', a: '1. Motoneuron Gyrus praecentralis → Capsula interna → Hirnstamm → Decussatio (80–90 %) → Tractus corticospinalis lat./ant. → 2. Motoneuron Vorderhorn · Tractus corticonuclearis · Tabelle zentral/peripher mit Beispielen · extrapyramidales System.' },
@@ -419,12 +419,12 @@ I am Bulbus olfactorius (Frontallappen) · II am Chiasma (Zwischenhirn) · III, 
     ['Welcher Hirnnerv tritt dorsal aus dem Hirnstamm?', 'N. trochlearis (IV)']
   ],
   quiz: [
-    { q: 'Welcher Hirnnerv innerviert die Kaumuskulatur?', o: ['N. facialis', 'N. trigeminus (V3)', 'N. hypoglossus', 'N. glossopharyngeus'], a: 1 },
+    { q: 'Welcher Hirnnerv innerviert die Kaumuskulatur?', o: ['N. trigeminus (V3)', 'N. facialis', 'N. hypoglossus', 'N. glossopharyngeus'], a: 0 },
     { q: 'Eine Heiserkeit nach Schilddrüsen-OP deutet auf eine Läsion des …', o: ['N. hypoglossus', 'N. laryngeus recurrens (X)', 'N. accessorius', 'N. facialis'], a: 1 },
     { q: 'Welcher Hirnnerv innerviert den M. rectus lateralis?', o: ['III', 'IV', 'VI', 'VII'], a: 2 },
-    { q: 'Welcher Hirnnerv führt KEINE parasympathischen Fasern?', o: ['III', 'VII', 'XI', 'X'], a: 2 },
-    { q: 'Drehschwindel und Nystagmus sprechen für eine Störung des …', o: ['N. opticus', 'N. vestibulocochlearis', 'N. trochlearis', 'N. hypoglossus'], a: 1 },
-    { q: 'Ptosis und weite Pupille deuten auf eine Läsion des …', o: ['N. oculomotorius', 'N. abducens', 'N. facialis', 'N. trigeminus'], a: 0 }
+    { q: 'Welcher Hirnnerv führt KEINE parasympathischen Fasern?', o: ['III', 'VII', 'X', 'XI'], a: 3 },
+    { q: 'Drehschwindel und Nystagmus sprechen für eine Störung des …', o: ['N. vestibulocochlearis', 'N. opticus', 'N. trochlearis', 'N. hypoglossus'], a: 0 },
+    { q: 'Ptosis und weite Pupille deuten auf eine Läsion des …', o: ['N. abducens', 'N. oculomotorius', 'N. facialis', 'N. trigeminus'], a: 1 }
   ],
   oral: [
     { q: 'Nennen Sie die Hirnnerven mit Funktion und typischen Ausfallerscheinungen!', a: 'I–XII nach Tabelle mit Qualität (sensorisch/motorisch/gemischt/parasympathisch), Versorgung, Ausfall · Merkhilfen (III/VII/IX/X parasympathisch, LR6 SO4) · Austrittsorte · Bezug Schlaganfall/Schlucken/Schwindel.' }
@@ -512,12 +512,12 @@ PHYSIO.topic({
     ['Regenerationsgeschwindigkeit peripherer Nerven?', 'ca. 1 mm pro Tag']
   ],
   quiz: [
-    { q: 'Welcher Kennmuskel gehört zu L5?', o: ['M. quadriceps', 'M. extensor hallucis longus', 'M. triceps surae', 'M. iliopsoas'], a: 1 },
-    { q: 'Welches Dermatom versorgt den Mittelfinger?', o: ['C6', 'C7', 'C8', 'Th1'], a: 1 },
-    { q: 'Der Bizepssehnenreflex prüft …', o: ['C3–C4', 'C5–C6', 'C7', 'C8'], a: 1 },
-    { q: 'Welches Dermatom liegt auf Nabelhöhe?', o: ['Th4', 'Th7', 'Th10', 'L1'], a: 2 },
-    { q: 'Ein Patient kann nicht auf den Zehen stehen, ASR fehlt. Welche Wurzel?', o: ['L3', 'L4', 'L5', 'S1'], a: 3 },
-    { q: 'Aus welchen Segmenten bildet sich der Plexus sacralis?', o: ['Th12–L4', 'L4–S4', 'C5–Th1', 'S2–S5'], a: 1 }
+    { q: 'Welcher Kennmuskel gehört zu L5?', o: ['M. quadriceps', 'M. triceps surae', 'M. extensor hallucis longus', 'M. iliopsoas'], a: 2 },
+    { q: 'Welches Dermatom versorgt den Mittelfinger?', o: ['C6', 'C8', 'Th1', 'C7'], a: 3 },
+    { q: 'Der Bizepssehnenreflex prüft …', o: ['C5–C6', 'C3–C4', 'C7', 'C8'], a: 0 },
+    { q: 'Welches Dermatom liegt auf Nabelhöhe?', o: ['Th4', 'Th10', 'Th7', 'L1'], a: 1 },
+    { q: 'Ein Patient kann nicht auf den Zehen stehen, ASR fehlt. Welche Wurzel?', o: ['L3', 'L4', 'S1', 'L5'], a: 2 },
+    { q: 'Aus welchen Segmenten bildet sich der Plexus sacralis?', o: ['Th12–L4', 'C5–Th1', 'S2–S5', 'L4–S4'], a: 3 }
   ],
   oral: [
     { q: 'Erläutern Sie die Rückenmarksnervenpaare und ihre Versorgung sowie die Befundung einer Wurzelkompression!', a: 'Spinalnerv, Rr. posteriores/anteriores, Interkostalnerven, Plexus mit Segmenten und Hauptnerven · Dermatome, Kennmuskeln, Reflexe · radikulär vs. peripher · Beispiel Vorfall L4/L5 → L5-Syndrom bzw. L5/S1 → S1-Syndrom.' }
@@ -588,11 +588,11 @@ PHYSIO.topic({
     ['Teile des enterischen Nervensystems?', 'Plexus myentericus (Auerbach) und Plexus submucosus (Meissner)']
   ],
   quiz: [
-    { q: 'Welcher Transmitter wird von postganglionären sympathischen Neuronen meist freigesetzt?', o: ['Acetylcholin', 'Noradrenalin', 'Dopamin', 'Serotonin'], a: 1 },
+    { q: 'Welcher Transmitter wird von postganglionären sympathischen Neuronen meist freigesetzt?', o: ['Noradrenalin', 'Acetylcholin', 'Dopamin', 'Serotonin'], a: 0 },
     { q: 'Was bewirkt der Parasympathikus am Herzen?', o: ['Frequenzsteigerung', 'Frequenzsenkung', 'Kraftsteigerung', 'keine Wirkung'], a: 1 },
-    { q: 'Wo liegen die präganglionären Neurone des Sympathikus?', o: ['Hirnstamm', 'Seitenhorn Th1–L2', 'Sakralmark S2–S4', 'Vorderhorn'], a: 1 },
-    { q: 'Welche Wirkung hat der Sympathikus auf die Bronchien?', o: ['Verengung', 'Erweiterung', 'Schleimbildung', 'keine'], a: 1 },
-    { q: 'Welcher Hirnnerv ist der Hauptnerv des Parasympathikus?', o: ['N. facialis', 'N. vagus', 'N. oculomotorius', 'N. glossopharyngeus'], a: 1 }
+    { q: 'Wo liegen die präganglionären Neurone des Sympathikus?', o: ['Hirnstamm', 'Sakralmark S2–S4', 'Seitenhorn Th1–L2', 'Vorderhorn'], a: 2 },
+    { q: 'Welche Wirkung hat der Sympathikus auf die Bronchien?', o: ['Verengung', 'Schleimbildung', 'keine', 'Erweiterung'], a: 3 },
+    { q: 'Welcher Hirnnerv ist der Hauptnerv des Parasympathikus?', o: ['N. vagus', 'N. facialis', 'N. oculomotorius', 'N. glossopharyngeus'], a: 0 }
   ],
   oral: [
     { q: 'Vergleichen Sie Aufbau und Wirkungen von Sympathikus und Parasympathikus!', a: 'Ursprung (thorakolumbal vs. kraniosakral), Lage der Ganglien, Faserlängen, Transmitter, Nebennierenmark · Wirkungstabelle (Pupille, Herz, Bronchien, Darm, Blase, Gefäße, Stoffwechsel) · enterisches NS · Physio: Reflextherapien/Head-Zonen, Entspannung.' }

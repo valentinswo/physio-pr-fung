@@ -116,10 +116,10 @@ Gelenkbeweglichkeit wird aus der Nullstellung gemessen und als **drei Zahlen** n
     { q: 'Um welche Achse erfolgt die Abduktion im Hüftgelenk?', o: ['Sagittale Achse', 'Transversale Achse', 'Longitudinale Achse', 'Frontosagittale Achse'], a: 0, e: 'Ab-/Adduktion erfolgt in der Frontalebene um die sagittale (FBL: sagittotransversale) Achse.' },
     { q: 'Welche Bezeichnung bedeutet „hohlhandwärts“?', o: ['dorsal', 'palmar', 'plantar', 'ulnar'], a: 1 },
     { q: 'Die FBL-Bezeichnung der Längsachse lautet …', o: ['frontotransversal', 'sagittotransversal', 'frontosagittal', 'transversosagittal'], a: 2, e: 'Die Längsachse liegt in der Schnittlinie von Frontal- und Sagittalebene → frontosagittal.' },
-    { q: 'Welche Ebene teilt den Körper in eine vordere und hintere Hälfte?', o: ['Medianebene', 'Frontalebene', 'Transversalebene', 'Sagittalebene'], a: 1 },
-    { q: 'Was ist korrekt über den Truncus im weiteren Sinne?', o: ['Er umfasst nur Thorax und Abdomen', 'Er umfasst Caput, Collum und Truncus i. e. S.', 'Er umfasst Rumpf und Extremitäten', 'Er ist identisch mit dem Dorsum'], a: 1 },
+    { q: 'Welche Ebene teilt den Körper in eine vordere und hintere Hälfte?', o: ['Medianebene', 'Transversalebene', 'Sagittalebene', 'Frontalebene'], a: 3 },
+    { q: 'Was ist korrekt über den Truncus im weiteren Sinne?', o: ['Er umfasst Caput, Collum und Truncus i. e. S.', 'Er umfasst nur Thorax und Abdomen', 'Er umfasst Rumpf und Extremitäten', 'Er ist identisch mit dem Dorsum'], a: 0 },
     { q: 'Ein Ellenbogen wird mit 5–0–140° gemessen. Was bedeutet die 5?', o: ['5° Streckdefizit', '5° Überstreckung (Hyperextension)', '5° Flexion in Nullstellung', 'Messfehler'], a: 1, e: 'Die erste Zahl steht für die Bewegung weg vom Körper bzw. Extension; 5° über die Nullstellung hinaus = Hyperextension.' },
-    { q: '„Fußrückenwärts“ heißt anatomisch …', o: ['plantar', 'dorsal', 'tibial', 'fibular'], a: 1 }
+    { q: '„Fußrückenwärts“ heißt anatomisch …', o: ['plantar', 'tibial', 'dorsal', 'fibular'], a: 2 }
   ],
   oral: [
     { q: 'Erläutern Sie die Hauptebenen und -achsen des Körpers und ordnen Sie Bewegungen zu – in anatomischer und FBL-Sprache!', a: `- Sagittalebene + transversale (frontotransversale) Achse → Flexion/Extension
@@ -210,13 +210,13 @@ Nur in Keimzellen: **zwei Teilungen** → **4 haploide Zellen** (n = 23), geneti
     ['Wo wird die genetische Information gespeichert?', 'In der DNA des Zellkerns (Chromatin/Chromosomen), kleiner Teil in Mitochondrien']
   ],
   quiz: [
-    { q: 'In welcher Phase des Zellzyklus wird die DNA verdoppelt?', o: ['G1', 'S', 'G2', 'Metaphase'], a: 1 },
-    { q: 'Welche Organellen sind in Skelettmuskelzellen besonders zahlreich?', o: ['Lysosomen', 'Peroxisomen', 'Mitochondrien', 'Zentriolen'], a: 2 },
+    { q: 'In welcher Phase des Zellzyklus wird die DNA verdoppelt?', o: ['G1', 'G2', 'Metaphase', 'S'], a: 3 },
+    { q: 'Welche Organellen sind in Skelettmuskelzellen besonders zahlreich?', o: ['Mitochondrien', 'Lysosomen', 'Peroxisomen', 'Zentriolen'], a: 0 },
     { q: 'In welcher Mitosephase liegen die Chromosomen in der Äquatorialebene?', o: ['Prophase', 'Metaphase', 'Anaphase', 'Telophase'], a: 1 },
     { q: 'Wie wird die genetische Information bei der Mitose auf die Tochterzellen verteilt?', o: ['halbiert', 'identisch', 'zufällig neu kombiniert', 'gar nicht'], a: 1 },
     { q: 'Welcher Transport benötigt ATP?', o: ['Osmose', 'Diffusion von O₂', 'Na⁺/K⁺-Pumpe', 'erleichterte Diffusion'], a: 2 },
-    { q: 'Wo findet die Translation statt?', o: ['Im Zellkern', 'An den Ribosomen', 'Im Golgi-Apparat', 'In den Lysosomen'], a: 1 },
-    { q: 'Wie viele Chromosomen hat eine menschliche Eizelle nach der Meiose?', o: ['46', '23', '92', '22'], a: 1 }
+    { q: 'Wo findet die Translation statt?', o: ['Im Zellkern', 'Im Golgi-Apparat', 'In den Lysosomen', 'An den Ribosomen'], a: 3 },
+    { q: 'Wie viele Chromosomen hat eine menschliche Eizelle nach der Meiose?', o: ['23', '46', '92', '22'], a: 0 }
   ],
   oral: [
     { q: 'Beschreiben Sie den Aufbau einer Zelle und die Funktion ihrer wichtigsten Organellen!', a: 'Membran (Lipiddoppelschicht, Proteine, Glykokalyx) – Zytoplasma – Kern mit Nucleolus; Ribosomen, raues/glattes ER, Golgi, Mitochondrien, Lysosomen, Peroxisomen, Zytoskelett, Zentriolen – je mit Funktion (siehe Tabelle). Bezug: Muskelzelle = viele Mitochondrien + sarkoplasmatisches Retikulum.' }
@@ -304,13 +304,13 @@ Bestehen aus **Zellen** (ortsständig: Fibroblasten, Chondrozyten, Osteozyten; m
     ['Wo kommt Baufett vor?', 'z. B. Fußsohle, Gesäß, Fettkörper der Gelenke (Corpus adiposum) – mechanisches Polster']
   ],
   quiz: [
-    { q: 'Aus welchem Knorpel bestehen die Menisken?', o: ['hyaliner Knorpel', 'elastischer Knorpel', 'Faserknorpel', 'retikulärer Knorpel'], a: 2 },
-    { q: 'Welches Epithel kleidet die Blutgefäße aus?', o: ['mehrschichtig unverhorntes Plattenepithel', 'Endothel (einschichtiges Plattenepithel)', 'Übergangsepithel', 'hochprismatisches Epithel'], a: 1 },
-    { q: 'Welche Aussage zum Gelenkknorpel ist richtig?', o: ['Er wird über Gefäße aus dem Perichondrium versorgt', 'Er wird durch Diffusion aus der Synovia ernährt', 'Er besteht aus elastischem Knorpel', 'Er regeneriert sehr gut'], a: 1, e: 'Gelenkknorpel = hyalin, ohne Perichondrium; Ernährung durch Diffusion, gefördert durch Wechsel von Be- und Entlastung.' },
-    { q: 'Welche Zellen bauen Knochen ab?', o: ['Osteoblasten', 'Osteozyten', 'Osteoklasten', 'Chondroblasten'], a: 2 },
+    { q: 'Aus welchem Knorpel bestehen die Menisken?', o: ['hyaliner Knorpel', 'Faserknorpel', 'elastischer Knorpel', 'retikulärer Knorpel'], a: 1 },
+    { q: 'Welches Epithel kleidet die Blutgefäße aus?', o: ['mehrschichtig unverhorntes Plattenepithel', 'Übergangsepithel', 'Endothel (einschichtiges Plattenepithel)', 'hochprismatisches Epithel'], a: 2 },
+    { q: 'Welche Aussage zum Gelenkknorpel ist richtig?', o: ['Er wird über Gefäße aus dem Perichondrium versorgt', 'Er besteht aus elastischem Knorpel', 'Er regeneriert sehr gut', 'Er wird durch Diffusion aus der Synovia ernährt'], a: 3, e: 'Gelenkknorpel = hyalin, ohne Perichondrium; Ernährung durch Diffusion, gefördert durch Wechsel von Be- und Entlastung.' },
+    { q: 'Welche Zellen bauen Knochen ab?', o: ['Osteoklasten', 'Osteoblasten', 'Osteozyten', 'Chondroblasten'], a: 0 },
     { q: 'Welche Fasern verleihen dem Lig. flavum seine Eigenschaft?', o: ['Kollagenfasern Typ I', 'Elastische Fasern', 'Retikuläre Fasern', 'Myofibrillen'], a: 1 },
-    { q: 'Der zentrale Kanal eines Osteons heißt …', o: ['Volkmann-Kanal', 'Havers-Kanal', 'Canaliculus', 'Markhöhle'], a: 1 },
-    { q: 'Welches Gewebe bildet die Epiphysenfuge?', o: ['Faserknorpel', 'hyaliner Knorpel', 'straffes Bindegewebe', 'Geflechtknochen'], a: 1 }
+    { q: 'Der zentrale Kanal eines Osteons heißt …', o: ['Volkmann-Kanal', 'Canaliculus', 'Havers-Kanal', 'Markhöhle'], a: 2 },
+    { q: 'Welches Gewebe bildet die Epiphysenfuge?', o: ['Faserknorpel', 'straffes Bindegewebe', 'Geflechtknochen', 'hyaliner Knorpel'], a: 3 }
   ],
   oral: [
     { q: 'Definieren Sie „Gewebe“, nennen Sie die Grundgewebe und erläutern Sie die Knorpelarten mit Vorkommen!', a: 'Definition (Zellen + Interzellularsubstanz, gemeinsame Funktion) · 4 Grundgewebe · hyalin/elastisch/Faserknorpel mit Bau und Vorkommen · Bedeutung für Physio: Diffusionsernährung des Gelenkknorpels → dosierte Bewegung/Belastungswechsel fördert Ernährung.' }
@@ -393,11 +393,11 @@ Bündel von Axonen mit Hüllen: **Endoneurium** (um jedes Axon) → **Perineuriu
     ['Aufgaben der Astrozyten?', 'Blut-Hirn-Schranke, Stoffwechsel/Ionenhaushalt, Narbenbildung (Glianarbe)']
   ],
   quiz: [
-    { q: 'Welches Merkmal ist typisch für Herzmuskulatur?', o: ['randständige Kerne', 'Glanzstreifen', 'fehlende Querstreifung', 'willkürliche Steuerung'], a: 1 },
-    { q: 'Welche Struktur bleibt bei der Kontraktion gleich lang?', o: ['I-Bande', 'H-Zone', 'A-Bande', 'Sarkomer'], a: 2 },
+    { q: 'Welches Merkmal ist typisch für Herzmuskulatur?', o: ['Glanzstreifen', 'randständige Kerne', 'fehlende Querstreifung', 'willkürliche Steuerung'], a: 0 },
+    { q: 'Welche Struktur bleibt bei der Kontraktion gleich lang?', o: ['I-Bande', 'A-Bande', 'H-Zone', 'Sarkomer'], a: 1 },
     { q: 'Welche Zellen bilden die Myelinscheide im peripheren Nervensystem?', o: ['Oligodendrozyten', 'Astrozyten', 'Schwann-Zellen', 'Mikroglia'], a: 2 },
-    { q: 'Welcher Muskel besteht überwiegend aus Typ-I-Fasern?', o: ['M. soleus', 'M. gastrocnemius', 'M. biceps brachii', 'M. triceps brachii'], a: 0, e: 'Der M. soleus ist ein tonischer Haltemuskel mit hohem Anteil langsamer, ausdauernder Fasern.' },
-    { q: 'Wie wird die Erregung entlang einer markhaltigen Faser geleitet?', o: ['kontinuierlich', 'saltatorisch', 'elektrotonisch ohne AP', 'chemisch'], a: 1 },
+    { q: 'Welcher Muskel besteht überwiegend aus Typ-I-Fasern?', o: ['M. gastrocnemius', 'M. biceps brachii', 'M. triceps brachii', 'M. soleus'], a: 3, e: 'Der M. soleus ist ein tonischer Haltemuskel mit hohem Anteil langsamer, ausdauernder Fasern.' },
+    { q: 'Wie wird die Erregung entlang einer markhaltigen Faser geleitet?', o: ['saltatorisch', 'kontinuierlich', 'elektrotonisch ohne AP', 'chemisch'], a: 0 },
     { q: 'Was löst die Querbrückenbildung direkt aus?', o: ['Na⁺-Einstrom in die Zelle', 'Ca²⁺-Bindung an Troponin', 'K⁺-Ausstrom', 'ATP-Mangel'], a: 1 }
   ],
   oral: [
@@ -480,13 +480,13 @@ PHYSIO.topic({
     ['Markhöhle – anatomisch und Inhalt beim Erwachsenen?', 'Cavitas medullaris; gelbes Fettmark (rotes Mark v. a. in Spongiosa platter/kurzer Knochen)']
   ],
   quiz: [
-    { q: 'Zu welcher Knochenform gehört die Fibula?', o: ['Ossa brevia', 'Ossa longa', 'Ossa plana', 'Ossa irregularia'], a: 1 },
-    { q: 'Zu welcher Knochenform gehört das Sternum?', o: ['Ossa plana', 'Ossa longa', 'Ossa pneumatica', 'Ossa sesamoidea'], a: 0 },
-    { q: 'Welche Schicht ermöglicht das Dickenwachstum des Knochens?', o: ['Endost', 'Stratum fibrosum', 'Stratum osteogenicum', 'Epiphysenfuge'], a: 2 },
+    { q: 'Zu welcher Knochenform gehört die Fibula?', o: ['Ossa brevia', 'Ossa plana', 'Ossa longa', 'Ossa irregularia'], a: 2 },
+    { q: 'Zu welcher Knochenform gehört das Sternum?', o: ['Ossa longa', 'Ossa pneumatica', 'Ossa sesamoidea', 'Ossa plana'], a: 3 },
+    { q: 'Welche Schicht ermöglicht das Dickenwachstum des Knochens?', o: ['Stratum osteogenicum', 'Endost', 'Stratum fibrosum', 'Epiphysenfuge'], a: 0 },
     { q: 'Welcher Knochen ist ein Sesambein?', o: ['Os scaphoideum', 'Patella', 'Talus', 'Os hamatum'], a: 1 },
     { q: 'Wie entsteht das Schädeldach?', o: ['enchondral', 'perichondral', 'desmal', 'apophysär'], a: 2 },
-    { q: 'Wo liegt die Wachstumszone (Längenwachstum) des Röhrenknochens?', o: ['Diaphyse', 'Epiphysenfuge/Metaphyse', 'Markhöhle', 'Periost'], a: 1 },
-    { q: 'Was ist richtig über das Periost?', o: ['Es überzieht auch die Gelenkflächen', 'Es ist schmerzunempfindlich', 'Es ist reich an Nerven und Gefäßen', 'Es kommt nur im Kindesalter vor'], a: 2 }
+    { q: 'Wo liegt die Wachstumszone (Längenwachstum) des Röhrenknochens?', o: ['Diaphyse', 'Markhöhle', 'Periost', 'Epiphysenfuge/Metaphyse'], a: 3 },
+    { q: 'Was ist richtig über das Periost?', o: ['Es ist reich an Nerven und Gefäßen', 'Es überzieht auch die Gelenkflächen', 'Es ist schmerzunempfindlich', 'Es kommt nur im Kindesalter vor'], a: 0 }
   ],
   oral: [
     { q: 'Erläutern Sie den makroskopischen und mikroskopischen Aufbau eines Röhrenknochens am Beispiel des Femurs!', a: 'Gliederung Epi-/Meta-/Diaphyse, Apophysen (Trochanter major/minor) · Compacta/Spongiosa mit Trajektorien (Schenkelhals) · Periost (2 Schichten), Endost, Markhöhle · Osteon · Wachstum (Epiphysenfuge, Periost) · funktionelle Anpassung/Zuggurtung (Tractus iliotibialis).' }
@@ -589,11 +589,11 @@ Sonderform: **Drehscharniergelenk** (Trochoginglymus) – Kniegelenk (Flexion/Ex
   quiz: [
     { q: 'Welches Gewebe verbindet die Knochen bei einer Synchondrose?', o: ['Faserknorpel', 'hyaliner Knorpel', 'straffes Bindegewebe', 'Knochen'], a: 1 },
     { q: 'Die Symphysis pubica ist eine …', o: ['Syndesmose', 'Synchondrose aus hyalinem Knorpel', 'Symphyse aus Faserknorpel', 'Diarthrose'], a: 2 },
-    { q: 'Welches Gelenk ist ein Eigelenk?', o: ['Art. humeroulnaris', 'Art. radiocarpalis', 'Art. carpometacarpalis pollicis', 'Art. coxae'], a: 1 },
-    { q: 'Was gehört NICHT zu den obligaten Bauelementen eines echten Gelenks?', o: ['Gelenkkapsel', 'Gelenkhöhle', 'Meniscus', 'Gelenkflächen'], a: 2 },
+    { q: 'Welches Gelenk ist ein Eigelenk?', o: ['Art. humeroulnaris', 'Art. carpometacarpalis pollicis', 'Art. coxae', 'Art. radiocarpalis'], a: 3 },
+    { q: 'Was gehört NICHT zu den obligaten Bauelementen eines echten Gelenks?', o: ['Meniscus', 'Gelenkkapsel', 'Gelenkhöhle', 'Gelenkflächen'], a: 0 },
     { q: 'Welche Hilfseinrichtung vergrößert die Gelenkpfanne?', o: ['Bursa', 'Labrum articulare', 'Discus', 'Corpus adiposum'], a: 1 },
-    { q: 'Wie viele Freiheitsgrade hat ein Sattelgelenk?', o: ['1', '2', '3', 'keine'], a: 1 },
-    { q: 'Was ist die wichtigste Ernährungsquelle des Gelenkknorpels?', o: ['Periost', 'Perichondrium', 'Synovia', 'Knochenmark'], a: 2 },
+    { q: 'Wie viele Freiheitsgrade hat ein Sattelgelenk?', o: ['1', '3', '2', 'keine'], a: 2 },
+    { q: 'Was ist die wichtigste Ernährungsquelle des Gelenkknorpels?', o: ['Periost', 'Perichondrium', 'Knochenmark', 'Synovia'], a: 3 },
     { q: 'Bewegt sich der konvexe Gelenkpartner, so gleitet er …', o: ['gleichsinnig zur Schaftbewegung', 'gegensinnig zur Schaftbewegung', 'gar nicht', 'nur rotatorisch'], a: 1 }
   ],
   oral: [
@@ -692,13 +692,13 @@ Maximale Kraft bei **mittlerer Vordehnung** (optimale Überlappung von Aktin und
     ['Was ist ein Hypomochlion?', 'Umlenkpunkt einer Sehne (z. B. Malleolus medialis für M. tibialis posterior)']
   ],
   quiz: [
-    { q: 'Welcher Muskel ist vielfach gefiedert?', o: ['M. biceps brachii', 'M. deltoideus', 'M. sartorius', 'M. rectus abdominis'], a: 1 },
+    { q: 'Welcher Muskel ist vielfach gefiedert?', o: ['M. deltoideus', 'M. biceps brachii', 'M. sartorius', 'M. rectus abdominis'], a: 0 },
     { q: 'Was beschreibt die passive Insuffizienz?', o: ['zu geringe Verkürzungsfähigkeit eines eingelenkigen Muskels', 'zu geringe Dehnfähigkeit eines mehrgelenkigen Muskels', 'Lähmung durch Nervenschaden', 'Muskelkrampf'], a: 1 },
     { q: 'Beim langsamen Hinsetzen arbeitet der M. quadriceps …', o: ['konzentrisch', 'exzentrisch', 'isometrisch', 'gar nicht'], a: 1 },
-    { q: 'Welcher Muskel gilt nach Janda als tonisch (verkürzungsgefährdet)?', o: ['M. gluteus maximus', 'M. iliopsoas', 'M. serratus anterior', 'M. vastus medialis'], a: 1 },
-    { q: 'Eine Wippe mit Drehpunkt in der Mitte ist ein …', o: ['einarmiger Hebel', 'zweiarmiger Hebel', 'Winkelhebel', 'Flaschenzug'], a: 1 },
-    { q: 'Ein Muskel mit großem physiologischem Querschnitt ist vor allem …', o: ['schnell', 'kräftig', 'dehnfähig', 'ausdauernd'], a: 1 },
-    { q: 'Was versteht man unter reverse action?', o: ['Umkehr von Punctum fixum und mobile', 'exzentrische Arbeit', 'reziproke Hemmung', 'Muskelkrampf'], a: 0 }
+    { q: 'Welcher Muskel gilt nach Janda als tonisch (verkürzungsgefährdet)?', o: ['M. gluteus maximus', 'M. serratus anterior', 'M. iliopsoas', 'M. vastus medialis'], a: 2 },
+    { q: 'Eine Wippe mit Drehpunkt in der Mitte ist ein …', o: ['einarmiger Hebel', 'Winkelhebel', 'Flaschenzug', 'zweiarmiger Hebel'], a: 3 },
+    { q: 'Ein Muskel mit großem physiologischem Querschnitt ist vor allem …', o: ['kräftig', 'schnell', 'dehnfähig', 'ausdauernd'], a: 0 },
+    { q: 'Was versteht man unter reverse action?', o: ['exzentrische Arbeit', 'Umkehr von Punctum fixum und mobile', 'reziproke Hemmung', 'Muskelkrampf'], a: 1 }
   ],
   oral: [
     { q: 'Erklären Sie aktive und passive Insuffizienz an je einem Beispiel und ihre Bedeutung für die Physiotherapie!', a: 'Def. jeweils mehrgelenkige Muskeln · aktiv: Faustschluss bei Handgelenksflexion, Kniebeugung durch Ischiocrurale bei maximaler Hüftextension · passiv: Langsitz/Straight-Leg-Raise (Ischiocrurale), Rectus femoris bei Knieflexion in Hüftextension (Ely-Test) · Bedeutung: Muskellängentests, Dehnstellungen, Tenodeseeffekt bei Tetraplegie.' }

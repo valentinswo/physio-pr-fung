@@ -65,11 +65,11 @@ Augenhöhle (Orbita, Fettkörper), **Augenlider** (M. orbicularis oculi – N. V
     ['Glaukom vs. Katarakt?', 'Glaukom: Augeninnendruck ↑ (Kammerwasserabfluss gestört) · Katarakt: Linsentrübung']
   ],
   quiz: [
-    { q: 'Wo liegt die Stelle des schärfsten Sehens?', o: ['Papille', 'Fovea centralis', 'Ora serrata', 'Iris'], a: 1 },
+    { q: 'Wo liegt die Stelle des schärfsten Sehens?', o: ['Fovea centralis', 'Papille', 'Ora serrata', 'Iris'], a: 0 },
     { q: 'Ein Hypophysentumor drückt auf das Chiasma. Welcher Ausfall?', o: ['homonyme Hemianopsie', 'bitemporale Hemianopsie', 'einseitige Blindheit', 'Doppelbilder'], a: 1 },
-    { q: 'Welcher Muskel wird vom N. abducens innerviert?', o: ['M. rectus medialis', 'M. rectus lateralis', 'M. obliquus superior', 'M. levator palpebrae'], a: 1 },
-    { q: 'Bei der Akkommodation auf die Nähe …', o: ['erschlafft der M. ciliaris', 'kontrahiert der M. ciliaris', 'flacht die Linse ab', 'erweitert sich die Pupille'], a: 1 },
-    { q: 'Welche Schicht gehört zur mittleren Augenhaut?', o: ['Sklera', 'Cornea', 'Choroidea', 'Retina'], a: 2 }
+    { q: 'Welcher Muskel wird vom N. abducens innerviert?', o: ['M. rectus medialis', 'M. obliquus superior', 'M. rectus lateralis', 'M. levator palpebrae'], a: 2 },
+    { q: 'Bei der Akkommodation auf die Nähe …', o: ['erschlafft der M. ciliaris', 'flacht die Linse ab', 'erweitert sich die Pupille', 'kontrahiert der M. ciliaris'], a: 3 },
+    { q: 'Welche Schicht gehört zur mittleren Augenhaut?', o: ['Choroidea', 'Sklera', 'Cornea', 'Retina'], a: 0 }
   ],
   oral: [
     { q: 'Beschreiben Sie Aufbau des Auges und Verlauf der Sehbahn mit typischen Ausfällen!', a: 'Schichten mit Anteilen · lichtbrechender Apparat, Akkommodation, Pupille · Retina (Stäbchen/Zapfen, Fovea, Papille) · Sehbahn mit Kreuzung · Ausfälle (Opticus, Chiasma, Tractus/Sehrinde) · Augenmuskeln und Innervation · Schutzeinrichtungen.' }
@@ -136,11 +136,11 @@ Ziel: **stabiles Bild auf der Netzhaut** und **aufrechte Kopf- und Körperhaltun
     ['Was ist BPLS?', 'benigner paroxysmaler Lagerungsschwindel – Otolithen im Bogengang; Therapie Befreiungsmanöver']
   ],
   quiz: [
-    { q: 'Welcher Teil des Vestibularapparats registriert Drehbeschleunigungen?', o: ['Utriculus', 'Sacculus', 'Bogengänge', 'Cochlea'], a: 2 },
+    { q: 'Welcher Teil des Vestibularapparats registriert Drehbeschleunigungen?', o: ['Utriculus', 'Bogengänge', 'Sacculus', 'Cochlea'], a: 1 },
     { q: 'Welches Gehörknöchelchen sitzt im ovalen Fenster?', o: ['Hammer', 'Amboss', 'Steigbügel', 'keines'], a: 2 },
     { q: 'Beim vestibulookulären Reflex bewegen sich die Augen …', o: ['in Richtung der Kopfbewegung', 'entgegengesetzt zur Kopfbewegung', 'gar nicht', 'nur nach oben'], a: 1 },
-    { q: 'Über welche Bahn wirkt das Gleichgewichtsorgan auf die Rumpf- und Beinmuskulatur?', o: ['Tractus corticospinalis', 'Tractus vestibulospinalis', 'Tractus spinothalamicus', 'Fasciculus gracilis'], a: 1 },
-    { q: 'Wo liegen die Gleichgewichts- und Hörorgane?', o: ['Os sphenoidale', 'Felsenbein (Os temporale)', 'Os occipitale', 'Os ethmoidale'], a: 1 }
+    { q: 'Über welche Bahn wirkt das Gleichgewichtsorgan auf die Rumpf- und Beinmuskulatur?', o: ['Tractus corticospinalis', 'Tractus spinothalamicus', 'Fasciculus gracilis', 'Tractus vestibulospinalis'], a: 3 },
+    { q: 'Wo liegen die Gleichgewichts- und Hörorgane?', o: ['Felsenbein (Os temporale)', 'Os sphenoidale', 'Os occipitale', 'Os ethmoidale'], a: 0 }
   ],
   oral: [
     { q: 'Erläutern Sie das Zusammenspiel von Augenmuskeln, Halsmuskeln und Gleichgewichtsorgan!', a: 'Aufbau Vestibularapparat (Bogengänge: Drehung; Makulaorgane: Linear/Schwerkraft) · N. vestibularis → Vestibulariskerne · VOR (Augenmuskelkerne III, IV, VI, Nystagmus) · vestibulospinaler/-kollischer Reflex (Halsmuskeln, Extensoren) · Nackenpropriozeption (Suboccipitales) · Kleinhirn · Physio: Gleichgewichtstraining, zervikogener Schwindel, BPLS.' }
@@ -185,8 +185,8 @@ PHYSIO.topic({
   ],
   quiz: [
     { q: 'Welcher Nerv vermittelt den Geschmack im hinteren Zungendrittel?', o: ['N. facialis', 'N. glossopharyngeus', 'N. hypoglossus', 'N. trigeminus'], a: 1 },
-    { q: 'Durch welche Struktur ziehen die Riechfäden?', o: ['Canalis opticus', 'Lamina cribrosa', 'Foramen rotundum', 'Foramen ovale'], a: 1 },
-    { q: 'Welche Zungenpapillen dienen v. a. dem Tastsinn?', o: ['Wallpapillen', 'Pilzpapillen', 'Fadenpapillen', 'Blätterpapillen'], a: 2 }
+    { q: 'Durch welche Struktur ziehen die Riechfäden?', o: ['Canalis opticus', 'Foramen rotundum', 'Lamina cribrosa', 'Foramen ovale'], a: 2 },
+    { q: 'Welche Zungenpapillen dienen v. a. dem Tastsinn?', o: ['Wallpapillen', 'Pilzpapillen', 'Blätterpapillen', 'Fadenpapillen'], a: 3 }
   ],
   oral: [
     { q: 'Beschreiben Sie Geruchs- und Geschmacksorgan mit Innervation!', a: 'Riechschleimhaut, Riechzellen (primär, regenerativ), Nn. olfactorii, Lamina cribrosa, Bulbus, limbische Verbindung · Geschmacksknospen, Papillen, 5 Qualitäten · Innervation VII/IX/X + V3 (Sensibilität) + XII (Motorik).' }
@@ -265,10 +265,10 @@ von innen nach außen:
   ],
   quiz: [
     { q: 'Welche Schicht der Haut ist gefäßfrei?', o: ['Epidermis', 'Stratum papillare', 'Stratum reticulare', 'Subcutis'], a: 0 },
-    { q: 'Welcher Rezeptor registriert Vibration?', o: ['Merkel-Zelle', 'Meissner-Körperchen', 'Vater-Pacini-Körperchen', 'freie Nervenendigung'], a: 2 },
+    { q: 'Welcher Rezeptor registriert Vibration?', o: ['Merkel-Zelle', 'Vater-Pacini-Körperchen', 'Meissner-Körperchen', 'freie Nervenendigung'], a: 1 },
     { q: 'In welcher Epidermisschicht finden Zellteilungen statt?', o: ['Stratum corneum', 'Stratum granulosum', 'Stratum basale', 'Stratum lucidum'], a: 2 },
-    { q: 'Welches Epithel bildet die Epidermis?', o: ['einschichtiges Plattenepithel', 'mehrschichtig verhorntes Plattenepithel', 'Übergangsepithel', 'Flimmerepithel'], a: 1 },
-    { q: 'Das Stratum lucidum kommt vor …', o: ['überall', 'nur an Handflächen und Fußsohlen', 'nur im Gesicht', 'nur an behaarter Haut'], a: 1 }
+    { q: 'Welches Epithel bildet die Epidermis?', o: ['einschichtiges Plattenepithel', 'Übergangsepithel', 'Flimmerepithel', 'mehrschichtig verhorntes Plattenepithel'], a: 3 },
+    { q: 'Das Stratum lucidum kommt vor …', o: ['nur an Handflächen und Fußsohlen', 'überall', 'nur im Gesicht', 'nur an behaarter Haut'], a: 0 }
   ],
   oral: [
     { q: 'Beschreiben Sie Aufbau und Funktionen der Haut und ihre Bedeutung für die Physiotherapie!', a: 'Funktionen · Epidermis (Schichten, Zellen, Erneuerung) · Dermis (papillare/reticulare, Spaltlinien) · Subcutis · Rezeptoren mit Lage und Qualität · Anhangsgebilde · Physio: Massage/Reflexzonen, Dekubitus, Narben, Wundheilung, Sensibilitätsprüfung.' }

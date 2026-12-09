@@ -89,10 +89,10 @@ PHYSIO.topic({
     ['Wo setzt das Lig. coracoclaviculare an der Clavicula an?', 'Tuberculum conoideum (Lig. conoideum) und Linea trapezoidea (Lig. trapezoideum)']
   ],
   quiz: [
-    { q: 'Welche Struktur liegt NICHT an der Scapula?', o: ['Acromion', 'Processus coracoideus', 'Tuberculum majus', 'Cavitas glenoidalis'], a: 2 },
+    { q: 'Welche Struktur liegt NICHT an der Scapula?', o: ['Tuberculum majus', 'Acromion', 'Processus coracoideus', 'Cavitas glenoidalis'], a: 0 },
     { q: 'Welcher Nerv ist bei einer Humerusschaftfraktur besonders gefährdet?', o: ['N. ulnaris', 'N. radialis', 'N. medianus', 'N. musculocutaneus'], a: 1 },
     { q: 'Welcher Handwurzelknochen gehört zur distalen Reihe?', o: ['Os lunatum', 'Os triquetrum', 'Os capitatum', 'Os pisiforme'], a: 2 },
-    { q: 'An der Crista tuberculi minoris setzt an:', o: ['M. pectoralis major', 'M. latissimus dorsi', 'M. deltoideus', 'M. supraspinatus'], a: 1 },
+    { q: 'An der Crista tuberculi minoris setzt an:', o: ['M. pectoralis major', 'M. deltoideus', 'M. supraspinatus', 'M. latissimus dorsi'], a: 3 },
     { q: 'Das Olecranon gehört zur …', o: ['Ulna', 'Radius', 'Humerus', 'Scapula'], a: 0 },
     { q: 'Welcher Knochen ist ein Sesambein der Hand?', o: ['Os hamatum', 'Os pisiforme', 'Os trapezoideum', 'Os scaphoideum'], a: 1 }
   ],
@@ -186,12 +186,12 @@ PHYSIO.topic({
     ['Painful Arc?', 'Schmerz zwischen ca. 60 und 120° Abduktion bei subakromialer Enge']
   ],
   quiz: [
-    { q: 'Welches Band ist der Hauptstabilisator des ACG in vertikaler Richtung?', o: ['Lig. acromioclaviculare', 'Lig. coracoclaviculare', 'Lig. coracoacromiale', 'Lig. costoclaviculare'], a: 1 },
+    { q: 'Welches Band ist der Hauptstabilisator des ACG in vertikaler Richtung?', o: ['Lig. acromioclaviculare', 'Lig. coracoacromiale', 'Lig. coracoclaviculare', 'Lig. costoclaviculare'], a: 2 },
     { q: 'Was gehört NICHT zum Schulterdach?', o: ['Acromion', 'Lig. coracoacromiale', 'Proc. coracoideus', 'Tuberculum majus'], a: 3 },
-    { q: 'Die Abduktion über 90° erfordert vor allem …', o: ['Innenrotation der Scapula', 'Außenrotation der Scapula', 'Depression der Clavicula', 'Retraktion des Schultergürtels'], a: 1 },
+    { q: 'Die Abduktion über 90° erfordert vor allem …', o: ['Außenrotation der Scapula', 'Innenrotation der Scapula', 'Depression der Clavicula', 'Retraktion des Schultergürtels'], a: 0 },
     { q: 'Welche Struktur zieht intraartikulär durch das Schultergelenk?', o: ['Supraspinatussehne', 'Caput longum m. bicipitis', 'Caput longum m. tricipitis', 'Lig. coracohumerale'], a: 1 },
-    { q: 'Das SCG ist funktionell ein …', o: ['Scharniergelenk', 'Kugelgelenk', 'Radgelenk', 'Amphiarthrose'], a: 1 },
-    { q: 'Was hemmt das Lig. coracohumerale vor allem?', o: ['Innenrotation', 'Außenrotation und Adduktion', 'Flexion', 'Elevation des Schultergürtels'], a: 1 }
+    { q: 'Das SCG ist funktionell ein …', o: ['Scharniergelenk', 'Radgelenk', 'Kugelgelenk', 'Amphiarthrose'], a: 2 },
+    { q: 'Was hemmt das Lig. coracohumerale vor allem?', o: ['Innenrotation', 'Flexion', 'Elevation des Schultergürtels', 'Außenrotation und Adduktion'], a: 3 }
   ],
   oral: [
     { q: 'Erläutern und demonstrieren Sie den funktionellen Aufbau des Schultergelenks inkl. Sicherung!', a: `- Gelenkpartner, Kugelgelenk, Flächenverhältnis 1:3–4, Labrum glenoidale
@@ -264,11 +264,11 @@ PHYSIO.topic({
     ['Welche Muskeln drehen die Scapula nach innen?', 'Rhomboidei, Levator scapulae, Pectoralis minor']
   ],
   quiz: [
-    { q: 'Welcher Nerv innerviert die Mm. rhomboidei?', o: ['N. accessorius', 'N. dorsalis scapulae', 'N. thoracicus longus', 'N. suprascapularis'], a: 1 },
+    { q: 'Welcher Nerv innerviert die Mm. rhomboidei?', o: ['N. dorsalis scapulae', 'N. accessorius', 'N. thoracicus longus', 'N. suprascapularis'], a: 0 },
     { q: 'Wo setzt der M. pectoralis minor an?', o: ['Acromion', 'Proc. coracoideus', 'Tuberculum minus', 'Clavicula'], a: 1 },
-    { q: 'Welcher Muskel bildet mit dem Serratus anterior eine Abduktions-Adduktions-Schlinge?', o: ['M. latissimus dorsi', 'Mm. rhomboidei', 'M. levator scapulae', 'M. subclavius'], a: 1 },
+    { q: 'Welcher Muskel bildet mit dem Serratus anterior eine Abduktions-Adduktions-Schlinge?', o: ['M. latissimus dorsi', 'M. levator scapulae', 'Mm. rhomboidei', 'M. subclavius'], a: 2 },
     { q: 'Welcher Muskel ist KEIN Außenrotator der Scapula?', o: ['Trapezius pars descendens', 'Trapezius pars ascendens', 'Serratus anterior pars inferior', 'Levator scapulae'], a: 3 },
-    { q: 'Welche Segmente bilden den N. thoracicus longus?', o: ['C3–C5', 'C5–C7', 'C8–Th1', 'C4–C5'], a: 1 },
+    { q: 'Welche Segmente bilden den N. thoracicus longus?', o: ['C5–C7', 'C3–C5', 'C8–Th1', 'C4–C5'], a: 0 },
     { q: 'Der Ursprung des M. levator scapulae liegt an …', o: ['den Proc. spinosi C1–C4', 'den Proc. transversi C1–C4', 'der Linea nuchae', 'der 1. Rippe'], a: 1 }
   ],
   oral: [
@@ -345,12 +345,12 @@ PHYSIO.topic({
     ['Was zieht durch die Trizepsspalte?', 'N. radialis und A. profunda brachii']
   ],
   quiz: [
-    { q: 'Welcher Muskel der Rotatorenmanschette setzt am Tuberculum minus an?', o: ['M. supraspinatus', 'M. infraspinatus', 'M. teres minor', 'M. subscapularis'], a: 3 },
-    { q: 'Welcher Nerv innerviert den M. teres minor?', o: ['N. suprascapularis', 'N. axillaris', 'N. subscapularis', 'N. thoracodorsalis'], a: 1 },
+    { q: 'Welcher Muskel der Rotatorenmanschette setzt am Tuberculum minus an?', o: ['M. supraspinatus', 'M. infraspinatus', 'M. subscapularis', 'M. teres minor'], a: 2 },
+    { q: 'Welcher Nerv innerviert den M. teres minor?', o: ['N. suprascapularis', 'N. subscapularis', 'N. thoracodorsalis', 'N. axillaris'], a: 3 },
     { q: 'Welcher Muskel ist der Hauptaußenrotator des Schultergelenks?', o: ['M. infraspinatus', 'M. teres major', 'M. deltoideus pars clavicularis', 'M. subscapularis'], a: 0 },
     { q: 'Der M. latissimus dorsi setzt an …', o: ['der Crista tuberculi majoris', 'der Crista tuberculi minoris', 'dem Tuberculum majus', 'der Tuberositas deltoidea'], a: 1 },
     { q: 'Welche Funktion hat der M. latissimus dorsi NICHT?', o: ['Extension', 'Adduktion', 'Außenrotation', 'Innenrotation'], a: 2 },
-    { q: 'Welche Struktur zieht durch die laterale Achsellücke?', o: ['N. radialis', 'N. axillaris', 'A. circumflexa scapulae', 'N. musculocutaneus'], a: 1 },
+    { q: 'Welche Struktur zieht durch die laterale Achsellücke?', o: ['N. radialis', 'A. circumflexa scapulae', 'N. musculocutaneus', 'N. axillaris'], a: 3 },
     { q: 'Welcher Muskel startet die Abduktion und zentriert den Humeruskopf?', o: ['M. supraspinatus', 'M. teres major', 'M. coracobrachialis', 'M. pectoralis major'], a: 0 }
   ],
   oral: [
@@ -436,12 +436,12 @@ Drei Teilgelenke in **einer gemeinsamen Gelenkkapsel**:
   ],
   quiz: [
     { q: 'Welcher Muskel beugt den Ellenbogen unabhängig von der Unterarmstellung?', o: ['M. biceps brachii', 'M. brachialis', 'M. brachioradialis', 'M. pronator teres'], a: 1 },
-    { q: 'Das Lig. collaterale radiale inseriert am …', o: ['Caput radii', 'Lig. anulare radii', 'Olecranon', 'Proc. coronoideus'], a: 1 },
-    { q: 'Welcher Nerv durchbohrt den M. supinator?', o: ['N. medianus', 'N. ulnaris', 'R. profundus n. radialis', 'N. musculocutaneus'], a: 2 },
-    { q: 'Die Art. radioulnaris proximalis ist ein …', o: ['Scharniergelenk', 'Radgelenk', 'Eigelenk', 'Sattelgelenk'], a: 1 },
-    { q: 'Wo setzt der M. triceps brachii an?', o: ['Proc. coronoideus', 'Tuberositas ulnae', 'Olecranon', 'Epicondylus lateralis'], a: 2 },
-    { q: 'Welcher Muskel ist KEIN Ellenbogenflexor?', o: ['M. brachioradialis', 'M. anconeus', 'M. brachialis', 'M. pronator teres'], a: 1 },
-    { q: 'Was begrenzt die Extension im Ellenbogengelenk knöchern?', o: ['Proc. coronoideus in Fossa coronoidea', 'Olecranon in Fossa olecrani', 'Caput radii', 'Lig. anulare'], a: 1 }
+    { q: 'Das Lig. collaterale radiale inseriert am …', o: ['Caput radii', 'Olecranon', 'Lig. anulare radii', 'Proc. coronoideus'], a: 2 },
+    { q: 'Welcher Nerv durchbohrt den M. supinator?', o: ['N. medianus', 'N. ulnaris', 'N. musculocutaneus', 'R. profundus n. radialis'], a: 3 },
+    { q: 'Die Art. radioulnaris proximalis ist ein …', o: ['Radgelenk', 'Scharniergelenk', 'Eigelenk', 'Sattelgelenk'], a: 0 },
+    { q: 'Wo setzt der M. triceps brachii an?', o: ['Proc. coronoideus', 'Olecranon', 'Tuberositas ulnae', 'Epicondylus lateralis'], a: 1 },
+    { q: 'Welcher Muskel ist KEIN Ellenbogenflexor?', o: ['M. brachioradialis', 'M. brachialis', 'M. anconeus', 'M. pronator teres'], a: 2 },
+    { q: 'Was begrenzt die Extension im Ellenbogengelenk knöchern?', o: ['Proc. coronoideus in Fossa coronoidea', 'Caput radii', 'Lig. anulare', 'Olecranon in Fossa olecrani'], a: 3 }
   ],
   oral: [
     { q: 'Erläutern und demonstrieren Sie den funktionellen Aufbau des Ellenbogengelenks!', a: 'Art. composita mit 3 Teilgelenken (Partner, Form, Bewegung) · gemeinsame Kapsel · Ligg. collateralia + Lig. anulare · Membrana interossea · NNM 10–0–150 / Pro-Sup 90–0–90 · Trägerwinkel · knöcherne Hemmung der Extension · Pro-/Supination über proximales + distales Radioulnargelenk.' },
@@ -525,10 +525,10 @@ PHYSIO.topic({
   ],
   quiz: [
     { q: 'Welche Knochen bilden mit dem Radius das proximale Handgelenk?', o: ['Scaphoid, Lunatum, Triquetrum', 'Scaphoid, Trapezium, Capitatum', 'Lunatum, Capitatum, Hamatum', 'Pisiforme, Triquetrum, Hamatum'], a: 0 },
-    { q: 'Wie viele Sehnen ziehen durch den Karpaltunnel?', o: ['4', '7', '9', '10'], a: 2 },
+    { q: 'Wie viele Sehnen ziehen durch den Karpaltunnel?', o: ['4', '9', '7', '10'], a: 1 },
     { q: 'Welcher Nerv wird beim Karpaltunnelsyndrom komprimiert?', o: ['N. ulnaris', 'N. radialis', 'N. medianus', 'N. musculocutaneus'], a: 2 },
-    { q: 'Das Daumensattelgelenk liegt zwischen …', o: ['Os scaphoideum und Os metacarpi I', 'Os trapezium und Os metacarpi I', 'Os trapezoideum und Os metacarpi II', 'Radius und Os scaphoideum'], a: 1 },
-    { q: 'Welche Stellung verhindert Kontrakturen der MCP-Gelenke bei Ruhigstellung?', o: ['MCP gestreckt', 'MCP gebeugt (ca. 70–90°)', 'Faustschluss', 'Hyperextension'], a: 1 },
+    { q: 'Das Daumensattelgelenk liegt zwischen …', o: ['Os scaphoideum und Os metacarpi I', 'Os trapezoideum und Os metacarpi II', 'Radius und Os scaphoideum', 'Os trapezium und Os metacarpi I'], a: 3 },
+    { q: 'Welche Stellung verhindert Kontrakturen der MCP-Gelenke bei Ruhigstellung?', o: ['MCP gebeugt (ca. 70–90°)', 'MCP gestreckt', 'Faustschluss', 'Hyperextension'], a: 0 },
     { q: 'Die Art. mediocarpalis liegt …', o: ['zwischen Radius und Carpus', 'zwischen proximaler und distaler Handwurzelreihe', 'zwischen Carpus und Metacarpus', 'zwischen Radius und Ulna'], a: 1 }
   ],
   oral: [
@@ -646,13 +646,13 @@ Sehnenplatte über dem Fingerrücken aus Sehne des M. extensor digitorum (Tractu
     ['Froment-Zeichen?', 'bei Ulnarisläsion: Ausfall des Adductor pollicis → Daumen-IP wird beim Festhalten eines Papiers durch den FPL gebeugt']
   ],
   quiz: [
-    { q: 'Welche Sehnen liegen im 1. Strecksehnenfach?', o: ['ECRL + ECRB', 'APL + EPB', 'EPL', 'ED + EI'], a: 1 },
-    { q: 'Welcher Muskel beugt das Fingerendgelenk?', o: ['M. flexor digitorum superficialis', 'M. flexor digitorum profundus', 'Mm. lumbricales', 'M. palmaris longus'], a: 1 },
-    { q: 'Welcher Nerv innerviert die Mm. interossei?', o: ['N. medianus', 'N. ulnaris', 'N. radialis', 'N. medianus und N. ulnaris'], a: 1 },
+    { q: 'Welche Sehnen liegen im 1. Strecksehnenfach?', o: ['ECRL + ECRB', 'EPL', 'APL + EPB', 'ED + EI'], a: 2 },
+    { q: 'Welcher Muskel beugt das Fingerendgelenk?', o: ['M. flexor digitorum superficialis', 'Mm. lumbricales', 'M. palmaris longus', 'M. flexor digitorum profundus'], a: 3 },
+    { q: 'Welcher Nerv innerviert die Mm. interossei?', o: ['N. ulnaris', 'N. medianus', 'N. radialis', 'N. medianus und N. ulnaris'], a: 0 },
     { q: 'Welche Funktion haben die Mm. lumbricales?', o: ['Flexion MCP und Flexion IP', 'Flexion MCP und Extension IP', 'Extension MCP und Flexion IP', 'nur Adduktion'], a: 1 },
-    { q: 'Wo setzt der M. extensor carpi radialis brevis an?', o: ['Basis MC II', 'Basis MC III', 'Basis MC V', 'Os scaphoideum'], a: 1 },
-    { q: 'Eine Krallenhand entsteht bei einer Läsion des …', o: ['N. radialis', 'N. medianus', 'N. ulnaris', 'N. axillaris'], a: 2 },
-    { q: 'Welcher Muskel ist für die Opposition des Daumens am wichtigsten und wie wird er innerviert?', o: ['M. adductor pollicis – N. ulnaris', 'M. opponens pollicis – N. medianus', 'M. abductor pollicis longus – N. radialis', 'M. flexor pollicis longus – N. ulnaris'], a: 1 }
+    { q: 'Wo setzt der M. extensor carpi radialis brevis an?', o: ['Basis MC II', 'Basis MC V', 'Basis MC III', 'Os scaphoideum'], a: 2 },
+    { q: 'Eine Krallenhand entsteht bei einer Läsion des …', o: ['N. radialis', 'N. medianus', 'N. axillaris', 'N. ulnaris'], a: 3 },
+    { q: 'Welcher Muskel ist für die Opposition des Daumens am wichtigsten und wie wird er innerviert?', o: ['M. opponens pollicis – N. medianus', 'M. adductor pollicis – N. ulnaris', 'M. abductor pollicis longus – N. radialis', 'M. flexor pollicis longus – N. ulnaris'], a: 0 }
   ],
   oral: [
     { q: 'Demonstrieren und erläutern Sie die Muskulatur für die Dorsalextension im Handgelenk mit U/A/I und weiteren Funktionen!', a: 'ECRL (Crista supracond. lat. → MC II; + Radialabd., Ellenbogenflex.), ECRB (Epicondylus lat. → MC III), ECU (Epicondylus lat./Ulna → MC V; + Ulnarabd.), Hilfsmuskeln ED, EDM, EI, EPL · alle N. radialis · Sehnenfächer · Klinik: Fallhand, Epicondylitis lateralis.' },
@@ -745,13 +745,13 @@ Oberflächliche und tiefe Lymphgefäße → Nodi lymphoidei cubitales → **axil
     ['Wohin drainiert die Lymphe des Arms?', 'in die axillären Lymphknoten']
   ],
   quiz: [
-    { q: 'Aus welchem Fasciculus stammt der N. axillaris?', o: ['lateralis', 'medialis', 'posterior', 'Truncus superior direkt'], a: 2 },
-    { q: 'Welcher Nerv zieht durch den M. coracobrachialis?', o: ['N. medianus', 'N. musculocutaneus', 'N. radialis', 'N. axillaris'], a: 1 },
-    { q: 'Welche Segmente sind bei der Erb-Lähmung betroffen?', o: ['C3–C4', 'C5–C6', 'C7', 'C8–Th1'], a: 1 },
-    { q: 'Die A. axillaris wird zur A. brachialis am Unterrand des …', o: ['M. pectoralis minor', 'M. teres major', 'der 1. Rippe', 'M. deltoideus'], a: 1 },
-    { q: 'Welche Struktur bildet die hintere Wand der Achselhöhle?', o: ['M. serratus anterior', 'M. pectoralis minor', 'M. subscapularis', 'M. coracobrachialis'], a: 2 },
+    { q: 'Aus welchem Fasciculus stammt der N. axillaris?', o: ['lateralis', 'posterior', 'medialis', 'Truncus superior direkt'], a: 1 },
+    { q: 'Welcher Nerv zieht durch den M. coracobrachialis?', o: ['N. medianus', 'N. radialis', 'N. musculocutaneus', 'N. axillaris'], a: 2 },
+    { q: 'Welche Segmente sind bei der Erb-Lähmung betroffen?', o: ['C3–C4', 'C7', 'C8–Th1', 'C5–C6'], a: 3 },
+    { q: 'Die A. axillaris wird zur A. brachialis am Unterrand des …', o: ['M. teres major', 'M. pectoralis minor', 'der 1. Rippe', 'M. deltoideus'], a: 0 },
+    { q: 'Welche Struktur bildet die hintere Wand der Achselhöhle?', o: ['M. serratus anterior', 'M. subscapularis', 'M. pectoralis minor', 'M. coracobrachialis'], a: 1 },
     { q: 'Welcher Nerv versorgt sensibel den Kleinfinger?', o: ['N. medianus', 'N. radialis', 'N. ulnaris', 'N. musculocutaneus'], a: 2 },
-    { q: 'Was zieht NICHT durch die Skalenuslücke?', o: ['Plexus brachialis', 'A. subclavia', 'V. subclavia', 'Trunci des Plexus'], a: 2, e: 'Die V. subclavia zieht vor dem M. scalenus anterior.' }
+    { q: 'Was zieht NICHT durch die Skalenuslücke?', o: ['Plexus brachialis', 'A. subclavia', 'Trunci des Plexus', 'V. subclavia'], a: 3, e: 'Die V. subclavia zieht vor dem M. scalenus anterior.' }
   ],
   oral: [
     { q: 'Erläutern Sie den Aufbau des Plexus brachialis und Verlauf, Versorgung und Läsionsbild des N. radialis!', a: 'C5–Th1, Skalenuslücke, Trunci, Divisiones, Fasciculi (Lage zur A. axillaris) mit Ästen · N. radialis aus Fasc. posterior: Trizepsspalte, Sulcus n. radialis, R. superficialis/profundus (Supinator) · motorisch alle Extensoren · sensibel dorsal · Fallhand, Schädigungsorte (Achsel – Krücke, Schaft – Fraktur, Supinatorloge).' },

@@ -100,11 +100,11 @@ Belastungsarten: **Druck** (Stauchung), **Zug** (Dehnung), **Torsion** (Drehung)
     ['Incisura, Sulcus, Foramen?', 'Einschnitt · Furche · Loch']
   ],
   quiz: [
-    { q: 'Zu welcher Knochenform gehört die Scapula?', o: ['Os longum', 'Os breve', 'Os planum', 'Os pneumaticum'], a: 2 },
+    { q: 'Zu welcher Knochenform gehört die Scapula?', o: ['Os planum', 'Os longum', 'Os breve', 'Os pneumaticum'], a: 0 },
     { q: 'Welcher Anteil sorgt für die Härte des Knochens?', o: ['Kollagen', 'Hydroxylapatit', 'Elastin', 'Proteoglykane'], a: 1 },
-    { q: 'Wo liegt die Wachstumszone eines Röhrenknochens?', o: ['Diaphyse', 'Metaphyse/Epiphysenfuge', 'Apophyse', 'Markhöhle'], a: 1 },
-    { q: 'Was bedeutet „Tuberositas“?', o: ['Grube', 'Rauigkeit', 'Rolle', 'Kamm'], a: 1 },
-    { q: 'Auf welcher Seite eines gebogenen Knochens wirkt die Zuggurtung?', o: ['konkav', 'konvex', 'proximal', 'distal'], a: 1 }
+    { q: 'Wo liegt die Wachstumszone eines Röhrenknochens?', o: ['Diaphyse', 'Apophyse', 'Metaphyse/Epiphysenfuge', 'Markhöhle'], a: 2 },
+    { q: 'Was bedeutet „Tuberositas“?', o: ['Grube', 'Rolle', 'Kamm', 'Rauigkeit'], a: 3 },
+    { q: 'Auf welcher Seite eines gebogenen Knochens wirkt die Zuggurtung?', o: ['konvex', 'konkav', 'proximal', 'distal'], a: 0 }
   ],
   oral: [
     { q: 'Erläutern Sie die funktionelle Anpassung des Knochens!', a: 'Belastungsarten (Druck, Zug, Torsion, Biegung, Abscherung) · lebendes Gewebe: Osteoblasten/-klasten, Remodellierung, Beispiele Osteoporose/Rachitis/Glasknochen · Komposit (30 % Kollagen, 70 % Hydroxylapatit) · Leichtbauweise (Spongiosa, Trajektorien, Markhöhle) · Biegung und Zuggurtung (Konvexseite, WS-Krümmungen).' }
@@ -180,11 +180,11 @@ PHYSIO.extend('ana-gelenklehre', {
     ['Radgelenk vs. Zapfengelenk?', 'Radgelenk: Punctum mobile konkav · Zapfengelenk: Punctum mobile konvex']
   ],
   quiz: [
-    { q: 'Welche Bindegewebsart bildet eine Syndesmose?', o: ['hyaliner Knorpel', 'Faserknorpel', 'straffes kollagenes BG', 'Knochen'], a: 2 },
-    { q: 'Welches Gelenk ist ein Eigelenk?', o: ['Humeroulnargelenk', 'proximales Handgelenk', 'Daumensattelgelenk', 'Hüftgelenk'], a: 1 },
-    { q: 'Was gehört NICHT zu den Funktionen der Synovia?', o: ['Knorpelernährung', 'Adhäsion', 'Bildung von Kollagen', 'Ausgleich von Inkongruenzen'], a: 2 },
-    { q: 'Welche Bursa kommuniziert mit der Kniegelenkhöhle?', o: ['Bursa praepatellaris', 'Bursa suprapatellaris', 'Bursa infrapatellaris subcutanea', 'Bursa olecrani'], a: 1 },
-    { q: 'Bei welcher Gelenkform ist jeder Partner in einer Ebene konkav und in der anderen konvex?', o: ['Kugelgelenk', 'Eigelenk', 'Sattelgelenk', 'Scharniergelenk'], a: 2 }
+    { q: 'Welche Bindegewebsart bildet eine Syndesmose?', o: ['hyaliner Knorpel', 'straffes kollagenes BG', 'Faserknorpel', 'Knochen'], a: 1 },
+    { q: 'Welches Gelenk ist ein Eigelenk?', o: ['Humeroulnargelenk', 'Daumensattelgelenk', 'proximales Handgelenk', 'Hüftgelenk'], a: 2 },
+    { q: 'Was gehört NICHT zu den Funktionen der Synovia?', o: ['Knorpelernährung', 'Adhäsion', 'Ausgleich von Inkongruenzen', 'Bildung von Kollagen'], a: 3 },
+    { q: 'Welche Bursa kommuniziert mit der Kniegelenkhöhle?', o: ['Bursa suprapatellaris', 'Bursa praepatellaris', 'Bursa infrapatellaris subcutanea', 'Bursa olecrani'], a: 0 },
+    { q: 'Bei welcher Gelenkform ist jeder Partner in einer Ebene konkav und in der anderen konvex?', o: ['Kugelgelenk', 'Sattelgelenk', 'Eigelenk', 'Scharniergelenk'], a: 1 }
   ],
   oral: [
     { q: 'Februar-Testat: Erläutern Sie den allgemeinen Aufbau einer Junctura synovialis nach Schema A–D!', a: 'A Gelenkpartner (simplex/composita, P. fixum/mobile, Form, hyaliner Knorpel mit Ernährung) · B Kapsel (Membrana fibrosa/synovialis, Synovia mit 4 Funktionen, Recessus, Kapselspanner, Rezeptoren) · C Hilfseinrichtungen (Bänder, Disci/Menisci, Labrum, Bursen, Fettkörper) · D Mechanik (Gelenktyp, Achsen, Freiheitsgrade, Hemmung/Führung).' }
@@ -242,7 +242,7 @@ PHYSIO.extend('ana-muskellehre', {
   quiz: [
     { q: 'Das Punctum mobile ist konvex. Wohin gleitet die Gelenkfläche?', o: ['in Bewegungsrichtung', 'entgegen der Bewegungsrichtung', 'gar nicht', 'nach proximal'], a: 1 },
     { q: 'Welche Kontraktionsform liegt beim Absetzen einer Last vor?', o: ['isometrisch', 'konzentrisch', 'exzentrisch', 'isotonisch'], a: 2 },
-    { q: 'Welche Kraftkomponente bestimmt die Bewegungsrichtung?', o: ['F(long)', 'F(rot)', 'Gewichtskraft', 'Reibung'], a: 1 }
+    { q: 'Welche Kraftkomponente bestimmt die Bewegungsrichtung?', o: ['F(long)', 'Gewichtskraft', 'Reibung', 'F(rot)'], a: 3 }
   ],
   sources: 'Heft Anatomie-Bewegungssystem 2: allgemeine Muskellehre, Biomechanik.'
 });
@@ -335,8 +335,8 @@ Kugelgelenk (Nussgelenk), 3 Achsen:
     { q: 'Welcher CE-Winkel spricht für eine Hüftdysplasie?', o: ['20°', '30°', '35°', '45°'], a: 0 },
     { q: 'Wo setzt die Hüftkapsel dorsal an?', o: ['an der Crista intertrochanterica', 'ca. 1 Querfinger über der Crista intertrochanterica', 'am Trochanter minor', 'an der Linea aspera'], a: 1 },
     { q: 'Welches Band hemmt die Innenrotation?', o: ['Lig. iliofemorale', 'Lig. pubofemorale', 'Lig. ischiofemorale', 'Lig. capitis femoris'], a: 2 },
-    { q: 'Welche Struktur ergänzt die Facies lunata zum Ring?', o: ['Labrum acetabuli', 'Lig. transversum acetabuli', 'Zona orbicularis', 'Lig. capitis femoris'], a: 1 },
-    { q: 'Wie groß ist die physiologische Hüftflexion?', o: ['90°', '110°', '130°', '160°'], a: 2 }
+    { q: 'Welche Struktur ergänzt die Facies lunata zum Ring?', o: ['Labrum acetabuli', 'Zona orbicularis', 'Lig. capitis femoris', 'Lig. transversum acetabuli'], a: 3 },
+    { q: 'Wie groß ist die physiologische Hüftflexion?', o: ['130°', '90°', '110°', '160°'], a: 0 }
   ],
   oral: [
     { q: 'SOL/Testat: Erläutern und demonstrieren Sie den funktionellen Aufbau der Art. coxae am Skelett!', a: 'Bedeutung (Stabilität/Mobilität, ADL) · A: Acetabulum (3 Knochen, Facies lunata, Fossa, Incisura, Ausrichtung, CE-Winkel 30°), Caput (2/3 Kugel, Ausrichtung, CC 126°, Antetorsion 12°, Coxa vara/valga), Schwachstellen · B: Kapsel dick/eng/straff, Ansätze, Zona orbicularis · C: Labrum (Nussgelenk), Lig. transversum, Lig. capitis femoris, iliofemorale/pubofemorale/ischiofemorale mit Hemmung · D: Kugelgelenk, Achsen/Ebenen, ROM, Gelenkschluss.' }
@@ -378,9 +378,9 @@ PHYSIO.extend('ana-ue-hueftmuskeln', {
     ['KSP vor der Hüftachse – wer sichert?', 'keine passive Sicherung, aktiv die Hüftextensoren']
   ],
   quiz: [
-    { q: 'Welcher Muskel ist KEIN Abduktor der Hüfte?', o: ['M. gluteus medius', 'M. tensor fasciae latae', 'M. gracilis', 'M. piriformis'], a: 2 },
-    { q: 'Was sieht man beim Trendelenburg-Zeichen?', o: ['Becken sinkt zur Standbeinseite', 'Becken sinkt zur Spielbeinseite', 'Oberkörper neigt zur Spielbeinseite', 'Knie knickt ein'], a: 1 },
-    { q: 'Welcher Adduktor entspringt am weitesten caudal/dorsal?', o: ['M. pectineus', 'M. adductor longus', 'M. adductor magnus', 'M. gracilis'], a: 2 }
+    { q: 'Welcher Muskel ist KEIN Abduktor der Hüfte?', o: ['M. gluteus medius', 'M. gracilis', 'M. tensor fasciae latae', 'M. piriformis'], a: 1 },
+    { q: 'Was sieht man beim Trendelenburg-Zeichen?', o: ['Becken sinkt zur Standbeinseite', 'Oberkörper neigt zur Spielbeinseite', 'Becken sinkt zur Spielbeinseite', 'Knie knickt ein'], a: 2 },
+    { q: 'Welcher Adduktor entspringt am weitesten caudal/dorsal?', o: ['M. pectineus', 'M. adductor longus', 'M. gracilis', 'M. adductor magnus'], a: 3 }
   ],
   oral: [
     { q: 'Erläutern Sie die Stabilisation des Hüftgelenks in der Frontalebene im Einbeinstand!', a: 'KSP auf der Spielbeinseite → Drehmoment kippt Becken · Gegenmoment durch glut. medius/minimus (Hebelarme ca. 6 cm vs. 17 cm → ca. 3-fache Kraft, Beispiel 1980 N) · gelenkresultierende Kraft · Insuffizienz: Trendelenburg, Duchenne (Kompensation, Schmerz) · Physio-Bezug: Abduktorentraining, Gehhilfe auf Gegenseite.' }
@@ -440,11 +440,11 @@ verbindet alle 3 GP, Patella eingebunden; **dünn, weit, schlaff**; Ansatz Tibia
     ['Kommunizierende Bursen am Knie?', 'Bursa suprapatellaris, Bursa m. semimembranosi, Bursae subtendineae m. gastrocnemii']
   ],
   quiz: [
-    { q: 'Ein positiver vorderer Schubladentest weist hin auf …', o: ['hinteres Kreuzband', 'vorderes Kreuzband', 'Innenband', 'Außenmeniskus'], a: 1 },
+    { q: 'Ein positiver vorderer Schubladentest weist hin auf …', o: ['vorderes Kreuzband', 'hinteres Kreuzband', 'Innenband', 'Außenmeniskus'], a: 0 },
     { q: 'Welcher Muskel löst die Schlussrotation auf?', o: ['M. quadriceps', 'M. popliteus', 'M. biceps femoris', 'M. gastrocnemius'], a: 1 },
     { q: 'Wohin bewegen sich die Menisken bei Flexion?', o: ['nach vorn', 'nach hinten', 'nach medial', 'gar nicht'], a: 1 },
-    { q: 'Welches Band hemmt die Varusbewegung?', o: ['Lig. collaterale tibiale', 'Lig. collaterale fibulare', 'Lig. patellae', 'Lig. transversum genus'], a: 1 },
-    { q: 'Mit welcher Rotation der Tibia ist die Kniestreckung gekoppelt?', o: ['Innenrotation', 'Außenrotation', 'keine', 'Pronation'], a: 1 }
+    { q: 'Welches Band hemmt die Varusbewegung?', o: ['Lig. collaterale tibiale', 'Lig. patellae', 'Lig. collaterale fibulare', 'Lig. transversum genus'], a: 2 },
+    { q: 'Mit welcher Rotation der Tibia ist die Kniestreckung gekoppelt?', o: ['Innenrotation', 'keine', 'Pronation', 'Außenrotation'], a: 3 }
   ],
   oral: [
     { q: 'Testat: Erläutern und demonstrieren Sie den funktionellen Aufbau des Kniegelenks!', a: 'Mobilität/bandgeführt · A: femorotibial (Condylenform sagittal/frontal/transversal, Tibiaplateau, Inkongruenz) + femoropatellar · B: Kapsel dünn/weit/schlaff, Ansätze, Recessus suprapatellaris, Hoffa · C: Kollateralbänder, Kreuzbänder (Verlauf, Schublade), Lig. patellae/Retinacula, dorsaler Bandapparat, Menisken (Form, Befestigung, Bewegung), Bursen · D: ROM, Rollgleiten, Kopplung Flex–IR, Schlussrotation, Popliteus.' }
@@ -476,7 +476,7 @@ PHYSIO.extend('ana-ue-kniemuskeln', {
     ['Risiko beim Genu recurvatum?', 'Überlastung des dorsalen Kapsel-Band-Apparats und der Kreuzbänder']
   ],
   quiz: [
-    { q: 'Welcher Muskel gehört zu den Außenzüglern?', o: ['M. sartorius', 'M. gracilis', 'M. vastus lateralis', 'M. semitendinosus'], a: 2 },
+    { q: 'Welcher Muskel gehört zu den Außenzüglern?', o: ['M. vastus lateralis', 'M. sartorius', 'M. gracilis', 'M. semitendinosus'], a: 0 },
     { q: 'Welche passive Struktur ist beim Genu valgum besonders belastet?', o: ['Lig. collaterale fibulare', 'Lig. collaterale tibiale', 'Lig. popliteum arcuatum', 'Meniscus medialis'], a: 1 }
   ],
   sources: 'Heft Anatomie-Bewegungssystem 2: Muskeln und Stabilisation des Kniegelenks.'
@@ -530,9 +530,9 @@ PHYSIO.extend('ana-ue-fuss-gelenke', {
     ['Supination – Definition am Fuß?', 'Anheben des Fußinnenrands (Pronation = Senken)']
   ],
   quiz: [
-    { q: 'Welches Band ist beim typischen Supinationstrauma am häufigsten verletzt?', o: ['Lig. deltoideum', 'Lig. talofibulare anterius', 'Lig. plantare longum', 'Lig. bifurcatum'], a: 1 },
-    { q: 'Welche Gelenke gehören zur Lisfranc-Linie?', o: ['talonaviculare + calcaneocuboidea', 'tarsometatarsales', 'metatarsophalangeae', 'intercuneiformes'], a: 1 },
-    { q: 'Was hemmt die Eversion?', o: ['Lig. calcaneofibulare', 'Pars tibiocalcanea des Lig. deltoideum', 'Lig. talofibulare anterius', 'Lig. tibiofibulare anterius'], a: 1 }
+    { q: 'Welches Band ist beim typischen Supinationstrauma am häufigsten verletzt?', o: ['Lig. deltoideum', 'Lig. plantare longum', 'Lig. talofibulare anterius', 'Lig. bifurcatum'], a: 2 },
+    { q: 'Welche Gelenke gehören zur Lisfranc-Linie?', o: ['talonaviculare + calcaneocuboidea', 'metatarsophalangeae', 'intercuneiformes', 'tarsometatarsales'], a: 3 },
+    { q: 'Was hemmt die Eversion?', o: ['Pars tibiocalcanea des Lig. deltoideum', 'Lig. calcaneofibulare', 'Lig. talofibulare anterius', 'Lig. tibiofibulare anterius'], a: 0 }
   ],
   oral: [
     { q: 'Erläutern Sie den funktionellen Aufbau des oberen und unteren Sprunggelenks!', a: 'OSG A: Malleolengabel + Trochlea (vorn breiter → DE stabil), B: Kapsel dünn/weit, C: Syndesmose, Lig. deltoideum (4 Teile), laterale Bänder (3), D: Scharnier, Achse durch Malleolen, PF/DE 50/0/30 · USG A: talocalcaneonavicular (Pfannenband) + subtalar, Lig. talocalcaneum interosseum, Bänder mit Hemmung Inv/Ev, D: schräge Achse, Inv 30–40°/Ev 20° · Klinik: Supinationstrauma, Weber-Frakturen.' }
@@ -572,8 +572,8 @@ Das Gewölbe entsteht durch **Inversion im USG** und gleichzeitige **Pronation i
   ],
   quiz: [
     { q: 'Welches Gewölbe ist das höchste?', o: ['laterales Längsgewölbe', 'mediales Längsgewölbe', 'vorderes Quergewölbe', 'hinteres Quergewölbe'], a: 1 },
-    { q: 'Welcher Muskel sichert aktiv das vordere Quergewölbe?', o: ['M. abductor hallucis', 'M. adductor hallucis (Caput transversum)', 'M. fibularis brevis', 'M. soleus'], a: 1 },
-    { q: 'Welcher Stützpfeiler trägt den größten Anteil?', o: ['Caput MT I', 'Caput MT V', 'Tuber calcanei', 'alle gleich'], a: 2 }
+    { q: 'Welcher Muskel sichert aktiv das vordere Quergewölbe?', o: ['M. abductor hallucis', 'M. fibularis brevis', 'M. adductor hallucis (Caput transversum)', 'M. soleus'], a: 2 },
+    { q: 'Welcher Stützpfeiler trägt den größten Anteil?', o: ['Caput MT I', 'Caput MT V', 'alle gleich', 'Tuber calcanei'], a: 3 }
   ],
   oral: [
     { q: 'Erläutern Sie Aufbau und Sicherung der Fußgewölbe!', a: 'Verwringung (USG-Inversion + Chopart/Lisfranc-Pronation) · 3 Pfeiler mit Lastverteilung · mediales Längsgewölbe (Knochen, 4 Gelenke, höchstes/beweglichstes, passiv: Pfannenband, Lig. plantare longum, Plantaraponeurose; aktiv: abductor hallucis, tibialis posterior, FHL, fibularis longus, FDL) · laterales (Knochen, flach, fibulares brevis/longus, abductor digiti minimi) · Quergewölbe I–III mit Sicherung · Klinik: Senk-/Spreizfuß.' }
@@ -614,8 +614,8 @@ PHYSIO.extend('ana-ue-muskeln-us-fuss', {
     ['Wer abduziert und wer adduziert die Zehen?', 'Abd: interossei dorsales · Add: interossei plantares (Bezug 2. Zeh)']
   ],
   quiz: [
-    { q: 'Welcher Muskel ist DE und Supinator?', o: ['M. extensor digitorum longus', 'M. tibialis anterior', 'M. fibularis brevis', 'M. tibialis posterior'], a: 1 },
-    { q: 'Welcher Muskel gehört zu Quadrant IV?', o: ['M. tibialis posterior', 'M. fibularis longus', 'M. extensor hallucis longus', 'M. extensor digitorum longus'], a: 0 }
+    { q: 'Welcher Muskel ist DE und Supinator?', o: ['M. tibialis anterior', 'M. extensor digitorum longus', 'M. fibularis brevis', 'M. tibialis posterior'], a: 0 },
+    { q: 'Welcher Muskel gehört zu Quadrant IV?', o: ['M. fibularis longus', 'M. tibialis posterior', 'M. extensor hallucis longus', 'M. extensor digitorum longus'], a: 1 }
   ],
   sources: 'Heft Anatomie-Bewegungssystem 2: Muskulatur des Fußes und der Zehen.'
 });

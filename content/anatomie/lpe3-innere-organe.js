@@ -67,11 +67,11 @@ PHYSIO.topic({
     ['Was ist die Fossa ovalis?', 'Rest des fetalen Foramen ovale im Vorhofseptum']
   ],
   quiz: [
-    { q: 'Welche Klappe liegt zwischen linkem Vorhof und linker Kammer?', o: ['Trikuspidalklappe', 'Mitralklappe', 'Aortenklappe', 'Pulmonalklappe'], a: 1 },
+    { q: 'Welche Klappe liegt zwischen linkem Vorhof und linker Kammer?', o: ['Mitralklappe', 'Trikuspidalklappe', 'Aortenklappe', 'Pulmonalklappe'], a: 0 },
     { q: 'Wo liegt der primäre Schrittmacher des Herzens?', o: ['AV-Knoten', 'Sinusknoten im rechten Vorhof', 'His-Bündel', 'linke Kammer'], a: 1 },
-    { q: 'Welche Struktur verhindert das Durchschlagen der Segelklappen?', o: ['Taschenklappen', 'Chordae tendineae und Papillarmuskeln', 'Perikard', 'Herzskelett allein'], a: 1 },
-    { q: 'Die Koronararterien werden hauptsächlich durchblutet in der …', o: ['Systole', 'Diastole', 'Anspannungsphase', 'Austreibungsphase'], a: 1 },
-    { q: 'Welche Schicht ist am dicksten?', o: ['Endokard', 'Myokard', 'Epikard', 'Perikard'], a: 1 }
+    { q: 'Welche Struktur verhindert das Durchschlagen der Segelklappen?', o: ['Taschenklappen', 'Perikard', 'Chordae tendineae und Papillarmuskeln', 'Herzskelett allein'], a: 2 },
+    { q: 'Die Koronararterien werden hauptsächlich durchblutet in der …', o: ['Systole', 'Anspannungsphase', 'Austreibungsphase', 'Diastole'], a: 3 },
+    { q: 'Welche Schicht ist am dicksten?', o: ['Myokard', 'Endokard', 'Epikard', 'Perikard'], a: 0 }
   ],
   oral: [
     { q: 'Beschreiben Sie Aufbau und Funktion des Herzens einschließlich Erregungsleitung!', a: 'Lage · Wandschichten/Perikard · 4 Höhlen und Blutfluss · Segel-/Taschenklappen mit Halteapparat, Auskultationspunkte · Erregungsbildung/-leitung mit Frequenzen · vegetative Steuerung · Koronararterien (Diastole, Endarterien, Infarkt).' }
@@ -144,9 +144,9 @@ Plazenta → V. umbilicalis → **Ductus venosus** (Leberumgehung) → V. cava i
   ],
   quiz: [
     { q: 'Welches Gefäß führt sauerstoffreiches Blut?', o: ['A. pulmonalis', 'V. pulmonalis', 'V. cava inferior', 'V. portae'], a: 1 },
-    { q: 'Welcher Ast entspringt NICHT dem Aortenbogen?', o: ['Truncus brachiocephalicus', 'A. carotis communis dextra', 'A. subclavia sinistra', 'A. carotis communis sinistra'], a: 1 },
-    { q: 'Welches Organ gibt sein Blut NICHT in die Pfortader ab?', o: ['Milz', 'Magen', 'Niere', 'Pankreas'], a: 2 },
-    { q: 'Auf welcher Höhe teilt sich die Aorta?', o: ['Th12', 'L1', 'L4', 'S1'], a: 2 },
+    { q: 'Welcher Ast entspringt NICHT dem Aortenbogen?', o: ['Truncus brachiocephalicus', 'A. subclavia sinistra', 'A. carotis communis dextra', 'A. carotis communis sinistra'], a: 2 },
+    { q: 'Welches Organ gibt sein Blut NICHT in die Pfortader ab?', o: ['Milz', 'Magen', 'Pankreas', 'Niere'], a: 3 },
+    { q: 'Auf welcher Höhe teilt sich die Aorta?', o: ['L4', 'Th12', 'L1', 'S1'], a: 0 },
     { q: 'Welche Schicht ist bei Arterien besonders dick?', o: ['Intima', 'Media', 'Adventitia', 'Endothel'], a: 1 }
   ],
   oral: [
@@ -213,9 +213,9 @@ Tonsilla pharyngea (Rachenmandel, „Polypen“), Tonsillae palatinae (Gaumenman
     ['Woraus besteht die KPE?', 'Manuelle Lymphdrainage, Kompression, Bewegungstherapie, Hautpflege']
   ],
   quiz: [
-    { q: 'Wohin mündet der Ductus thoracicus?', o: ['rechter Venenwinkel', 'linker Venenwinkel', 'V. cava inferior', 'Pfortader'], a: 1 },
-    { q: 'Welches Organ ist ein primäres lymphatisches Organ?', o: ['Milz', 'Thymus', 'Lymphknoten', 'Gaumenmandel'], a: 1 },
-    { q: 'Welche Körperregion drainiert über den Ductus lymphaticus dexter?', o: ['rechtes Bein', 'rechter Arm', 'linker Arm', 'Darm'], a: 1 },
+    { q: 'Wohin mündet der Ductus thoracicus?', o: ['rechter Venenwinkel', 'V. cava inferior', 'linker Venenwinkel', 'Pfortader'], a: 2 },
+    { q: 'Welches Organ ist ein primäres lymphatisches Organ?', o: ['Milz', 'Lymphknoten', 'Gaumenmandel', 'Thymus'], a: 3 },
+    { q: 'Welche Körperregion drainiert über den Ductus lymphaticus dexter?', o: ['rechter Arm', 'rechtes Bein', 'linker Arm', 'Darm'], a: 0 },
     { q: 'Wo werden überalterte Erythrozyten hauptsächlich abgebaut?', o: ['Lymphknoten', 'rote Pulpa der Milz', 'Thymus', 'Knochenmark'], a: 1 }
   ],
   oral: [
@@ -284,11 +284,11 @@ Transport (O₂, CO₂, Nährstoffe, Hormone, Stoffwechselprodukte), Wärmeverte
     ['Kardinalzeichen der Entzündung?', 'Rubor, Calor, Tumor, Dolor, Functio laesa']
   ],
   quiz: [
-    { q: 'Welche Zellen bilden Antikörper?', o: ['T-Helferzellen', 'Plasmazellen', 'Makrophagen', 'NK-Zellen'], a: 1 },
-    { q: 'Wie lange lebt ein Erythrozyt etwa?', o: ['10 Tage', '30 Tage', '120 Tage', '1 Jahr'], a: 2 },
-    { q: 'Wo reifen T-Lymphozyten?', o: ['Milz', 'Thymus', 'Lymphknoten', 'Leber'], a: 1 },
-    { q: 'Was gehört zur unspezifischen Abwehr?', o: ['Antikörper', 'Gedächtnis-T-Zellen', 'Makrophagen', 'Plasmazellen'], a: 2 },
-    { q: 'Normwert Thrombozyten?', o: ['4.000–10.000/µl', '150.000–400.000/µl', '4,5–5,5 Mio/µl', '1–2 Mio/µl'], a: 1 }
+    { q: 'Welche Zellen bilden Antikörper?', o: ['T-Helferzellen', 'Makrophagen', 'Plasmazellen', 'NK-Zellen'], a: 2 },
+    { q: 'Wie lange lebt ein Erythrozyt etwa?', o: ['10 Tage', '30 Tage', '1 Jahr', '120 Tage'], a: 3 },
+    { q: 'Wo reifen T-Lymphozyten?', o: ['Thymus', 'Milz', 'Lymphknoten', 'Leber'], a: 0 },
+    { q: 'Was gehört zur unspezifischen Abwehr?', o: ['Antikörper', 'Makrophagen', 'Gedächtnis-T-Zellen', 'Plasmazellen'], a: 1 },
+    { q: 'Normwert Thrombozyten?', o: ['4.000–10.000/µl', '4,5–5,5 Mio/µl', '150.000–400.000/µl', '1–2 Mio/µl'], a: 2 }
   ],
   oral: [
     { q: 'Erläutern Sie die Zusammensetzung des Blutes und die Abwehrsysteme des Körpers!', a: 'Plasma/Zellen, Hämatokrit, Aufgaben · Ery/Leuko/Thrombo mit Funktion und Normwerten · unspezifische Abwehr (Barrieren, Phagozyten, NK, Komplement, Entzündung) · spezifische Abwehr (B → Plasmazellen/Antikörper, T-Zellen) · Organe · Impfung · Bezug: Anämie/Thrombopenie in der Therapie.' }
@@ -376,12 +376,12 @@ PHYSIO.topic({
     ['Anatomischer Totraum?', 'luftleitender Teil ohne Gasaustausch, ca. 150 ml']
   ],
   quiz: [
-    { q: 'Wie viele Lappen hat die linke Lunge?', o: ['1', '2', '3', '4'], a: 1 },
-    { q: 'Welcher Knorpel bildet die Epiglottis?', o: ['hyaliner Knorpel', 'elastischer Knorpel', 'Faserknorpel', 'Knochen'], a: 1 },
+    { q: 'Wie viele Lappen hat die linke Lunge?', o: ['1', '3', '4', '2'], a: 3 },
+    { q: 'Welcher Knorpel bildet die Epiglottis?', o: ['elastischer Knorpel', 'hyaliner Knorpel', 'Faserknorpel', 'Knochen'], a: 0 },
     { q: 'Was verhindert beim Schlucken das Eindringen von Nahrung in die Atemwege?', o: ['Zunge allein', 'Epiglottis + Kehlkopfhebung + Glottisschluss', 'Ösophagussphinkter', 'Uvula'], a: 1 },
     { q: 'Auf welcher Höhe liegt die Bifurcatio tracheae?', o: ['C6', 'Th1', 'Th4/5', 'Th8'], a: 2 },
-    { q: 'Welche Zellen bilden Surfactant?', o: ['Pneumozyten Typ I', 'Pneumozyten Typ II', 'Becherzellen', 'Alveolarmakrophagen'], a: 1 },
-    { q: 'Wo endet der luftleitende Teil?', o: ['Trachea', 'Hauptbronchien', 'Bronchioli terminales', 'Alveolen'], a: 2 }
+    { q: 'Welche Zellen bilden Surfactant?', o: ['Pneumozyten Typ I', 'Becherzellen', 'Alveolarmakrophagen', 'Pneumozyten Typ II'], a: 3 },
+    { q: 'Wo endet der luftleitende Teil?', o: ['Bronchioli terminales', 'Trachea', 'Hauptbronchien', 'Alveolen'], a: 0 }
   ],
   oral: [
     { q: 'Erläutern Sie den Aufbau des Respirationstrakts von der Nase bis zur Alveole!', a: 'oberer/unterer Trakt mit Grenzen und Aufgaben · Kehlkopf · Trachea (Abschnitte, Knorpelspangen, Epithel, Clearance) · Bronchialbaum (Verzweigung, Wandbau) · Alveolen (Pneumozyten, Surfactant, Blut-Luft-Schranke) · Lunge (Lappen, Segmente, Hilum) · Pleura · Bezug Atemtherapie (Sekretmobilisation, Lagerung).' },
@@ -449,11 +449,11 @@ Epigastrium, rechter/linker Hypochondrium, Umbilikalregion, rechte/linke Flanke,
   ],
   quiz: [
     { q: 'Welches Organ liegt sekundär retroperitoneal?', o: ['Magen', 'Pankreas', 'Milz', 'Niere'], a: 1 },
-    { q: 'Welches Organ liegt intraperitoneal?', o: ['Colon ascendens', 'Colon transversum', 'Duodenum (Pars descendens)', 'Niere'], a: 1 },
-    { q: 'Wo mündet der Gallengang?', o: ['Magen', 'Duodenum', 'Jejunum', 'Ileum'], a: 1 },
-    { q: 'Welche Zellen bilden die Magensäure?', o: ['Hauptzellen', 'Belegzellen', 'Nebenzellen', 'Becherzellen'], a: 1 },
-    { q: 'Wo wird Vitamin B12 resorbiert?', o: ['Duodenum', 'Jejunum', 'Ileum', 'Colon'], a: 2 },
-    { q: 'Welches Organ liegt extraperitoneal?', o: ['Harnblase', 'Leber', 'Milz', 'Jejunum'], a: 0 }
+    { q: 'Welches Organ liegt intraperitoneal?', o: ['Colon ascendens', 'Duodenum (Pars descendens)', 'Colon transversum', 'Niere'], a: 2 },
+    { q: 'Wo mündet der Gallengang?', o: ['Magen', 'Jejunum', 'Ileum', 'Duodenum'], a: 3 },
+    { q: 'Welche Zellen bilden die Magensäure?', o: ['Belegzellen', 'Hauptzellen', 'Nebenzellen', 'Becherzellen'], a: 0 },
+    { q: 'Wo wird Vitamin B12 resorbiert?', o: ['Duodenum', 'Ileum', 'Jejunum', 'Colon'], a: 1 },
+    { q: 'Welches Organ liegt extraperitoneal?', o: ['Leber', 'Milz', 'Harnblase', 'Jejunum'], a: 2 }
   ],
   oral: [
     { q: 'Erläutern Sie die Bauchfellverhältnisse der Bauchorgane!', a: 'Peritoneum parietale/viscerale, Peritonealhöhle, Mesenterien, Omentum majus/minus · intraperitoneal (beweglich, Beispiele) · primär/sekundär retroperitoneal (Beispiele) · extraperitoneal (Becken) · klinisch: Peritonitis, Schmerzempfindlichkeit des parietalen Blattes.' }
@@ -514,11 +514,11 @@ PHYSIO.topic({
     ['Normale Lage des Uterus?', 'Anteversio-Anteflexio']
   ],
   quiz: [
-    { q: 'Wo findet die Filtration in der Niere statt?', o: ['Sammelrohr', 'Henle-Schleife', 'Glomerulus', 'Nierenbecken'], a: 2 },
-    { q: 'Welches Hormon bildet die Niere?', o: ['Insulin', 'Erythropoetin', 'Cortisol', 'TSH'], a: 1 },
+    { q: 'Wo findet die Filtration in der Niere statt?', o: ['Sammelrohr', 'Henle-Schleife', 'Nierenbecken', 'Glomerulus'], a: 3 },
+    { q: 'Welches Hormon bildet die Niere?', o: ['Erythropoetin', 'Insulin', 'Cortisol', 'TSH'], a: 0 },
     { q: 'Wo findet in der Regel die Befruchtung statt?', o: ['Uterus', 'Eileiter (Tuba uterina)', 'Ovar', 'Vagina'], a: 1 },
-    { q: 'Welches Organ umgibt beim Mann die Harnröhre direkt unterhalb der Blase?', o: ['Bläschendrüse', 'Prostata', 'Nebenhoden', 'Hoden'], a: 1 },
-    { q: 'Die Nieren liegen …', o: ['intraperitoneal', 'retroperitoneal', 'extraperitoneal im kleinen Becken', 'im Mediastinum'], a: 1 }
+    { q: 'Welches Organ umgibt beim Mann die Harnröhre direkt unterhalb der Blase?', o: ['Bläschendrüse', 'Nebenhoden', 'Prostata', 'Hoden'], a: 2 },
+    { q: 'Die Nieren liegen …', o: ['intraperitoneal', 'extraperitoneal im kleinen Becken', 'im Mediastinum', 'retroperitoneal'], a: 3 }
   ],
   oral: [
     { q: 'Beschreiben Sie Aufbau und Funktionen der Harnorgane!', a: 'Niere (Lage, Hüllen, Rinde/Mark, Nephron, Primär-/Endharn, endokrine Funktionen) · Ureter (Engen) · Blase (Detrusor, Fassung) · Urethra Mann/Frau · Kontinenzmechanismus mit Beckenboden.' }
@@ -570,11 +570,11 @@ Hormone sind Botenstoffe, die von **endokrinen Drüsen** (ohne Ausführungsgang)
     ['Nebenwirkungen einer Cortison-Langzeittherapie (physiorelevant)?', 'Osteoporose, Muskel- und Hautatrophie, Infektanfälligkeit, Wundheilungsstörung']
   ],
   quiz: [
-    { q: 'Welches Hormon senkt den Blutzucker?', o: ['Glukagon', 'Insulin', 'Cortisol', 'Adrenalin'], a: 1 },
+    { q: 'Welches Hormon senkt den Blutzucker?', o: ['Insulin', 'Glukagon', 'Cortisol', 'Adrenalin'], a: 0 },
     { q: 'Welches Hormon erhöht den Calciumspiegel im Blut?', o: ['Calcitonin', 'Parathormon', 'Insulin', 'Thyroxin'], a: 1 },
-    { q: 'Wo wird Aldosteron gebildet?', o: ['Nebennierenmark', 'Nebennierenrinde', 'Hypophyse', 'Niere'], a: 1 },
-    { q: 'Welches Hormon wird im Hypophysenhinterlappen freigesetzt?', o: ['TSH', 'ACTH', 'Oxytocin', 'Prolaktin'], a: 2 },
-    { q: 'Wo liegt die Hypophyse?', o: ['Foramen magnum', 'Sella turcica', 'vor der Trachea', 'auf der Niere'], a: 1 }
+    { q: 'Wo wird Aldosteron gebildet?', o: ['Nebennierenmark', 'Hypophyse', 'Nebennierenrinde', 'Niere'], a: 2 },
+    { q: 'Welches Hormon wird im Hypophysenhinterlappen freigesetzt?', o: ['TSH', 'ACTH', 'Prolaktin', 'Oxytocin'], a: 3 },
+    { q: 'Wo liegt die Hypophyse?', o: ['Sella turcica', 'Foramen magnum', 'vor der Trachea', 'auf der Niere'], a: 0 }
   ],
   oral: [
     { q: 'Erläutern Sie Bedeutung und Regulation des endokrinen Systems an Beispielen!', a: 'Definition Hormon, endokrin vs. exokrin · Regelkreis Hypothalamus–Hypophyse–Drüse mit negativer Rückkopplung (z. B. TRH–TSH–T3/T4) · Übersicht Drüsen/Hormone/Wirkungen · Calciumhaushalt (PTH/Calcitonin/Vit. D) · Blutzucker (Insulin/Glukagon) · Physio-Bezüge (Diabetes, Cortison).' }

@@ -53,7 +53,7 @@ Rezeptoren der Organe (**Chemo**- – Blutgase, **Presso**- – Blutdruck, Mecha
     ['Was ist speziell viszeromotorisch?', 'Innervation der Kiemenbogenmuskulatur: mimische, Kau-, Schlund-, Kehlkopfmuskeln, Trapezius/SCM']
   ],
   quiz: [
-    { q: 'Welcher Neuronentyp bildet das 1. sensible Neuron im Spinalganglion?', o: ['multipolar', 'bipolar', 'pseudounipolar', 'unipolar'], a: 2 },
+    { q: 'Welcher Neuronentyp bildet das 1. sensible Neuron im Spinalganglion?', o: ['pseudounipolar', 'multipolar', 'bipolar', 'unipolar'], a: 0 },
     { q: 'Welche Gliazelle bildet die Blut-Hirn-Schranke mit?', o: ['Schwann-Zelle', 'Astrozyt', 'Mikroglia', 'Ependym'], a: 1 },
     { q: 'Welche Faserqualität gibt es auch in Spinalnerven?', o: ['speziell somatosensibel', 'speziell viszerosensibel', 'allgemein viszeromotorisch', 'speziell viszeromotorisch'], a: 2 }
   ],
@@ -156,10 +156,10 @@ Muskelspindel gedehnt → **Ia-Afferenz** → **Spinalganglion** (pseudounipolar
     ['Mit welcher Seite arbeitet das Kleinhirn?', 'immer mit der gleichen (ipsilateralen) Körperseite']
   ],
   quiz: [
-    { q: 'Welcher Rezeptor löst die autogene Hemmung aus?', o: ['Kernsackfaser', 'Kernkettenfaser', 'Golgi-Sehnenorgan', 'Meissner-Körperchen'], a: 2 },
-    { q: 'Welche Afferenz gehört zum Golgi-Sehnenorgan?', o: ['Ia', 'Ib', 'II', 'Aδ'], a: 1 },
-    { q: 'Was ist ein Fremdreflex?', o: ['Patellarsehnenreflex', 'Achillessehnenreflex', 'Wegziehen von der heißen Herdplatte', 'Bizepssehnenreflex'], a: 2 },
-    { q: 'Welcher Reiz löst den tonischen Dehnungsreflex aus?', o: ['schnelle Dehnung', 'langsame Dehnung durch die Schwerkraft', 'Sehnenspannung', 'Schmerz'], a: 1 }
+    { q: 'Welcher Rezeptor löst die autogene Hemmung aus?', o: ['Kernsackfaser', 'Kernkettenfaser', 'Meissner-Körperchen', 'Golgi-Sehnenorgan'], a: 3 },
+    { q: 'Welche Afferenz gehört zum Golgi-Sehnenorgan?', o: ['Ib', 'Ia', 'II', 'Aδ'], a: 0 },
+    { q: 'Was ist ein Fremdreflex?', o: ['Patellarsehnenreflex', 'Wegziehen von der heißen Herdplatte', 'Achillessehnenreflex', 'Bizepssehnenreflex'], a: 1 },
+    { q: 'Welcher Reiz löst den tonischen Dehnungsreflex aus?', o: ['schnelle Dehnung', 'Sehnenspannung', 'langsame Dehnung durch die Schwerkraft', 'Schmerz'], a: 2 }
   ],
   oral: [
     { q: 'Erläutern Sie den Muskeldehnungsreflex und die autogene Hemmung mit Bedeutung für die Physiotherapie!', a: 'Definition Reflex, Eigen/Fremd · Muskelspindel (Kernsack/Kernkette) → Ia → Spinalganglion → α-Motoneuron → gleicher Muskel, reziproke Hemmung · phasisch vs. tonisch · Golgi-Sehnenorgan → Ib → hemmendes Interneuron → Schutz · Physio: Stretch (PNF), Reflexprüfung, Entspannungstechniken (Anspannen-Entspannen), Gleichgewichtsreaktionen.' }
@@ -194,8 +194,8 @@ PHYSIO.extend('ana-ns-bahnen', {
     ['Wohin zieht der Tractus corticonuclearis?', 'zu den motorischen Hirnnervenkernen (Kopf, Gesicht, Hals)']
   ],
   quiz: [
-    { q: 'Welche Bahn leitet Schmerz und Temperatur?', o: ['Hinterstrangbahn', 'Tractus spinothalamicus', 'Tractus spinocerebellaris', 'Pyramidenbahn'], a: 1 },
-    { q: 'Welche Bahn erregt vor allem die Extensoren?', o: ['Tractus rubrospinalis', 'Tractus vestibulospinalis', 'Tractus corticonuclearis', 'Tractus spinothalamicus'], a: 1 },
+    { q: 'Welche Bahn leitet Schmerz und Temperatur?', o: ['Hinterstrangbahn', 'Tractus spinocerebellaris', 'Pyramidenbahn', 'Tractus spinothalamicus'], a: 3 },
+    { q: 'Welche Bahn erregt vor allem die Extensoren?', o: ['Tractus vestibulospinalis', 'Tractus rubrospinalis', 'Tractus corticonuclearis', 'Tractus spinothalamicus'], a: 0 },
     { q: 'Wo liegen die Perikaryen der extrapyramidalen Bahnen?', o: ['Cortex', 'Hirnstamm', 'Spinalganglion', 'Kleinhirnrinde'], a: 1 }
   ],
   sources: 'Heft Neuroanatomie: Bahnsysteme, Beispiel Halbseitenläsion.'
@@ -269,9 +269,9 @@ Segment-Zylinder → **Trunci** → **Fasciculi** → Nerven
   ],
   quiz: [
     { q: 'Welcher Nerv gehört NICHT zum Plexus lumbalis?', o: ['N. femoralis', 'N. obturatorius', 'N. gluteus superior', 'N. genitofemoralis'], a: 2 },
-    { q: 'Welche Handstellung entsteht bei einer Medianusläsion beim Faustschluss?', o: ['Krallenhand', 'Schwurhand', 'Fallhand', 'Affenhand'], a: 1 },
-    { q: 'Aus welchem Fasciculus geht der N. axillaris hervor?', o: ['lateralis', 'medialis', 'posterior', 'Truncus superior direkt'], a: 2 },
-    { q: 'Welcher Nerv versorgt den M. tibialis anterior?', o: ['N. tibialis', 'N. fibularis superficialis', 'N. fibularis profundus', 'N. femoralis'], a: 2 }
+    { q: 'Welche Handstellung entsteht bei einer Medianusläsion beim Faustschluss?', o: ['Krallenhand', 'Fallhand', 'Affenhand', 'Schwurhand'], a: 3 },
+    { q: 'Aus welchem Fasciculus geht der N. axillaris hervor?', o: ['posterior', 'lateralis', 'medialis', 'Truncus superior direkt'], a: 0 },
+    { q: 'Welcher Nerv versorgt den M. tibialis anterior?', o: ['N. tibialis', 'N. fibularis profundus', 'N. fibularis superficialis', 'N. femoralis'], a: 1 }
   ],
   oral: [
     { q: 'Prüfungsschwerpunkt: Zeichnen und erläutern Sie den Aufbau des Plexus brachialis einschließlich der motorischen Innervation!', a: 'Segmente C5–Th1 · Rr. ventrales → Trunci (sup. C5–6, med. C7, inf. C8–Th1) → Divisiones → Fasciculi (lat., post., med. zur A. axillaris) · Pars supraclavicularis (dorsalis scapulae, suprascapularis, thoracicus longus) · Endäste mit Muskeln: musculocutaneus, axillaris, radialis, medianus, ulnaris · Skalenuslücke · Läsionsbilder Schwur-, Krallen-, Fallhand.' },

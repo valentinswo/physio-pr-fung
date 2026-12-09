@@ -70,11 +70,11 @@ Größtes **Sesambein** des Körpers, in der Quadricepssehne. **Basis** (oben), 
     ['Welcher Knochen hat keine Muskelansätze?', 'Talus']
   ],
   quiz: [
-    { q: 'Wo setzt der M. iliopsoas an?', o: ['Trochanter major', 'Trochanter minor', 'Tuberositas glutea', 'Linea aspera'], a: 1 },
+    { q: 'Wo setzt der M. iliopsoas an?', o: ['Trochanter minor', 'Trochanter major', 'Tuberositas glutea', 'Linea aspera'], a: 0 },
     { q: 'Ein CCD-Winkel von 150° beim Erwachsenen entspricht einer …', o: ['Coxa vara', 'Coxa valga', 'Normalstellung', 'Hüftdysplasie'], a: 1 },
     { q: 'Welcher Knochen gehört NICHT zum Os coxae?', o: ['Os ilium', 'Os pubis', 'Os sacrum', 'Os ischii'], a: 2 },
-    { q: 'Wo setzt der M. fibularis brevis an?', o: ['Os cuneiforme mediale', 'Tuberositas ossis metatarsi V', 'Os naviculare', 'Tuber calcanei'], a: 1 },
-    { q: 'Welche Struktur liegt an der distalen Tibia?', o: ['Malleolus lateralis', 'Malleolus medialis', 'Caput fibulae', 'Sustentaculum tali'], a: 1 },
+    { q: 'Wo setzt der M. fibularis brevis an?', o: ['Os cuneiforme mediale', 'Os naviculare', 'Tuber calcanei', 'Tuberositas ossis metatarsi V'], a: 3 },
+    { q: 'Welche Struktur liegt an der distalen Tibia?', o: ['Malleolus medialis', 'Malleolus lateralis', 'Caput fibulae', 'Sustentaculum tali'], a: 0 },
     { q: 'Das größte Sesambein des Körpers ist …', o: ['Os pisiforme', 'Patella', 'Os naviculare', 'Talus'], a: 1 }
   ],
   oral: [
@@ -161,12 +161,12 @@ Rotatorische Stabilisation durch Außen-/Innenrotatoren (pelvitrochantäre Muske
   ],
   quiz: [
     { q: 'Welches Band hemmt vor allem die Extension im Hüftgelenk?', o: ['Lig. pubofemorale', 'Lig. ischiofemorale', 'Lig. iliofemorale', 'Lig. capitis femoris'], a: 2 },
-    { q: 'Welches Band hemmt vor allem die Abduktion?', o: ['Lig. pubofemorale', 'Lig. iliofemorale', 'Lig. ischiofemorale', 'Lig. transversum acetabuli'], a: 0 },
+    { q: 'Welches Band hemmt vor allem die Abduktion?', o: ['Lig. iliofemorale', 'Lig. ischiofemorale', 'Lig. transversum acetabuli', 'Lig. pubofemorale'], a: 3 },
     { q: 'Beim Trendelenburg-Zeichen links (Standbein links) kippt das Becken …', o: ['links ab', 'rechts ab', 'nach ventral', 'gar nicht'], a: 1, e: 'Geschwächte Abduktoren des Standbeins (links) können das Becken nicht halten → es sinkt auf der Spielbeinseite (rechts) ab.' },
-    { q: 'Was beschreibt das Duchenne-Hinken?', o: ['Becken sinkt zur Spielbeinseite', 'Oberkörperverlagerung über das Standbein', 'Fußheberschwäche', 'Beinlängendifferenz'], a: 1 },
+    { q: 'Was beschreibt das Duchenne-Hinken?', o: ['Oberkörperverlagerung über das Standbein', 'Becken sinkt zur Spielbeinseite', 'Fußheberschwäche', 'Beinlängendifferenz'], a: 0 },
     { q: 'Die Hüftgelenkskapsel ist …', o: ['weit und schlaff', 'dick, eng und straff', 'dünn mit großem Recessus', 'nur ventral vorhanden'], a: 1 },
-    { q: 'Welche Struktur verschließt die Incisura acetabuli?', o: ['Labrum acetabuli', 'Lig. transversum acetabuli', 'Lig. capitis femoris', 'Zona orbicularis'], a: 1 },
-    { q: 'In welcher Stellung ist das Hüftgelenk durch die Bänder am stärksten gesichert?', o: ['Flexion', 'Extension', 'Abduktion', 'Außenrotation in Flexion'], a: 1 }
+    { q: 'Welche Struktur verschließt die Incisura acetabuli?', o: ['Labrum acetabuli', 'Lig. capitis femoris', 'Lig. transversum acetabuli', 'Zona orbicularis'], a: 2 },
+    { q: 'In welcher Stellung ist das Hüftgelenk durch die Bänder am stärksten gesichert?', o: ['Flexion', 'Abduktion', 'Außenrotation in Flexion', 'Extension'], a: 3 }
   ],
   oral: [
     { q: 'Erläutern und demonstrieren Sie den funktionellen Aufbau der Art. coxae!', a: `- **A** Gelenkpartner (Facies lunata/Caput), Nussgelenk, Art. simplex; CCD-, CE-, Antetorsionswinkel
@@ -259,13 +259,13 @@ PHYSIO.topic({
     ['Hüftaußenrotatoren?', 'Glut. maximus, pelvitrochantäre Muskeln (+ Iliopsoas, Sartorius, Glut. med. dorsal, Biceps femoris)']
   ],
   quiz: [
-    { q: 'Welcher Nerv innerviert den M. gluteus maximus?', o: ['N. gluteus superior', 'N. gluteus inferior', 'N. ischiadicus', 'N. femoralis'], a: 1 },
+    { q: 'Welcher Nerv innerviert den M. gluteus maximus?', o: ['N. gluteus inferior', 'N. gluteus superior', 'N. ischiadicus', 'N. femoralis'], a: 0 },
     { q: 'Wo setzt der M. gluteus medius an?', o: ['Trochanter minor', 'Trochanter major', 'Tuberositas glutea', 'Fossa trochanterica'], a: 1 },
     { q: 'Welcher Muskel ist KEIN Innenrotator des Hüftgelenks?', o: ['M. tensor fasciae latae', 'M. gluteus minimus', 'M. piriformis (in Neutralstellung)', 'M. gluteus medius (ventrale Fasern)'], a: 2 },
-    { q: 'Welcher Muskel wird doppelt innerviert (N. femoralis + N. obturatorius)?', o: ['M. adductor longus', 'M. pectineus', 'M. gracilis', 'M. sartorius'], a: 1 },
-    { q: 'Der hintere Anteil des M. adductor magnus wird innerviert vom …', o: ['N. obturatorius', 'N. femoralis', 'N. tibialis', 'N. gluteus inferior'], a: 2 },
-    { q: 'Der stärkste Hüftflexor ist …', o: ['M. rectus femoris', 'M. sartorius', 'M. iliopsoas', 'M. tensor fasciae latae'], a: 2 },
-    { q: 'Welcher Muskel hat seinen Ursprung NICHT am Tuber ischiadicum?', o: ['M. semitendinosus', 'M. biceps femoris caput breve', 'M. semimembranosus', 'M. quadratus femoris'], a: 1 }
+    { q: 'Welcher Muskel wird doppelt innerviert (N. femoralis + N. obturatorius)?', o: ['M. adductor longus', 'M. gracilis', 'M. sartorius', 'M. pectineus'], a: 3 },
+    { q: 'Der hintere Anteil des M. adductor magnus wird innerviert vom …', o: ['N. tibialis', 'N. obturatorius', 'N. femoralis', 'N. gluteus inferior'], a: 0 },
+    { q: 'Der stärkste Hüftflexor ist …', o: ['M. rectus femoris', 'M. iliopsoas', 'M. sartorius', 'M. tensor fasciae latae'], a: 1 },
+    { q: 'Welcher Muskel hat seinen Ursprung NICHT am Tuber ischiadicum?', o: ['M. semitendinosus', 'M. semimembranosus', 'M. biceps femoris caput breve', 'M. quadratus femoris'], a: 2 }
   ],
   oral: [
     { q: 'Demonstrieren und erläutern Sie die Abduktoren des Hüftgelenks mit U/A/I und weiteren Funktionen sowie ihre Bedeutung beim Gehen!', a: 'Gluteus medius, minimus, TFL (U/A/I/F, N. gluteus superior) + Hilfsmuskeln · Rolle der ventralen/dorsalen Fasern (IR/AR) · Beckenstabilisation im Einbeinstand/Standbeinphase · Trendelenburg/Duchenne · Tractus als Zuggurtung.' },
@@ -397,12 +397,12 @@ Rotation in Flexion: IR gehemmt durch Kreuzbänder, AR durch Kollateralbänder; 
     ['Aktive Sicherung gegen Genu recurvatum?', 'Ischiocrurale, Gastrocnemius, Popliteus']
   ],
   quiz: [
-    { q: 'Welches Band ist mit dem Innenmeniskus verwachsen?', o: ['Lig. collaterale fibulare', 'Lig. collaterale tibiale', 'Lig. cruciatum anterius', 'Lig. patellae'], a: 1 },
-    { q: 'Das vordere Kreuzband verhindert …', o: ['das Verschieben der Tibia nach dorsal', 'das Verschieben der Tibia nach ventral', 'die Außenrotation', 'die Flexion'], a: 1 },
+    { q: 'Welches Band ist mit dem Innenmeniskus verwachsen?', o: ['Lig. collaterale fibulare', 'Lig. cruciatum anterius', 'Lig. patellae', 'Lig. collaterale tibiale'], a: 3 },
+    { q: 'Das vordere Kreuzband verhindert …', o: ['das Verschieben der Tibia nach ventral', 'das Verschieben der Tibia nach dorsal', 'die Außenrotation', 'die Flexion'], a: 0 },
     { q: 'Was passiert bei der Schlussrotation?', o: ['IR der Tibia in Flexion', 'AR der Tibia am Ende der Extension', 'Patella gleitet nach lateral', 'Menisken wandern nach dorsal'], a: 1 },
-    { q: 'Welche Bursa kommuniziert mit der Kniegelenkshöhle?', o: ['Bursa praepatellaris', 'Bursa suprapatellaris', 'Bursa infrapatellaris profunda', 'Bursa anserina'], a: 1 },
-    { q: 'Welcher Muskel sichert aktiv gegen ein Genu varum?', o: ['M. sartorius', 'M. biceps femoris', 'M. gracilis', 'M. semitendinosus'], a: 1 },
-    { q: 'Bei der Knieflexion wandern die Menisken nach …', o: ['ventral', 'dorsal', 'medial', 'lateral'], a: 1 },
+    { q: 'Welche Bursa kommuniziert mit der Kniegelenkshöhle?', o: ['Bursa praepatellaris', 'Bursa infrapatellaris profunda', 'Bursa suprapatellaris', 'Bursa anserina'], a: 2 },
+    { q: 'Welcher Muskel sichert aktiv gegen ein Genu varum?', o: ['M. sartorius', 'M. gracilis', 'M. semitendinosus', 'M. biceps femoris'], a: 3 },
+    { q: 'Bei der Knieflexion wandern die Menisken nach …', o: ['dorsal', 'ventral', 'medial', 'lateral'], a: 0 },
     { q: 'Die Rotation im Kniegelenk ist möglich …', o: ['nur in voller Extension', 'nur in Flexion', 'in jeder Stellung gleich', 'gar nicht'], a: 1 },
     { q: 'Welche Aussage zu den Kreuzbändern ist richtig?', o: ['Sie liegen intrasynovial', 'Sie liegen intrakapsulär, aber extrasynovial', 'Sie liegen extrakapsulär', 'Sie sind mit dem Außenmeniskus verwachsen'], a: 1 }
   ],
@@ -471,10 +471,10 @@ PHYSIO.topic({
   ],
   quiz: [
     { q: 'Welcher Muskel gehört NICHT zum Pes anserinus superficialis?', o: ['M. sartorius', 'M. gracilis', 'M. semimembranosus', 'M. semitendinosus'], a: 2 },
-    { q: 'Welcher Muskel rotiert die Tibia nach außen?', o: ['M. biceps femoris', 'M. popliteus', 'M. semitendinosus', 'M. gracilis'], a: 0 },
-    { q: 'Der M. rectus femoris entspringt an der …', o: ['SIAS', 'SIAI', 'Linea aspera', 'Trochanter major'], a: 1 },
+    { q: 'Welcher Muskel rotiert die Tibia nach außen?', o: ['M. popliteus', 'M. semitendinosus', 'M. gracilis', 'M. biceps femoris'], a: 3 },
+    { q: 'Der M. rectus femoris entspringt an der …', o: ['SIAI', 'SIAS', 'Linea aspera', 'Trochanter major'], a: 0 },
     { q: 'Welcher Nerv innerviert das Caput breve des M. biceps femoris?', o: ['N. tibialis', 'N. fibularis communis', 'N. femoralis', 'N. obturatorius'], a: 1 },
-    { q: 'Welcher Muskel leitet die Flexion aus der verriegelten Streckstellung ein?', o: ['M. gastrocnemius', 'M. popliteus', 'M. sartorius', 'M. rectus femoris'], a: 1 }
+    { q: 'Welcher Muskel leitet die Flexion aus der verriegelten Streckstellung ein?', o: ['M. gastrocnemius', 'M. sartorius', 'M. popliteus', 'M. rectus femoris'], a: 2 }
   ],
   oral: [
     { q: 'Demonstrieren und erläutern Sie die Flexoren des Kniegelenks mit U/A/I und Zusatzfunktionen!', a: 'Ischiocrurale (Tuber ischiadicum; Biceps → Caput fibulae, AR; Semis → medial, IR; N. tibialis/fibularis communis; Hüftextension), Gastrocnemius, Sartorius, Gracilis (Pes anserinus), Popliteus (Entriegelung) · Bedeutung bei passiver Insuffizienz.' }
@@ -550,12 +550,12 @@ Zwei vollständig getrennte Gelenkkammern, getrennt durch den **Sinus tarsi** mi
     ['Syndesmosenbänder der Malleolengabel?', 'Lig. tibiofibulare anterius und posterius']
   ],
   quiz: [
-    { q: 'Welches Band hemmt die Eversion im Sprunggelenk?', o: ['Lig. talofibulare anterius', 'Lig. deltoideum', 'Lig. calcaneofibulare', 'Lig. bifurcatum'], a: 1 },
-    { q: 'Welche Gelenke bilden die Chopart-Linie?', o: ['Art. talocruralis + Art. subtalaris', 'Art. talonavicularis + Art. calcaneocuboidea', 'Artt. tarsometatarsales', 'Artt. metatarsophalangeae'], a: 1 },
+    { q: 'Welches Band hemmt die Eversion im Sprunggelenk?', o: ['Lig. talofibulare anterius', 'Lig. calcaneofibulare', 'Lig. bifurcatum', 'Lig. deltoideum'], a: 3 },
+    { q: 'Welche Gelenke bilden die Chopart-Linie?', o: ['Art. talonavicularis + Art. calcaneocuboidea', 'Art. talocruralis + Art. subtalaris', 'Artt. tarsometatarsales', 'Artt. metatarsophalangeae'], a: 0 },
     { q: 'In welcher Stellung ist das OSG knöchern am stabilsten?', o: ['Plantarflexion', 'Dorsalextension', 'Inversion', 'Nullstellung ohne Belastung'], a: 1 },
-    { q: 'Was liegt im Sinus tarsi?', o: ['Lig. bifurcatum', 'Lig. talocalcaneum interosseum', 'Lig. deltoideum', 'Sehne des M. tibialis posterior'], a: 1 },
-    { q: 'Die Eversion umfasst …', o: ['Supination, Adduktion, Plantarflexion', 'Pronation, Abduktion, Dorsalextension', 'nur Pronation', 'Dorsalextension und Supination'], a: 1 },
-    { q: 'Welches Band trägt den Taluskopf?', o: ['Lig. plantare longum', 'Lig. calcaneonaviculare plantare', 'Lig. talofibulare posterius', 'Plantaraponeurose'], a: 1 }
+    { q: 'Was liegt im Sinus tarsi?', o: ['Lig. bifurcatum', 'Lig. deltoideum', 'Lig. talocalcaneum interosseum', 'Sehne des M. tibialis posterior'], a: 2 },
+    { q: 'Die Eversion umfasst …', o: ['Supination, Adduktion, Plantarflexion', 'nur Pronation', 'Dorsalextension und Supination', 'Pronation, Abduktion, Dorsalextension'], a: 3 },
+    { q: 'Welches Band trägt den Taluskopf?', o: ['Lig. calcaneonaviculare plantare', 'Lig. plantare longum', 'Lig. talofibulare posterius', 'Plantaraponeurose'], a: 0 }
   ],
   oral: [
     { q: 'Erläutern und demonstrieren Sie den funktionellen Aufbau von oberem und unterem Sprunggelenk!', a: 'OSG: Malleolengabel/Trochlea (ventral breiter), Scharnier, Syndesmose, Lig. deltoideum vs. laterale Bänder, NNM · USG: 2 Kammern, Sinus tarsi/Lig. talocalcaneum interosseum, Pfannenband, Henke-Achse, Inversion/Eversion · Chopart/Lisfranc · Klinik: Supinationstrauma.' }
@@ -643,11 +643,11 @@ PHYSIO.topic({
   ],
   quiz: [
     { q: 'Welches Band stützt den Taluskopf und ist entscheidend für das mediale Längsgewölbe?', o: ['Lig. plantare longum', 'Lig. calcaneonaviculare plantare', 'Lig. bifurcatum', 'Lig. deltoideum'], a: 1 },
-    { q: 'Welcher Muskel bildet mit dem M. fibularis longus den Steigbügel?', o: ['M. tibialis posterior', 'M. tibialis anterior', 'M. flexor hallucis longus', 'M. extensor hallucis longus'], a: 1 },
-    { q: 'Was gehört NICHT zu den Stützpfeilern des Fußes?', o: ['Tuber calcanei', 'Caput MT I', 'Os naviculare', 'Caput MT V'], a: 2 },
-    { q: 'Die knöcherne Sicherung des Quergewölbes erfolgt durch …', o: ['den Talus', 'die Keilform der Cuneiformia', 'den Calcaneus', 'die Sesambeine'], a: 1 },
+    { q: 'Welcher Muskel bildet mit dem M. fibularis longus den Steigbügel?', o: ['M. tibialis posterior', 'M. flexor hallucis longus', 'M. tibialis anterior', 'M. extensor hallucis longus'], a: 2 },
+    { q: 'Was gehört NICHT zu den Stützpfeilern des Fußes?', o: ['Tuber calcanei', 'Caput MT I', 'Caput MT V', 'Os naviculare'], a: 3 },
+    { q: 'Die knöcherne Sicherung des Quergewölbes erfolgt durch …', o: ['die Keilform der Cuneiformia', 'den Talus', 'den Calcaneus', 'die Sesambeine'], a: 0 },
     { q: 'Welches Gewölbe ist am höchsten?', o: ['laterales Längsgewölbe', 'mediales Längsgewölbe', 'Quergewölbe an den MT-Köpfchen', 'alle gleich'], a: 1 },
-    { q: 'Welche Aussage zum Windlass-Mechanismus stimmt?', o: ['Zehenflexion spannt die Plantaraponeurose', 'Zehenextension spannt die Plantaraponeurose', 'er senkt das Gewölbe', 'er betrifft nur das Quergewölbe'], a: 1 }
+    { q: 'Welche Aussage zum Windlass-Mechanismus stimmt?', o: ['Zehenflexion spannt die Plantaraponeurose', 'er senkt das Gewölbe', 'Zehenextension spannt die Plantaraponeurose', 'er betrifft nur das Quergewölbe'], a: 2 }
   ],
   oral: [
     { q: 'Erläutern Sie die Gewölbekonstruktion des Fußes und ihre passive und aktive Sicherung!', a: 'Gründe · 3 Stützpfeiler + Gewichtsverteilung · mediales/laterales Längs- und Quergewölbe mit Knochen · passiv: Plantaraponeurose (Zuggurtung, Windlass), Lig. plantare longum, Lig. calcaneocuboideum plant., Pfannenband; Keilform Cuneiformia, Lig. metatarsale transversum · aktiv: Tib. post., FHL, FDL, kurze Fußmuskeln; Steigbügel (Tib. ant. + Fib. long.), Adductor hallucis · Deformitäten.' }
@@ -735,13 +735,13 @@ Funktion der kurzen Fußsohlenmuskeln: aktive Verspannung der Fußgewölbe, Zehe
     ['Welcher Reflex prüft S1?', 'Achillessehnenreflex (ASR)']
   ],
   quiz: [
-    { q: 'Welcher Muskel ist der stärkste Dorsalextensor des Fußes?', o: ['M. extensor hallucis longus', 'M. tibialis anterior', 'M. extensor digitorum longus', 'M. fibularis tertius'], a: 1 },
-    { q: 'Welcher Nerv innerviert die Fibularisgruppe?', o: ['N. fibularis profundus', 'N. fibularis superficialis', 'N. tibialis', 'N. suralis'], a: 1 },
-    { q: 'Welcher Muskel ist KEIN Pronator/Evertor?', o: ['M. fibularis longus', 'M. fibularis brevis', 'M. tibialis posterior', 'M. extensor digitorum longus'], a: 2 },
-    { q: 'Wo setzt der M. tibialis posterior hauptsächlich an?', o: ['Tuber calcanei', 'Tuberositas ossis navicularis', 'Basis MT V', 'Endphalanx Großzehe'], a: 1 },
-    { q: 'Welcher Muskel zieht unter dem Sustentaculum tali entlang?', o: ['M. flexor digitorum longus', 'M. flexor hallucis longus', 'M. tibialis posterior', 'M. fibularis longus'], a: 1 },
-    { q: 'Der M. soleus …', o: ['überzieht das Kniegelenk', 'ist eingelenkig und ein tonischer Haltemuskel', 'wird vom N. fibularis innerviert', 'ist ein Dorsalextensor'], a: 1 },
-    { q: 'Welche Muskeln liegen in der Extensorenloge?', o: ['Tibialis anterior, EDL, EHL', 'Fibularis longus, brevis', 'Tibialis posterior, FDL, FHL', 'Gastrocnemius, Soleus'], a: 0 }
+    { q: 'Welcher Muskel ist der stärkste Dorsalextensor des Fußes?', o: ['M. extensor hallucis longus', 'M. extensor digitorum longus', 'M. fibularis tertius', 'M. tibialis anterior'], a: 3 },
+    { q: 'Welcher Nerv innerviert die Fibularisgruppe?', o: ['N. fibularis superficialis', 'N. fibularis profundus', 'N. tibialis', 'N. suralis'], a: 0 },
+    { q: 'Welcher Muskel ist KEIN Pronator/Evertor?', o: ['M. fibularis longus', 'M. tibialis posterior', 'M. fibularis brevis', 'M. extensor digitorum longus'], a: 1 },
+    { q: 'Wo setzt der M. tibialis posterior hauptsächlich an?', o: ['Tuber calcanei', 'Basis MT V', 'Tuberositas ossis navicularis', 'Endphalanx Großzehe'], a: 2 },
+    { q: 'Welcher Muskel zieht unter dem Sustentaculum tali entlang?', o: ['M. flexor digitorum longus', 'M. tibialis posterior', 'M. fibularis longus', 'M. flexor hallucis longus'], a: 3 },
+    { q: 'Der M. soleus …', o: ['ist eingelenkig und ein tonischer Haltemuskel', 'überzieht das Kniegelenk', 'wird vom N. fibularis innerviert', 'ist ein Dorsalextensor'], a: 0 },
+    { q: 'Welche Muskeln liegen in der Extensorenloge?', o: ['Fibularis longus, brevis', 'Tibialis anterior, EDL, EHL', 'Tibialis posterior, FDL, FHL', 'Gastrocnemius, Soleus'], a: 1 }
   ],
   oral: [
     { q: 'Demonstrieren und erläutern Sie die Muskulatur für die Eversion (Pronation) im USG mit U/A/I und weiteren Funktionen!', a: 'Fibularis longus (Caput fibulae → Cuneiforme med./MT I, Hypomochlion Malleolus lat. + Cuboid; Quergewölbe, Steigbügel) und brevis (distale Fibula → Tuberositas MT V) – N. fibularis superficialis · EDL (+ Fib. tertius) – N. fibularis profundus · Bezug zur USG-Achse · Klinik: Supinationstrauma, Fibularisparese.' },
@@ -831,12 +831,12 @@ PHYSIO.topic({
     ['Wer stabilisiert das Becken in der Standbeinphase?', 'Gluteus medius/minimus (+ TFL) des Standbeins']
   ],
   quiz: [
-    { q: 'Welcher Nerv zieht durch den Canalis obturatorius?', o: ['N. femoralis', 'N. obturatorius', 'N. pudendus', 'N. ischiadicus'], a: 1 },
-    { q: 'Eine Fallfußsymptomatik spricht für eine Läsion des …', o: ['N. tibialis', 'N. fibularis communis', 'N. femoralis', 'N. gluteus inferior'], a: 1 },
-    { q: 'Welcher Reflex ist bei einer L3/L4-Läsion abgeschwächt?', o: ['ASR', 'PSR', 'BSR', 'TSR'], a: 1 },
-    { q: 'Was liegt in der Lacuna musculorum?', o: ['A. femoralis', 'V. femoralis', 'N. femoralis', 'Lymphknoten'], a: 2 },
-    { q: 'In welche Vene mündet die V. saphena parva?', o: ['V. femoralis', 'V. poplitea', 'V. iliaca externa', 'V. tibialis posterior'], a: 1 },
-    { q: 'Wie hoch ist der Anteil der Standbeinphase am Gangzyklus?', o: ['ca. 40 %', 'ca. 50 %', 'ca. 60 %', 'ca. 80 %'], a: 2 },
+    { q: 'Welcher Nerv zieht durch den Canalis obturatorius?', o: ['N. femoralis', 'N. pudendus', 'N. obturatorius', 'N. ischiadicus'], a: 2 },
+    { q: 'Eine Fallfußsymptomatik spricht für eine Läsion des …', o: ['N. tibialis', 'N. femoralis', 'N. gluteus inferior', 'N. fibularis communis'], a: 3 },
+    { q: 'Welcher Reflex ist bei einer L3/L4-Läsion abgeschwächt?', o: ['PSR', 'ASR', 'BSR', 'TSR'], a: 0 },
+    { q: 'Was liegt in der Lacuna musculorum?', o: ['A. femoralis', 'N. femoralis', 'V. femoralis', 'Lymphknoten'], a: 1 },
+    { q: 'In welche Vene mündet die V. saphena parva?', o: ['V. femoralis', 'V. iliaca externa', 'V. poplitea', 'V. tibialis posterior'], a: 2 },
+    { q: 'Wie hoch ist der Anteil der Standbeinphase am Gangzyklus?', o: ['ca. 40 %', 'ca. 50 %', 'ca. 80 %', 'ca. 60 %'], a: 3 },
     { q: 'Welcher Nerv tritt durch das Foramen suprapiriforme?', o: ['N. gluteus superior', 'N. gluteus inferior', 'N. ischiadicus', 'N. pudendus'], a: 0 }
   ],
   oral: [

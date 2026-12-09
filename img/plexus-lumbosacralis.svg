@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <title>Plexus lumbosacralis – Schema (Nerven und Kennmuskeln)</title>
+  <rect width="960" height="640" fill="#fff"/>
+  <text x="20" y="30" font-size="20" font-weight="bold" fill="#1c2321">Plexus lumbalis (Th12–L4) und Plexus sacralis (L4–S4) – Schema</text>
+  <!-- Segmente -->
+  <g font-weight="bold" fill="#1c2321" font-size="13">
+    <g fill="#fdf1df" stroke="#c98a2b">
+      <rect x="20" y="60" width="54" height="28" rx="6"/><rect x="20" y="96" width="54" height="28" rx="6"/><rect x="20" y="132" width="54" height="28" rx="6"/><rect x="20" y="168" width="54" height="28" rx="6"/><rect x="20" y="204" width="54" height="28" rx="6"/>
+    </g>
+    <text x="30" y="79">Th12</text><text x="36" y="115">L1</text><text x="36" y="151">L2</text><text x="36" y="187">L3</text><text x="36" y="223">L4</text>
+    <g fill="#e3edf8" stroke="#2f6fb3">
+      <rect x="20" y="280" width="54" height="28" rx="6"/><rect x="20" y="316" width="54" height="28" rx="6"/><rect x="20" y="352" width="54" height="28" rx="6"/><rect x="20" y="388" width="54" height="28" rx="6"/><rect x="20" y="424" width="54" height="28" rx="6"/>
+    </g>
+    <text x="36" y="299">L4</text><text x="36" y="335">L5</text><text x="38" y="371">S1</text><text x="38" y="407">S2</text><text x="32" y="443">S3–4</text>
+  </g>
+  <!-- Lumbalis-Äste -->
+  <g stroke="#c98a2b" stroke-width="3" fill="none">
+    <path d="M74 88 C130 88 140 72 180 72"/><path d="M74 110 C130 110 140 100 180 100"/>
+    <path d="M74 146 C130 140 140 142 180 142"/><path d="M74 182 C130 175 140 142 180 145"/><path d="M74 218 C130 205 140 150 180 148"/>
+    <path d="M74 146 C130 175 140 200 180 202"/><path d="M74 182 C130 190 140 202 180 204"/><path d="M74 218 C130 215 140 206 180 206"/>
+  </g>
+  <g font-size="13">
+    <text x="186" y="76" font-weight="bold" fill="#a0681a">Nn. iliohypogastricus, ilioinguinalis, genitofemoralis</text>
+    <text x="186" y="104" fill="#3b4542">untere Bauchmuskeln, Haut Leiste/Genitale; N. cutaneus femoris lateralis (sensibel)</text>
+    <text x="186" y="140" font-weight="bold" fill="#a0681a">N. femoralis (L1/L2–L4)</text>
+    <text x="186" y="157" font-size="12" fill="#3b4542">M. iliopsoas, M. quadriceps femoris, M. sartorius, M. pectineus (teilw.) – sensibel: N. saphenus</text>
+    <text x="186" y="173" font-size="12" fill="#a33">Läsion: Hüftbeuge- und Kniestreckschwäche, Knie knickt ein, Treppe/Aufstehen erschwert, PSR ↓</text>
+    <text x="186" y="208" font-weight="bold" fill="#a0681a">N. obturatorius (L2–L4)</text>
+    <text x="186" y="225" font-size="12" fill="#3b4542">Adduktoren (longus, brevis, magnus teilw., minimus), M. gracilis, M. obturatorius externus, M. pectineus (teilw.)</text>
+    <text x="186" y="241" font-size="12" fill="#a33">Läsion: Adduktionsschwäche, Bein wird beim Gehen abduziert/zirkumduziert</text>
+  </g>
+  <!-- Sacralis-Äste -->
+  <g stroke="#2f6fb3" stroke-width="3" fill="none">
+    <path d="M74 294 C130 290 140 282 180 282"/><path d="M74 330 C130 320 140 288 180 285"/><path d="M74 366 C130 350 140 292 180 288"/>
+    <path d="M74 330 C130 330 140 336 180 336"/><path d="M74 366 C130 360 140 340 180 339"/><path d="M74 402 C130 390 140 345 180 342"/>
+    <path d="M74 294 C130 330 140 398 180 400"/><path d="M74 330 C130 360 140 400 180 402"/><path d="M74 366 C130 380 140 403 180 404"/><path d="M74 402 C130 404 140 405 180 406"/><path d="M74 438 C130 430 140 410 180 408"/>
+    <path d="M74 402 C130 440 140 560 180 565"/><path d="M74 438 C130 470 140 560 180 568"/>
+  </g>
+  <g font-size="13">
+    <text x="186" y="282" font-weight="bold" fill="#1d4a7a">N. gluteus superior (L4–S1)</text>
+    <text x="186" y="299" font-size="12" fill="#3b4542">M. gluteus medius + minimus, M. tensor fasciae latae → Abduktion, Becken im Einbeinstand · Läsion: Trendelenburg/Duchenne</text>
+    <text x="186" y="334" font-weight="bold" fill="#1d4a7a">N. gluteus inferior (L5–S2)</text>
+    <text x="186" y="351" font-size="12" fill="#3b4542">M. gluteus maximus → Hüftextension · Läsion: Aufstehen, Treppe steigen, Bergaufgehen erschwert</text>
+    <text x="186" y="400" font-weight="bold" fill="#1d4a7a">N. ischiadicus (L4–S3) – stärkster Nerv des Körpers</text>
+    <text x="186" y="417" font-size="12" fill="#3b4542">ischiocrurale Muskeln (M. semitendinosus, semimembranosus, biceps femoris), M. adductor magnus (dorsaler Teil)</text>
+    <text x="186" y="433" font-size="12" fill="#3b4542">teilt sich (meist oberhalb der Kniekehle) in:</text>
+  </g>
+  <g stroke="#2f6fb3" stroke-width="3" fill="none"><path d="M200 440 C220 470 230 470 250 470"/><path d="M200 440 C220 510 230 518 250 518"/></g>
+  <g font-size="12.5">
+    <text x="256" y="466" font-weight="bold" fill="#1d4a7a">N. tibialis</text>
+    <text x="336" y="466" fill="#3b4542">M. triceps surae, M. popliteus, M. tibialis posterior, Mm. flexores digitorum/hallucis longi,</text>
+    <text x="256" y="482" fill="#3b4542">über Nn. plantares alle Fußsohlenmuskeln · Läsion: kein Zehenstand, Hackenfuß, ASR ↓</text>
+    <text x="256" y="514" font-weight="bold" fill="#1d4a7a">N. fibularis communis</text>
+    <text x="410" y="514" fill="#3b4542">– superficialis: Mm. fibularis longus + brevis (Eversion/Pronation)</text>
+    <text x="256" y="530" fill="#3b4542">– profundus: M. tibialis anterior, Mm. extensores digitorum/hallucis (Dorsalextension); Caput breve M. biceps femoris</text>
+    <text x="256" y="546" fill="#a33">Läsion (z. B. am Fibulaköpfchen): Fallfuß, Steppergang</text>
+  </g>
+  <g font-size="13">
+    <text x="186" y="572" font-weight="bold" fill="#1d4a7a">N. pudendus (S2–S4)</text>
+    <text x="330" y="572" font-size="12" fill="#3b4542">Beckenboden, M. sphincter ani externus/urethrae → Kontinenz</text>
+    <text x="186" y="596" font-size="12" fill="#3b4542">Direkte Äste des Plexus sacralis: M. piriformis, Mm. gemelli, M. obturatorius internus, M. quadratus femoris (pelvitrochantere AR)</text>
+  </g>
+  <text x="20" y="628" font-size="11.5" fill="#5f6b67">Eigene Schemazeichnung, vereinfacht – Segmentangaben nach gängigen Lehrbüchern (Schünke Prometheus, Trepel), Bereiche können je nach Quelle um ein Segment abweichen.</text>
+</svg>

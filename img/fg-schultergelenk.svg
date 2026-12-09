@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 552" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<title>Schultergelenk (Art. glenohumeralis) – Antagonisten-Tafel</title>
+<rect width="960" height="552" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#8a9590"/></marker></defs>
+<text x="20" y="34" font-size="20" font-weight="bold" fill="#1c2321">Schultergelenk (Art. glenohumeralis) – wer macht welche Bewegung?</text>
+<rect x="20" y="58" width="420" height="120" rx="10" fill="#e3f3ea" stroke="#2f8f5b"/>
+<text x="34" y="82" font-weight="bold" font-size="15" fill="#2f8f5b">Flexion (Anteversion)</text>
+<text x="38" y="104" fill="#1c2321">• M. deltoideus pars clavicularis</text>
+<text x="38" y="123" fill="#1c2321">• M. pectoralis major pars clavicularis</text>
+<text x="38" y="142" fill="#1c2321">• M. biceps brachii</text>
+<text x="38" y="161" fill="#1c2321">• M. coracobrachialis</text>
+<rect x="520" y="58" width="420" height="120" rx="10" fill="#e3edf8" stroke="#2f6fb3"/>
+<text x="534" y="82" font-weight="bold" font-size="15" fill="#2f6fb3">Extension (Retroversion)</text>
+<text x="538" y="104" fill="#1c2321">• M. latissimus dorsi</text>
+<text x="538" y="123" fill="#1c2321">• M. teres major</text>
+<text x="538" y="142" fill="#1c2321">• M. deltoideus pars spinalis</text>
+<text x="538" y="161" fill="#1c2321">• M. triceps brachii caput longum</text>
+<path d="M448 118.0 L512 118.0" stroke="#8a9590" stroke-width="2.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="480.0" y="110.0" text-anchor="middle" font-size="11" fill="#5f6b67">Antagonisten</text>
+<rect x="20" y="196" width="420" height="139" rx="10" fill="#e3f3ea" stroke="#2f8f5b"/>
+<text x="34" y="220" font-weight="bold" font-size="15" fill="#2f8f5b">Abduktion</text>
+<text x="38" y="242" fill="#1c2321">• M. deltoideus pars acromialis</text>
+<text x="38" y="261" fill="#1c2321">• M. supraspinatus (Starter)</text>
+<text x="38" y="280" fill="#1c2321">• M. biceps brachii caput longum</text>
+<rect x="520" y="196" width="420" height="139" rx="10" fill="#e3edf8" stroke="#2f6fb3"/>
+<text x="534" y="220" font-weight="bold" font-size="15" fill="#2f6fb3">Adduktion</text>
+<text x="538" y="242" fill="#1c2321">• M. pectoralis major</text>
+<text x="538" y="261" fill="#1c2321">• M. latissimus dorsi</text>
+<text x="538" y="280" fill="#1c2321">• M. teres major</text>
+<text x="538" y="299" fill="#1c2321">• M. triceps caput longum</text>
+<text x="538" y="318" fill="#1c2321">• M. coracobrachialis</text>
+<path d="M448 265.5 L512 265.5" stroke="#8a9590" stroke-width="2.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="480.0" y="257.5" text-anchor="middle" font-size="11" fill="#5f6b67">Antagonisten</text>
+<rect x="20" y="353" width="420" height="139" rx="10" fill="#e3f3ea" stroke="#2f8f5b"/>
+<text x="34" y="377" font-weight="bold" font-size="15" fill="#2f8f5b">Außenrotation</text>
+<text x="38" y="399" fill="#1c2321">• M. infraspinatus</text>
+<text x="38" y="418" fill="#1c2321">• M. teres minor</text>
+<text x="38" y="437" fill="#1c2321">• M. deltoideus pars spinalis</text>
+<rect x="520" y="353" width="420" height="139" rx="10" fill="#e3edf8" stroke="#2f6fb3"/>
+<text x="534" y="377" font-weight="bold" font-size="15" fill="#2f6fb3">Innenrotation</text>
+<text x="538" y="399" fill="#1c2321">• M. subscapularis</text>
+<text x="538" y="418" fill="#1c2321">• M. pectoralis major</text>
+<text x="538" y="437" fill="#1c2321">• M. latissimus dorsi</text>
+<text x="538" y="456" fill="#1c2321">• M. teres major</text>
+<text x="538" y="475" fill="#1c2321">• M. deltoideus pars clavicularis</text>
+<path d="M448 422.5 L512 422.5" stroke="#8a9590" stroke-width="2.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="480.0" y="414.5" text-anchor="middle" font-size="11" fill="#5f6b67">Antagonisten</text>
+<text x="20" y="540" font-size="11.5" fill="#5f6b67">Eigene Übersicht nach deiner Muskeltabelle und Schünke/Prometheus – Hauptmuskeln zuerst, (Klammer) = Hilfsmuskel/abhängig von der Gelenkstellung.</text>
+</svg>
