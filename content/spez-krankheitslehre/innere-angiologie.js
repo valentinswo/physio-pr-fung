@@ -215,3 +215,231 @@ Stenosierender oder verschließender Prozess an einer oder mehreren **vom Aorten
   ],
   sources: 'Unterrichtsfolien Angiologie (SKL Innere Medizin); Conradi, Lehrbuch S. 80 ff. (Tab. 3.11); AWMF-S3-Leitlinie PAVK 2024; ESC-Guidelines 2024.'
 });
+
+PHYSIO.topic({
+  id: 'skl-in-arteriell-akut',
+  subject: 'spez-krankheitslehre', lpe: 1, section: 'Angiologie / Herz-Kreislauf',
+  title: 'Arterielle Embolie und arterielle Aneurysmen',
+  focus: 'Akuter Arterienverschluss mit den 6 P nach Pratt (Notfall!) sowie Aneurysmen mit Rupturgefahr.',
+  body: `
+## Arterielle Embolie (akuter Verschluss einer Arterie durch einen Embolus)
+- Der Embolus stammt **meist aus dem linken Herzen** (z. B. bei Vorhofflimmern – ergänzend) oder **arterio-arteriell** (von arteriosklerotischen Plaques).
+- Durch Antikoagulanzien ist die arterielle Embolie heute insgesamt **seltener** geworden.
+
+### Die 6 P nach Pratt (komplette Ischämie)
+| P | Bedeutung |
+|---|---|
+| **P**ain | Schmerz (plötzlich, „peitschenhiebartig“) |
+| **P**aleness / Pallor | Hautblässe |
+| **P**ulselessness | Pulsverlust distal des Verschlusses |
+| **P**aresthesia | Sensibilitätsstörung |
+| **P**aralysis | Bewegungsverlust |
+| **P**rostration | Schock |
+
+> **Notfall:** Sofort **„112“**. Die Behandlung muss stationär in einem **Gefäßzentrum innerhalb der 6-Stunden-Grenze** erfolgen – danach droht der Gewebeuntergang.
+
+> **Abgrenzung zur PAVK:** Bei der Embolie setzen die Beschwerden **schlagartig** ein (keine Kollateralen), bei der PAVK entwickeln sie sich über Jahre.
+
+## Arterielle Aneurysmen
+- **Definition:** umschriebene Erweiterung eines Gefäßes um **mehr als 50 %** des altersentsprechenden Durchmessers.
+- **Häufig an der Bauchaorta** – Risiko bei **Rauchern**, **Hypertonie** und **älteren Männern**.
+- **Untersuchung mit Ultraschall** (Vorsorge-Screening bei Männern).
+- **Rupturgefahr!**
+- **Therapie:** möglichst **elektive OP** oder **interventionelle Versorgung** (Stentprothese), danach regelmäßige Nachkontrollen mit **CT oder Farbduplex**.
+
+> **Für die Physiotherapie (ergänzend):** Bei bekanntem, unversorgtem Aneurysma Pressatmung und schwere Kraftbelastung meiden (Blutdruckspitzen). Plötzlicher heftiger Bauch-/Rückenschmerz mit Schock ist ein Notfall.
+`,
+  cards: [
+    ['Arterielle Embolie – Definition und Herkunft des Embolus?', 'Akuter Verschluss einer Arterie durch einen Embolus, meist aus dem linken Herzen oder arterio-arteriell'],
+    ['6 P nach Pratt?', '- Pain (Schmerz)\n- Paleness/Pallor (Blässe)\n- Pulselessness (Pulsverlust)\n- Paresthesia (Sensibilitätsstörung)\n- Paralysis (Bewegungsverlust)\n- Prostration (Schock)'],
+    ['Vorgehen bei akutem arteriellem Verschluss?', 'Notruf 112, sofortige stationäre Therapie in einem Gefäßzentrum innerhalb der 6-Stunden-Grenze'],
+    ['Warum ist die arterielle Embolie heute seltener?', 'Durch den Einsatz von Antikoagulanzien'],
+    ['Arterielles Aneurysma – Definition?', 'Umschriebene Gefäßerweiterung um mehr als 50 % des altersentsprechenden Durchmessers'],
+    ['Wo treten Aneurysmen häufig auf und wer ist gefährdet?', 'Bauchaorta; Raucher, Hypertoniker, ältere Männer'],
+    ['Diagnostik und Therapie des Aneurysmas?', 'Ultraschall (Vorsorge bei Männern); möglichst elektive OP oder interventionelle Versorgung; Nachkontrollen mit CT oder Farbduplex'],
+    ['Größte Gefahr des Aneurysmas?', 'Ruptur (lebensbedrohliche Blutung)']
+  ],
+  quiz: [
+    { q: 'Was gehört NICHT zu den 6 P nach Pratt?', o: ['Pain', 'Pulselessness', 'Pruritus', 'Paralysis'], a: 2 },
+    { q: 'Innerhalb welcher Zeit muss eine akute arterielle Embolie im Gefäßzentrum behandelt werden?', o: ['24 Stunden', '6 Stunden', '1 Woche', '72 Stunden'], a: 1 },
+    { q: 'Woher stammt ein arterieller Embolus meistens?', o: ['aus dem linken Herzen oder arterio-arteriell', 'aus den tiefen Beinvenen', 'aus dem rechten Vorhof', 'aus der Lunge'], a: 0 },
+    { q: 'Ab welcher Erweiterung spricht man von einem Aneurysma?', o: ['> 10 %', '> 25 %', '> 100 %', '> 50 % des altersentsprechenden Durchmessers'], a: 3 },
+    { q: 'Wo treten arterielle Aneurysmen besonders häufig auf?', o: ['A. radialis', 'A. carotis externa', 'Bauchaorta', 'A. tibialis anterior'], a: 2 },
+    { q: 'Mit welchem Verfahren erfolgt die Aneurysma-Vorsorge bei Männern?', o: ['Ultraschall', 'Röntgen', 'EKG', 'Lagerungsprobe'], a: 0 }
+  ],
+  oral: [
+    { q: 'Ein Patient klagt während der Behandlung über plötzlichen starken Schmerz im Bein, das Bein ist blass und kalt. Was tun Sie?', a: 'Verdacht auf akuten arteriellen Verschluss (6 P: Pain, Pallor, Pulselessness, Paresthesia, Paralysis, Prostration). Behandlung sofort abbrechen, Notruf 112, Bein **tief lagern** und warm halten (ergänzend: nicht hochlagern, keine Wärmflasche, nicht massieren). Patienten beruhigen, Vitalzeichen überwachen. Die Therapie muss im Gefäßzentrum innerhalb von 6 Stunden erfolgen.' }
+  ],
+  sources: 'Unterrichtsfolien Angiologie (SKL Innere Medizin); Conradi, Lehrbuch.'
+});
+
+PHYSIO.topic({
+  id: 'skl-in-funktionell',
+  subject: 'spez-krankheitslehre', lpe: 1, section: 'Angiologie / Herz-Kreislauf',
+  title: 'Funktionelle Durchblutungsstörungen: Raynaud, Akrozyanose, Erythromelalgie, Pernionen',
+  focus: 'Raynaud-Syndrom (primär/sekundär, Diagnostik, Therapie) und die übrigen funktionellen Durchblutungsstörungen.',
+  body: `
+## Überblick
+Funktionelle Durchblutungsstörungen beruhen auf einer **Fehlregulation der Gefäßweite** (meist Gefäßkrampf), nicht auf einem festen Verschluss.
+
+- **Raynaud-Syndrom**
+- **Akrozyanose:** meist junge Frauen betroffen, Kälte meiden; auch bei Herzinsuffizienz.
+- **Erythermalgie = Erythromelalgie = Erythralgie** (sehr selten). Ergänzend: anfallsweise Rötung, Überwärmung und brennender Schmerz an Händen/Füßen bei Wärme – Kühlung lindert.
+- **Pernionen** (Frostbeulen)
+
+## Raynaud-Syndrom (Tricolore-Krankheit, Conradi S. 88 ff.)
+Ergänzend: anfallsartige Gefäßkrämpfe der Finger bei Kälte oder Stress mit typischem Farbwechsel **weiß** (Ischämie) → **blau** (Zyanose) → **rot** (reaktive Hyperämie) – daher „Tricolore“.
+
+| | Primäres Raynaud | Sekundäres Raynaud |
+|---|---|---|
+| Ursache | **Normvariante** der Durchblutung | Grunderkrankung: **Sklerodermie**, Blei- oder **Mutterkornalkaloid**-Vergiftung u. v. a. |
+| Betroffene | schlanke junge Menschen, meist **Frauen**, oft mit **Hypotonie** | je nach Grundkrankheit |
+| Befund | **keine trophischen Störungen**, keine Nagelwachstumsstörungen, **Daumen überwiegend nicht betroffen** („Gegenhand“) | trophische Störungen möglich, z. B. **„Rattenbissnekrosen“** an den Fingerkuppen |
+
+- **Diagnostik:** Kapillarmikroskopie, Basislabor mit **ANA** (antinukleäre Antikörper), Blutbild, Entzündungsmarker (Blutsenkung, CRP).
+- **Therapie:** Schutz vor **Nässe und Kälte**, **Kalziumantagonisten** (nicht bei Hypotonie), ggf. **diadynamischer Strom auf das Ganglion stellatum**; früher Sympathikusblockaden.
+`,
+  cards: [
+    ['Funktionelle Durchblutungsstörungen – Beispiele?', 'Raynaud-Syndrom, Akrozyanose, Erythermalgie (Erythromelalgie), Pernionen (Frostbeulen)'],
+    ['Akrozyanose – wer ist betroffen, was tun?', 'Meist junge Frauen; Kälte meiden; kommt auch bei Herzinsuffizienz vor'],
+    ['Warum heißt das Raynaud-Syndrom „Tricolore-Krankheit“?', 'Farbwechsel der Finger im Anfall: weiß (Ischämie) → blau (Zyanose) → rot (reaktive Hyperämie)'],
+    ['Primäres Raynaud – Merkmale?', 'Normvariante bei schlanken jungen Menschen (meist Frauen, oft Hypotonie); keine trophischen oder Nagelwachstumsstörungen; Daumen meist nicht betroffen'],
+    ['Sekundäres Raynaud – Ursachen?', 'Sklerodermie, Blei- oder Mutterkornalkaloid-Vergiftung u. v. a.'],
+    ['Was sind „Rattenbissnekrosen“?', 'Kleine Nekrosen an den Fingerkuppen beim sekundären Raynaud-Syndrom (z. B. Sklerodermie)'],
+    ['Diagnostik beim Raynaud-Syndrom?', 'Kapillarmikroskopie, Basislabor mit ANA, Blutbild, Entzündungsmarker (BSG, CRP)'],
+    ['Therapie beim Raynaud-Syndrom?', 'Schutz vor Nässe und Kälte, Kalziumantagonisten (nicht bei Hypotonie), ggf. diadynamischer Strom auf das Ganglion stellatum; früher Sympathikusblockaden']
+  ],
+  quiz: [
+    { q: 'Welcher Farbwechsel ist typisch für einen Raynaud-Anfall?', o: ['rot – weiß – blau', 'weiß – blau – rot', 'blau – rot – weiß', 'gelb – weiß – rot'], a: 1 },
+    { q: 'Welches Merkmal spricht für ein PRIMÄRES Raynaud-Syndrom?', o: ['Rattenbissnekrosen', 'Nagelwachstumsstörungen', 'Sklerodermie', 'Daumen nicht betroffen, keine trophischen Störungen'], a: 3 },
+    { q: 'Welche Erkrankung verursacht häufig ein sekundäres Raynaud-Syndrom?', o: ['Sklerodermie', 'Asthma', 'Gonarthrose', 'Morbus Parkinson'], a: 0 },
+    { q: 'Welcher Laborwert ist beim Raynaud-Syndrom besonders wichtig?', o: ['Kreatinin', 'TSH', 'ANA (antinukleäre Antikörper)', 'Laktat'], a: 2 },
+    { q: 'Wann dürfen Kalziumantagonisten beim Raynaud-Syndrom NICHT gegeben werden?', o: ['bei Hypertonie', 'bei Hypotonie', 'bei Frauen', 'im Winter'], a: 1 },
+    { q: 'Welche physikalische Therapie wird beim Raynaud-Syndrom genannt?', o: ['Eisbad der Hände', 'Ultraschall auf die Fingerkuppen', 'Fango auf den Bauch', 'diadynamischer Strom auf das Ganglion stellatum'], a: 3 },
+    { q: 'Was sind Pernionen?', o: ['Frostbeulen', 'Krampfadern', 'Besenreiser', 'Lymphknoten'], a: 0 }
+  ],
+  oral: [],
+  sources: 'Unterrichtsfolien Angiologie (SKL Innere Medizin); Conradi, Lehrbuch S. 88 ff.'
+});
+
+PHYSIO.topic({
+  id: 'skl-in-venen',
+  subject: 'spez-krankheitslehre', lpe: 1, section: 'Angiologie / Herz-Kreislauf',
+  title: 'Venenleiden: Varikosis, chronische Veneninsuffizienz, tiefe Venenthrombose',
+  focus: 'Venensystem der Beine, Varizenformen und Komplikationen, Widmer-Stadien, Virchow-Trias und Therapie der TVT.',
+  body: `
+## Venensystem der Beine
+- Der venöse Rückstrom läuft zu **80–90 % über die tiefen Beinvenen**.
+- **Oberflächliche Stammvenen:** **V. saphena magna** und **V. saphena parva**.
+- **Verbindungsvenen** (Vv. perforantes, Vv. communicantes) leiten das Blut von den oberflächlichen zu den tiefen Venen.
+
+## Varikosis (Krampfadern)
+- **Stammvarikosis** meist der **V. saphena magna** (Stadien nach **Hach I–IV**), seltener der **V. saphena parva** (Hach I–III)
+- **Seitenastvarikosis**
+- **Retikuläre Varizen**
+- **Besenreiser**
+
+**Mögliche Komplikationen:** Varikophlebitis, Varizenblutung, **chronische Veneninsuffizienz**.
+
+**Therapie:**
+- Operativ: Entfernen der Stammvarikosis (Stripping, Radiofrequenz, Laser), Verödung kleinerer Varizen.
+- Konservativ: **„Lieber liegen und laufen, schlecht sitzen und stehen“** (S-L-Regel), **Kompressionstherapie**, physikalische Therapie (**Kneipp**), Medikamente (freiverkäuflich).
+
+## Chronische Veneninsuffizienz (CVI)
+Ursache z. B. Varikosis oder **postthrombotisch**. Schweregrade nach **Widmer** (Conradi S. 96):
+
+| Stadium | Befund |
+|---|---|
+| I | Überfüllung der Venen an Knöchelregion und Fußrändern (**Corona phlebectatica paraplantaris**), **Ödem** |
+| II | **trophische Veränderungen**: Pigmenteinlagerungen, Verhärtung (Induration) der Haut, Depigmentierungen |
+| III | **Ulcus cruris (venosum)** bzw. Ulkusnarbe |
+
+## Tiefe Venenthrombose (TVT)
+### Virchow-Trias – und was dagegen hilft
+| Faktor | Beispiele | Gegenmaßnahme |
+|---|---|---|
+| **Strömungsverlangsamung** | Immobilisation, Bettruhe | **Frühmobilisation**, Kompression, Hochlagerung |
+| **Gefäßwandschäden** | Varizen, postthrombotische Venenschäden, **May-Thurner-Syndrom** (Beckenvenensporn in der proximalen linken V. iliaca communis bzw. Kompression durch die überkreuzende Arterie) | – |
+| **Gesteigerte Gerinnung** | Thrombophilie, z. B. **Faktor-V-Leiden-Mutation** | Gerinnungshemmer: Heparine s. c., direkte orale Antikoagulanzien, Vitamin-K-Antagonisten |
+
+### Gefahren und Therapie
+- **1. Gefahr:** **Lungenembolie** mit akutem Cor pulmonale.
+- **2. Gefahr:** **postthrombotisches Syndrom** – CVI (Widmer I–III) durch Restthromben in den tiefen Venen und zerstörte Venenklappen.
+- **Therapie:** gerinnungshemmende Behandlung (akut z. B. Heparine s. c., dann orale Antikoagulanzien), **Kompressionstherapie**, **Tumorsuche**; bei Kreislaufstabilität meist **ambulant**.
+
+> **Für die Physiotherapie:** Thromboseprophylaxe ist Alltag: Fußpumpe, Atemübungen, Frühmobilisation, Hochlagern, Kompression. Bei Verdacht auf TVT (Schwellung, Schmerz, Überwärmung einer Wade) nicht weiter belasten und den Arzt informieren. Unter wirksamer Antikoagulation und mit Kompression ist Mobilisation laut Leitlinie erlaubt (ergänzend).
+`,
+  cards: [
+    ['Über welche Venen läuft der Großteil des venösen Rückstroms im Bein?', 'Zu 80–90 % über die tiefen Beinvenen'],
+    ['Oberflächliche Stammvenen des Beins?', 'V. saphena magna und V. saphena parva'],
+    ['Aufgabe der Vv. perforantes/communicantes?', 'Sie leiten das Blut von den oberflächlichen zu den tiefen Beinvenen'],
+    ['Formen der Varikosis?', 'Stammvarikosis (meist V. saphena magna, Hach I–IV; seltener parva, Hach I–III), Seitenastvarikosis, retikuläre Varizen, Besenreiser'],
+    ['Komplikationen der Varikosis?', 'Varikophlebitis, Varizenblutung, chronische Veneninsuffizienz'],
+    ['Therapie der Varikosis?', 'Operativ: Stripping, Radiofrequenz, Laser, Verödung. Konservativ: „lieber liegen und laufen, schlecht sitzen und stehen“, Kompression, Kneipp, freiverkäufliche Medikamente'],
+    ['Widmer-Stadien der CVI?', '- I: Corona phlebectatica paraplantaris, Ödem\n- II: trophische Hautveränderungen (Pigment, Induration, Depigmentierung)\n- III: Ulcus cruris venosum bzw. Ulkusnarbe'],
+    ['Was ist die Corona phlebectatica paraplantaris?', 'Überfüllte kleine Venen an Knöchelregion und Fußrändern – Zeichen der CVI im Stadium I nach Widmer'],
+    ['Virchow-Trias?', 'Strömungsverlangsamung, Gefäßwandschäden, gesteigerte Blutgerinnung'],
+    ['Maßnahmen gegen die Strömungsverlangsamung?', 'Frühmobilisation, Kompression, Hochlagerung'],
+    ['Was ist das May-Thurner-Syndrom?', 'Beckenvenensporn in der proximalen linken V. iliaca communis bzw. deren Kompression durch die überkreuzende Arterie → Thromboserisiko links'],
+    ['Beispiel für eine Thrombophilie?', 'Faktor-V-Leiden-Mutation'],
+    ['Gerinnungshemmende Medikamente bei TVT?', 'Heparine subkutan, direkte orale Antikoagulanzien, Vitamin-K-Antagonisten'],
+    ['Gefahren einer tiefen Venenthrombose?', '1. Lungenembolie mit akutem Cor pulmonale; 2. postthrombotisches Syndrom (CVI durch Restthromben und zerstörte Klappen)'],
+    ['Therapie der TVT?', 'Antikoagulation (akut Heparin s. c., dann oral), Kompressionstherapie, Tumorsuche; meist ambulant bei Kreislaufstabilität']
+  ],
+  quiz: [
+    { q: 'Wie viel Prozent des venösen Rückstroms laufen über die tiefen Beinvenen?', o: ['10–20 %', '40–50 %', '80–90 %', '100 %'], a: 2 },
+    { q: 'Welche Vene ist am häufigsten von einer Stammvarikosis betroffen?', o: ['V. femoralis', 'V. saphena magna', 'V. poplitea', 'V. saphena parva'], a: 1 },
+    { q: 'Welches Widmer-Stadium liegt bei einem Ulcus cruris venosum vor?', o: ['I', 'II', '0', 'III'], a: 3 },
+    { q: 'Welcher Befund entspricht Widmer-Stadium I?', o: ['Corona phlebectatica paraplantaris und Ödem', 'Ulcus cruris', 'Induration der Haut', 'Gangrän'], a: 0 },
+    { q: 'Was gehört NICHT zur Virchow-Trias?', o: ['Strömungsverlangsamung', 'Gefäßwandschaden', 'Hypotonie', 'gesteigerte Gerinnung'], a: 2 },
+    { q: 'Was ist die gefährlichste Akutkomplikation der tiefen Venenthrombose?', o: ['Varizenblutung', 'Lungenembolie', 'Raynaud-Anfall', 'Aneurysma'], a: 1 },
+    { q: 'Welche Regel gilt für Venenpatienten im Alltag?', o: ['viel sitzen und stehen', 'Beine tief lagern', 'warm baden', 'lieber liegen und laufen, schlecht sitzen und stehen'], a: 3 },
+    { q: 'Was ist das postthrombotische Syndrom?', o: ['CVI durch Restthromben und zerstörte Venenklappen nach TVT', 'eine arterielle Embolie', 'ein Lymphödem', 'eine Form des Raynaud'], a: 0 },
+    { q: 'Welche Vene ist beim May-Thurner-Syndrom betroffen?', o: ['rechte V. jugularis', 'V. saphena parva', 'linke V. iliaca communis', 'V. cava superior'], a: 2 },
+    { q: 'Was gehört zur Therapie einer TVT?', o: ['Massage der Wade', 'Antikoagulation und Kompression', 'Wärme und Bettruhe ohne Kompression', 'Stripping der V. saphena magna'], a: 1 }
+  ],
+  oral: [
+    { q: 'Erklären Sie die Virchow-Trias und leiten Sie daraus die physiotherapeutische Thromboseprophylaxe ab.', a: '**Strömungsverlangsamung** (Immobilisation) → Frühmobilisation, Fußpumpe/Muskelpumpe, Atemtherapie (thorakaler Sog), Hochlagern, Kompression. **Gefäßwandschaden** (Varizen, postthrombotisch, OP-Trauma, May-Thurner) → schonende Lagerung, keine Druckstellen. **Gesteigerte Gerinnung** (Thrombophilie, Faktor-V-Leiden, postoperativ) → medikamentös (Heparin s. c., DOAK, Vitamin-K-Antagonisten). Bei TVT-Verdacht nicht massieren, Arzt informieren; Gefahr Lungenembolie und postthrombotisches Syndrom.' },
+    { q: 'Beschreiben Sie die Stadien der chronischen Veneninsuffizienz nach Widmer.', a: 'I: Corona phlebectatica paraplantaris und Ödem. II: trophische Veränderungen mit Pigmenteinlagerungen, Induration und Depigmentierung. III: Ulcus cruris venosum oder Ulkusnarbe. Ursache meist Varikosis oder postthrombotisches Syndrom; Therapie: Kompression, Bewegung (Muskelpumpe), Hochlagern, Kneipp, ggf. operative Varizensanierung.' }
+  ],
+  sources: 'Unterrichtsfolien Angiologie (SKL Innere Medizin); Conradi, Lehrbuch S. 91, 96; AWMF-Leitlinie Venenthrombose und Lungenembolie.'
+});
+
+PHYSIO.topic({
+  id: 'skl-in-lymphoedem',
+  subject: 'spez-krankheitslehre', lpe: 1, section: 'Angiologie / Herz-Kreislauf',
+  title: 'Lymphödeme: Einteilung und Therapie',
+  focus: 'Lymphangitis, Lymphoedema praecox und tardum, komplexe physikalische Entstauungstherapie.',
+  body: `
+## Lymphbahnen und Lymphangitis
+Die wichtigen Lymphbahnen verlaufen **oberflächlich**. Bei Entzündung (**Lymphangitis**) sind sie als **„roter Strich“** sichtbar.
+
+## Einteilung der Lymphödeme
+| Form | Merkmale |
+|---|---|
+| **Lymphoedema praecox** | meist durch **Lymphgefäßdysplasie**, **aufsteigend**; Grenze: Beginn vor dem **30.–35. Lebensjahr** |
+| **Lymphoedema tardum** | Beginn später, meist **absteigend** – **Tumorleiden ausschließen!** |
+
+## Therapie: Komplexe physikalische Entstauungstherapie (KPE)
+:::flow Bausteine der KPE
+Manuelle Lymphdrainage :: Regt die Lymphangiomotorik an und verschiebt Flüssigkeit; immer zentral beginnen.
+Kompressionstherapie :: Bandagierung in der Entstauungsphase, später Kompressionsstrumpf zum Erhalt.
+Bewegungstherapie :: Muskel- und Gelenkpumpe unter Kompression verstärken den Abtransport.
+Hautpflege :: Schutz vor Rissen und Infektionen (Erysipelgefahr).
+:::
+`,
+  cards: [
+    ['Was ist der „rote Strich“?', 'Sichtbar entzündete oberflächliche Lymphbahn bei Lymphangitis'],
+    ['Lymphoedema praecox – Merkmale?', 'Meist durch Lymphgefäßdysplasie, aufsteigend, Beginn vor dem 30.–35. Lebensjahr'],
+    ['Lymphoedema tardum – Merkmale und Wichtigstes?', 'Späterer Beginn, meist absteigend – Tumorleiden ausschließen!'],
+    ['Bestandteile der KPE?', 'Manuelle Lymphdrainage, Kompressionstherapie, Bewegungstherapie, Hautpflege']
+  ],
+  quiz: [
+    { q: 'Was muss beim Lymphoedema tardum unbedingt ausgeschlossen werden?', o: ['Raynaud-Syndrom', 'Tumorleiden', 'Varikosis', 'Hypotonie'], a: 1 },
+    { q: 'Wie breitet sich ein Lymphoedema praecox meist aus?', o: ['absteigend', 'nur am Rumpf', 'aufsteigend', 'gar nicht'], a: 2 },
+    { q: 'Was gehört NICHT zur komplexen physikalischen Entstauungstherapie?', o: ['manuelle Lymphdrainage', 'Kompression', 'Hautpflege', 'Wärmepackung'], a: 3 },
+    { q: 'Woran erkennt man eine Lymphangitis?', o: ['roter Strich entlang der Lymphbahn', 'weiße Finger bei Kälte', 'Besenreiser', 'Corona phlebectatica'], a: 0 }
+  ],
+  oral: [],
+  sources: 'Unterrichtsfolien Angiologie (SKL Innere Medizin).'
+});
