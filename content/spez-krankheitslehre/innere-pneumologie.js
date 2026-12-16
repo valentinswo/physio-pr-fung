@@ -182,7 +182,7 @@ Abhängig von:
 PHYSIO.topic({
   id: 'skl-in-asthma-copd-cf',
   subject: 'spez-krankheitslehre', lpe: 1, section: 'Pneumologie / Atemwege',
-  title: 'Asthma bronchiale, COPD-Therapie, Mukoviszidose',
+  title: 'Asthma bronchiale, COPD-Therapie, Mukoviszidose, Schlafapnoe',
   focus: 'Asthmaformen und Klinik, Therapiesäulen der COPD nach NVL, Genetik und betroffene Organe bei Mukoviszidose.',
   body: `
 ## Asthma bronchiale
@@ -255,4 +255,49 @@ Betroffene Organe :: Pankreas, Bronchien, Leber, Drüsen des Verdauungstrakts, H
     { q: 'Welche Rolle spielt die Physiotherapie in der COPD-Therapie?', a: 'Sie gehört zur nichtmedikamentösen Säule neben körperlichem Training, Patientenschulung und Ernährungstherapie. Inhalte (ergänzend): atemerleichternde Stellungen, Lippenbremse, Sekretmobilisation, Ausdauer- und Krafttraining, Atemmuskeltraining. Ergänzt Prävention (Rauchstopp, Impfungen), Medikamente und apparative Maßnahmen (LTOT, NIV).' }
   ],
   sources: 'Unterrichtsfolien Pneumologie (SKL Innere Medizin); NVL Asthma 2024; NVL COPD.'
+});
+
+PHYSIO.extend('skl-in-asthma-copd-cf', {
+  body: `
+## Mukoviszidose: Verlaufsformen, Diagnostik, Prognose
+| Verlaufsform | Merkmale |
+|---|---|
+| **Intestinal** | **Mekoniumileus** (oft Erstsymptom), exokrine **Pankreasinsuffizienz**, verminderte Verdauungsenzyme → chronische Verdauungs- und **Gedeihstörung** |
+| **Pulmonal** | Bronchialobstruktion mit **chronisch-produktivem Husten** → Atelektasen, Emphysem, **Bronchiektasen**, rezidivierende Bronchopneumonien (Keime: **Pseudomonas**, Haemophilus, Staphylokokken) |
+
+Meist sind **beide Verlaufsformen kombiniert** und unterschiedlich stark ausgeprägt.
+
+**Diagnostik:**
+:::flow Diagnoseweg
+Neugeborenen-Screening :: Bei der U2 IRT-Test (immunreaktives Trypsin) im Blut.
+Schweißtest :: Falls IRT erhöht: Natrium- und Chloridgehalt im Schweiß erhöht (> 60 mval/l).
+Molekulargenetik :: Nachweis der häufigsten 8 (von > 2000) Mutationen möglich – falsch negative Befunde möglich, die Klinik ist entscheidend.
+:::
+
+**Prognose:**
+- Die Lebenserwartung wird vor allem durch die **fortschreitende respiratorische Insuffizienz** begrenzt → ggf. **Lungentransplantation**.
+- Neue Therapiekonzepte: **CFTR-Modulatoren** (z. B. Kaftrio® bei bestimmten Genmutationen); Impfung gegen *Pseudomonas aeruginosa* in Erprobung.
+- Mit der Dreifachkombination **Kaftrio®** (Ivacaftor, Tezacaftor, Elexacaftor) können erstmals Patienten mit einer **F508del-Mutation** und einer Minimalfunktions-Mutation behandelt werden (in Europa ca. 10.000 Patienten). Mit **Kalydeco®** (Ivacaftor) sind Patienten mit **G551D-Mutation** behandelbar.
+
+## Schlafapnoe: Therapie
+- Beseitigung von **Obstruktionen der oberen Atemwege** (HNO-Arzt)
+- bei Adipositas **Gewichtsreduktion**
+- **Alkoholverbot**
+- **nichtinvasive Beatmung** (Diagnostik und Behandlungsstart im **Schlaflabor**)
+- bei Erfolglosigkeit **„Zungenschrittmacher“** (Inspire-System)
+`,
+  cards: [
+    ['Intestinale Verlaufsform der Mukoviszidose?', 'Mekoniumileus (oft Erstsymptom), exokrine Pankreasinsuffizienz, verminderte Verdauungsenzyme → Verdauungs- und Gedeihstörung'],
+    ['Pulmonale Verlaufsform der Mukoviszidose?', 'Bronchialobstruktion mit chronisch-produktivem Husten → Atelektasen, Emphysem, Bronchiektasen, rezidivierende Bronchopneumonien (Pseudomonas, Haemophilus, Staphylokokken)'],
+    ['Diagnostik der Mukoviszidose?', 'U2: IRT-Test im Blut; falls erhöht Schweißtest (Na/Cl > 60 mval/l); Molekulargenetik der 8 häufigsten Mutationen (falsch negativ möglich – Klinik entscheidet)'],
+    ['Was begrenzt die Lebenserwartung bei Mukoviszidose und welche neuen Therapien gibt es?', 'Fortschreitende respiratorische Insuffizienz (ggf. Lungentransplantation); CFTR-Modulatoren wie Kaftrio® (F508del) und Kalydeco® (G551D)'],
+    ['Therapie der Schlafapnoe?', 'Obstruktionen der oberen Atemwege beseitigen (HNO), Gewichtsreduktion, Alkoholverbot, nichtinvasive Beatmung (Schlaflabor), bei Erfolglosigkeit Zungenschrittmacher (Inspire)']
+  ],
+  quiz: [
+    { q: 'Was ist häufig das Erstsymptom der Mukoviszidose beim Neugeborenen?', o: ['Asthmaanfall', 'Fieber', 'Mekoniumileus', 'Hautausschlag'], a: 2 },
+    { q: 'Welcher Test folgt bei erhöhtem IRT-Wert im Neugeborenen-Screening?', o: ['Schweißtest', 'Prick-Test', 'Spirometrie', 'Röntgen-Thorax'], a: 0 },
+    { q: 'Ab welchem Chloridgehalt im Schweiß gilt der Schweißtest als auffällig?', o: ['> 10 mval/l', '> 30 mval/l', '> 120 mval/l', '> 60 mval/l'], a: 3 },
+    { q: 'Welcher Keim ist bei Mukoviszidose besonders gefürchtet?', o: ['Pseudomonas aeruginosa', 'Borrelien', 'Hepatitis-B-Virus', 'Candida auf der Haut'], a: 0 },
+    { q: 'Was gehört NICHT zur Therapie der Schlafapnoe?', o: ['Gewichtsreduktion', 'Alkoholverbot', 'Schlafmittel am Abend', 'nichtinvasive Beatmung'], a: 2 }
+  ]
 });
