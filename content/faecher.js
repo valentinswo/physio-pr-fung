@@ -135,3 +135,10 @@ PHYSIO.areas = [
       { id: 'physiologie', subjects: ['physiologie'], sub: 'mündlich bis 15 min' }
     ] }
 ];
+
+/* Spezielle Krankheitslehre: Lernbereiche (weitere folgen mit den Skripten) */
+(PHYSIO.subjects.find(s => s.id === 'spez-krankheitslehre') || {}).lpe = [
+  { nr: 1, title: 'Innere Medizin' }
+];
+(PHYSIO.subjects.find(s => s.id === 'spez-krankheitslehre') || {}).lpe.push({ nr: 2, title: 'Chirurgie' });
+(PHYSIO.subjects.find(s => s.id === 'spez-krankheitslehre') || {}).lpe.push({ nr: 3, title: 'Neurologie' });
